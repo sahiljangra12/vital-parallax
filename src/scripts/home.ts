@@ -32,12 +32,12 @@ function axis(b: { x: number; y: number; w: number; h: number }, ah: number, mid
 const progress = () => { const r = cine.getBoundingClientRect(); return Math.max(0, Math.min(3, -r.top / innerHeight)); };
 let base = 0, last = 0, at = -1;
 function frame(now: number) {
-  if (!seen || document.hidden) { last = 0; return; } requestAnimationFrame(frame); const f = progress(), live = f < 0.98 && !still.matches && !paused; if (last && live) base += Math.min(60, now - last); last = now; if (!live && !dirty && Math.abs(f - at) < 0.0005) return; if (live) ribbon(base); at = f; dirty = false; draw(f);
+  if (!seen || document.hidden) { last = 0; return; } requestAnimationFrame(frame); if (W <= 900 && last && now - last < 32 && progress() < 0.98) return; const f = progress(), live = f < 0.98 && !still.matches && !paused; if (last && live) base += Math.min(60, now - last); last = now; if (!live && !dirty && Math.abs(f - at) < 0.0005) return; if (live) ribbon(base); at = f; dirty = false; draw(f);
 }
 function draw(f: number) {
-  let k = Math.min(2, Math.floor(f)), t = clamp((f - k - 0.22) / 0.6); if (still.matches) t = t < 0.5 ? 0 : 1; const A = X[k], B = X[k + 1], n = D.n, r = (W > 900 ? 1.75 : 1.25) * (f > 2 ? 1 - 0.18 * t : 1), moving = t > 0 && t < 1; g.clearRect(0, 0, W, H);
+  let k = Math.min(2, Math.floor(f)), t = clamp((f - k - 0.22) / 0.6); if (still.matches) t = t < 0.5 ? 0 : 1; const A = X[k], B = X[k + 1], n = D.n, r = (W > 900 ? 1.75 : 1.25) * (f > 2 ? 1 - 0.18 * t : 1), moving = t > 0 && t < 1, small = W <= 900; g.clearRect(0, 0, W, H);
   // Colour marks the fact named in the text beside each scene.
-  const near = t > 0.5 ? k + 1 : k, mark = near === 0 ? null : hi[near - 1]; for (const pass of [0, 1]) { g.fillStyle = pass ? col.c : col.a; g.globalAlpha = near === 0 ? 0.62 : 0.86; g.beginPath(); for (let i = 0; i < n; i++) { if ((mark ? mark[i] : ph[3 * i + 2] < 0.12 ? 1 : 0) !== pass) continue; const e = moving ? ease(clamp((t - ph[3 * i + 2] * 0.35) / 0.65)) : t, x = A[2 * i] + (B[2 * i] - A[2 * i]) * e, y = A[2 * i + 1] + (B[2 * i + 1] - A[2 * i + 1]) * e; g.moveTo(x + r, y); g.arc(x, y, r, 0, 6.2832); } g.fill(); } g.globalAlpha = 1;
+  const near = t > 0.5 ? k + 1 : k, mark = near === 0 ? null : hi[near - 1]; for (const pass of [0, 1]) { g.fillStyle = pass ? col.c : col.a; g.globalAlpha = near === 0 ? 0.62 : 0.86; g.beginPath(); for (let i = 0; i < n; i++) { if ((mark ? mark[i] : ph[3 * i + 2] < 0.12 ? 1 : 0) !== pass) continue; const e = moving ? ease(clamp((t - ph[3 * i + 2] * 0.35) / 0.65)) : t, x = A[2 * i] + (B[2 * i] - A[2 * i]) * e, y = A[2 * i + 1] + (B[2 * i + 1] - A[2 * i + 1]) * e; if (small) g.rect(x - r, y - r, 2 * r, 2 * r); else { g.moveTo(x + r, y); g.arc(x, y, r, 0, 6.2832); } } g.fill(); } g.globalAlpha = 1;
   const sc = k + t; axes.forEach((a, i) => { a.style.opacity = String(clamp(1 - Math.abs(sc - (i + 1)) * 6)); }); cine.dataset.scene = String(Math.round(sc));
 }
 const colors = () => { const s = getComputedStyle(document.documentElement); col = { a: s.getPropertyValue('--accent').trim(), c: s.getPropertyValue('--coral').trim() }; dirty = true; };
