@@ -1,0 +1,43 @@
+{
+ "snapshot": "2026.12.29.1920",
+ "rows": 21700,
+ "indicators": [
+  {
+   "id": "life-expectancy",
+   "code": "SP.DYN.LE00.IN",
+   "source": "wdi",
+   "official_name": "Life expectancy at birth, total (years)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "death-rate",
+   "code": "SP.DYN.CDRT.IN",
+   "source": "wdi",
+   "official_name": "Death rate, crude (per 1,000 people)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "population-65-plus",
+   "code": "SP.POP.65UP.TO.ZS",
+   "source": "wdi",
+   "official_name": "Population ages 65 and above (% of total population)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "population-total",
+   "code": "SP.POP.TOTL",
+   "source": "wdi",
+   "official_name": "Population, total",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  }
+ ],
+ "datasets": []
+}

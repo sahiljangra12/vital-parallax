@@ -1,0 +1,133 @@
+{
+ "snapshot": "2026.12.29.1920",
+ "rows": 20428,
+ "indicators": [
+  {
+   "id": "life-expectancy",
+   "code": "SP.DYN.LE00.IN",
+   "source": "wdi",
+   "official_name": "Life expectancy at birth, total (years)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "maternal-mortality",
+   "code": "SH.STA.MMRT",
+   "source": "wdi",
+   "official_name": "Maternal mortality ratio (modeled estimate, per 100,000 live births)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "maternal-mortality-national",
+   "code": "SH.STA.MMRT.NE",
+   "source": "wdi",
+   "official_name": "Maternal mortality ratio (national estimate, per 100,000 live births)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "death-registration",
+   "code": "SP.REG.DTHS.ZS",
+   "source": "wdi",
+   "official_name": "Completeness of death registration with cause-of-death information (%)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "physicians",
+   "code": "SH.MED.PHYS.ZS",
+   "source": "wdi",
+   "official_name": "Physicians (per 1,000 people)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "hospital-beds",
+   "code": "SH.MED.BEDS.ZS",
+   "source": "wdi",
+   "official_name": "Hospital beds (per 1,000 people)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "stunting",
+   "code": "SH.STA.STNT.ME.ZS",
+   "source": "wdi",
+   "official_name": "Prevalence of stunting, height for age (modeled estimate, % of children under 5)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "wasting",
+   "code": "SH.STA.WAST.ZS",
+   "source": "wdi",
+   "official_name": "Prevalence of wasting, weight for height (% of children under 5)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "skilled-birth",
+   "code": "SH.STA.BRTC.ZS",
+   "source": "wdi",
+   "official_name": "Births attended by skilled health staff (% of total)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "financial-hardship",
+   "code": "SH_UHC_FH40",
+   "source": "wdi",
+   "official_name": "Proportion of population facing financial hardship due to out-of-pocket health expenditure (%)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "food-insecurity",
+   "code": "SN.ITK.MSFI.ZS",
+   "source": "wdi",
+   "official_name": "Prevalence of moderate or severe food insecurity in the population (%)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "psychiatrists",
+   "code": "MH_6",
+   "source": "who",
+   "official_name": "Psychiatrists working in mental health sector (per 100,000)",
+   "release": "2019-04-25",
+   "license": "CC BY-NC-SA 3.0 IGO",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "health-spending-pc-ppp",
+   "code": "SH.XPD.CHEX.PP.CD",
+   "source": "wdi",
+   "official_name": "Current health expenditure per capita, PPP (current international $)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  },
+  {
+   "id": "handwashing",
+   "code": "SH.STA.HYGN.ZS",
+   "source": "wdi",
+   "official_name": "People with basic handwashing facilities including soap and water (% of population)",
+   "release": "2026-12-16",
+   "license": "CC BY-4.0",
+   "retrieved": "2026-12-29T19:20:53Z"
+  }
+ ],
+ "datasets": []
+}

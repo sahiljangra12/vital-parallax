@@ -1,0 +1,15 @@
+{
+ "snapshot": "2026.12.29.1920",
+ "rows": 404,
+ "indicators": [],
+ "datasets": [
+  {
+   "id": "baltimore",
+   "title": "Baltimore and Maryland health access",
+   "publisher": "US Census Bureau, CDC, HRSA and CMS",
+   "release": "ACS 2020–2024, PLACES 2025-12-04, CMS 2026-11-12",
+   "retrieved": "2026-12-29T19:21:48Z",
+   "license": "US public domain"
+  }
+ ]
+}

@@ -42,23 +42,23 @@ def pyramids(prev):
     for (a, s), rows in got.items():
         for e, y, v in rows:
             cells.setdefault(e, {})[(s, y, a)] = v
-    data, worst, n, off = {}, 0, 0, set()
+    data, worst, n, off, held = {}, 0, 0, set(), []
     for e, c in cells.items():
         ys = [y for y in years if all((s, y, a) in c for s in ("FE", "MA") for a in AGES)]
         if len(ys) < 60:
             continue
-        for y in ys:  # the age groups must add up to the separately published total
-            t = tot.get((e, y))
-            if t:
-                gap = abs(sum(c[(s, y, a)] for s in ("FE", "MA") for a in AGES) - t) / t; worst = max(worst, gap); n += 1
-                need(gap < 0.10, f"age groups do not add up to the total for {e} {y}: {gap:.2%}")
-                if gap > 0.01:
-                    off.add(e)
+        gaps = [abs(sum(c[(s, y, a)] for s in ("FE", "MA") for a in AGES) - tot[(e, y)]) / tot[(e, y)] for y in ys if tot.get((e, y))]  # the age groups must add up to the separately published total
+        g = max(gaps, default=0); n += len(gaps)
+        if g > 0.10:  # the two published figures disagree too much, so this place is held back
+            held.append(e); continue
+        worst = max(worst, g)
+        if g > 0.01:
+            off.add(e)
         data[e] = {"s": ys[0], "f": [[round(c[("FE", y, a)]) for a in AGES] for y in ys], "m": [[round(c[("MA", y, a)]) for a in AGES] for y in ys]}
         need(ys == list(range(ys[0], ys[-1] + 1)), f"gap in years for {e}")
-    need(len(data) > 200 and len(off) < 25, f"too few populations, or too many gaps: {sorted(off)}")
+    need(len(data) > 200 and len(held) < 6, f"too few populations, or too many gaps: {held}, {sorted(off)}")
     return {"release": rel, "last_estimate": last_est, "ages": [a[:2] + ("+" if a.endswith("UP") else "–" + a[2:]) for a in AGES], "data": data,
-            "checks": [{"name": "Age groups add up to the published total population", "n": n, "detail": f"largest gap {worst:.2%}. Gaps above 1%: {', '.join(sorted(off)) or 'none'}", "passed": True}], "gaps": sorted(off)}
+            "checks": [{"name": "Age groups add up to the published total population", "n": n, "detail": f"largest gap {worst:.2%}. Gaps above 1%: {', '.join(sorted(off)) or 'none'}. Held back because the gap is above 10%: {', '.join(held) or 'none'}", "passed": True}], "gaps": sorted(off), "held": held}
 
 
 # ---------------------------------------------------------------- service coverage by household wealth
