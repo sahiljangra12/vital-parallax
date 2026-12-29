@@ -1,0 +1,7 @@
+name: Accessibility barrier
+description: Something cannot be used or understood
+labels: [accessibility]
+body:
+  - { type: input, id: page, attributes: { label: Page address }, validations: { required: true } }
+  - { type: textarea, id: what, attributes: { label: What did you try, and what happened? }, validations: { required: true } }
+  - { type: input, id: tech, attributes: { label: Browser and assistive technology } }

@@ -1,0 +1,7 @@
+name: Data error
+description: A value, unit or chart looks wrong
+labels: [data-error]
+body:
+  - { type: input, id: page, attributes: { label: Page address }, validations: { required: true } }
+  - { type: textarea, id: wrong, attributes: { label: What is wrong?, placeholder: "Country, indicator, year and the value shown" }, validations: { required: true } }
+  - { type: textarea, id: right, attributes: { label: What should it be, and where did you find it? } }

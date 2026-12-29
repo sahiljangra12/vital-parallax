@@ -2,12 +2,12 @@
 import json, math, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 rid = sys.argv[1] if len(sys.argv) > 1 else ""
-if not re.fullmatch(r"AO-\d{4}-\d{3}", rid): sys.exit("usage: reproduce.py AO-2026-001")
+if not re.fullmatch(r"VP-\d{4}-\d{3}", rid): sys.exit("usage: reproduce.py VP-2026-001")
 root = Path(__file__).resolve().parent.parent / "research/investigations"
 if not (root / rid).exists(): sys.exit(f"{rid} does not exist")
 old = json.loads((root / rid / "results.json").read_text())
 with tempfile.TemporaryDirectory() as t:
-    shutil.copytree(root / rid, Path(t) / "a/b" / rid); shutil.copy(root / "common.py", Path(t) / "a/b/common.py")
+    shutil.copytree(root / rid, Path(t) / "a/b" / rid)
     subprocess.run([sys.executable, str(Path(t) / "a/b" / rid / "analyze.py")], check=True, stdout=subprocess.DEVNULL)
     new = json.loads((Path(t) / "a/b" / rid / "results.json").read_text())
 n = [0]; bad = []

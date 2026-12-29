@@ -101,3 +101,4 @@ details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer
 .q{font-size:clamp(1.15rem,1rem + .6vw,1.45rem);line-height:1.45;max-width:58ch;letter-spacing:-.01em}
 @media(max-width:900px){.foot .g{grid-template-columns:1fr 1fr}}
 @media print{.chart{break-inside:avoid}}
+.lk1{display:inline-flex;align-items:center;gap:7px;margin-right:12px;white-space:nowrap}

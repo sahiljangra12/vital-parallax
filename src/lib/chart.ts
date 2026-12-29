@@ -205,7 +205,9 @@ export function idealHeight(m: ChartModel, w: number): number {
   const n = (m.rows ?? []).length, k = m.keys?.length ?? 1;
   if (m.type === 'bar') return 110 + n * 24; if (m.type === 'stacked') return 150 + n * 30; if (m.type === 'grouped') return 130 + n * Math.max(30, 17 * k); if (m.type === 'heatmap') return 170 + n * 26; if (m.type === 'box') return 120 + (m.groups?.length ?? 1) * 46;
   if (m.type === 'interval') return 120 + n * 26; if (m.type === 'pyramid') return Math.max(420, Math.min(620, w * 0.72)); if (m.type === 'slope') return Math.max(380, 130 + n * 26); if (m.type === 'small') { const c = Math.max(1, Math.min(m.series!.length, Math.floor(w / 190))); return 60 + Math.ceil(m.series!.length / c) * 170; }
-  return Math.round(Math.max(320, Math.min(500, w * (w < 520 ? 0.95 : 0.52))));
+  // On phones the legend takes several lines, so the plot needs extra height below it.
+  const lg = w < 520 ? new Set((m.dots ?? []).map(d => d.group).filter(Boolean)).size * 20 : 0;
+  return lg + Math.round(Math.max(320, Math.min(500, w * (w < 520 ? 0.95 : 0.52))));
 }
 /** The same numbers as a table, for screen readers, copying and checking. */
 export function chartTable(m: ChartModel): { head: string[]; rows: (string | number | null)[][] } {

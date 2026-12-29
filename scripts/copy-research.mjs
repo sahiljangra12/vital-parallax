@@ -1,2 +1,2 @@
 import { cpSync, mkdirSync, readdirSync, rmSync } from 'node:fs'; rmSync('public/research-files', { recursive: true, force: true });
-for (const d of readdirSync('research/investigations')) if (/^VP-/.test(d)) { mkdirSync(`public/research-files/${d}`, { recursive: true }); for (const f of ['data.csv.gz', 'results.json', 'analyze.py', 'provenance.json']) cpSync(`research/investigations/${d}/${f}`, `public/research-files/${d}/${f}`); }
+for (const d of readdirSync('research/investigations')) if (/^VP-/.test(d)) { mkdirSync(`public/research-files/${d}`, { recursive: true }); for (const f of ['data.csv.gz', 'results.json', 'analyze.py', 'provenance.json', 'review.json']) cpSync(`research/investigations/${d}/${f}`, `public/research-files/${d}/${f}`); }

@@ -1,0 +1,108 @@
+name: Operations
+# Daily check of the live site in the evening (New York), a weekly audit on Sunday and a quarterly data archive.
+on:
+  schedule:
+    - cron: "11 22 * * *"
+    - cron: "43 13 * * 0"
+    - cron: "27 14 2 1,4,7,10 *"
+  workflow_dispatch:
+    inputs:
+      task:
+        type: choice
+        options: [health, weekly, audit, archive]
+        default: health
+permissions:
+  contents: read
+concurrency:
+  group: operations
+# With this shell a failed command stops the job even when its output is piped to tee.
+defaults:
+  run:
+    shell: bash
+jobs:
+  health:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '11 22 * * *' || inputs.task == 'health')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: read, issues: write, pages: read, actions: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 22 }
+      - id: p
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - run: node scripts/smoke.mjs "${{ steps.p.outputs.base_url }}" --freshness | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Find a missed data refresh
+        run: |
+          last=$(gh run list --workflow refresh-data.yml --status success --limit 1 --json updatedAt --jq '.[0].updatedAt // empty'); h=$(( ($(date +%s) - $(date -d "${last:-2000-01-01}" +%s)) / 3600 )); echo "last good refresh: $h hours ago" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$h" -gt 40 ]; then echo "starting it again" | tee -a "$GITHUB_STEP_SUMMARY"; gh workflow run refresh-data.yml --ref main; fi
+      - name: Keep the schedules switched on
+        run: for w in refresh-data.yml operations.yml references.yml; do gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/$w/enable" || true; done
+      - name: Report a problem once
+        if: failure()
+        run: |
+          gh label create site-health --color D93F0B 2>/dev/null || true
+          [ "$(gh issue list --label site-health --state open --json number --jq length)" != "0" ] || gh issue create --title "Site health check failed" --label site-health --body "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+  weekly:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '43 13 * * 0' || inputs.task == 'weekly')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions: { contents: read, actions: read }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: pipeline/requirements.txt }
+      - run: pip install -q -r pipeline/requirements.txt scipy==1.18.1
+      - run: git fetch -q --depth 1 origin data && mkdir -p snapshot && git archive FETCH_HEAD | tar -x -C snapshot
+      - name: Repeat the independent checks and rerun the research
+        run: |
+          python3 pipeline/crosscheck.py snapshot/current | tee cross.log
+          for i in $(ls research/investigations | grep ^VP-); do make -s reproduce RESEARCH_ID=$i; done | tee repro.log
+      - name: Check the links to other Sahil Lab sites
+        if: ${{ !cancelled() }}
+        run: node scripts/check-links.mjs | tee links.log
+      - name: Weekly report
+        if: always()
+        run: python3 scripts/weekly_report.py | tee weekly-report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with: { name: weekly-report, path: weekly-report.md, retention-days: 90 }
+  audit:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '43 13 * * 0' || inputs.task == 'audit')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: { contents: read, pages: read }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with: { node-version: 22 }
+      - id: p
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+      - name: Lighthouse on the live site
+        run: |
+          u=$(echo "${{ steps.p.outputs.base_url }}" | sed 's#^http:#https:#; s#/*$#/#'); mkdir -p lh; echo '| Page | Device | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |' > lh/table.md; echo '|---|---|---|---|---|---|---|---|---|' >> lh/table.md
+          for p in "" observatory/ country/IND/ city/baltimore/ chart-studio/ research/VP-2026-001/; do for d in mobile desktop; do
+            n=$(echo "${p:-home}" | tr '/' '-')$d; npx -y lighthouse@13 "$u$p" --quiet --output=json --output-path="lh/$n.json" --chrome-flags="--headless=new --no-sandbox" $([ $d = desktop ] && echo --preset=desktop) || continue
+            node -e 'const r=JSON.parse(require("fs").readFileSync(process.argv[1]));const c=r.categories,a=r.audits,s=k=>Math.round(100*(c[k]?.score??0));console.log(`| /${process.argv[2]} | ${process.argv[3]} | ${s("performance")} | ${s("accessibility")} | ${s("best-practices")} | ${s("seo")} | ${a["largest-contentful-paint"].displayValue} | ${a["cumulative-layout-shift"].displayValue} | ${a["total-blocking-time"].displayValue} |`)' "lh/$n.json" "$p" $d >> lh/table.md; done; done
+          cat lh/table.md | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with: { name: lighthouse, path: lh, retention-days: 90 }
+  archive:
+    if: vars.AUTOMATION_PAUSED != 'true' && (github.event.schedule == '27 14 2 1,4,7,10 *' || inputs.task == 'archive')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions: { contents: write }
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - run: |
+          scripts/guard.sh && git fetch -q --depth 1 origin data && mkdir -p snapshot && git archive FETCH_HEAD | tar -x -C snapshot
+          v=$(python3 -c "import json;print(json.load(open('snapshot/current/manifest.json'))['version'])")
+          gh release view "data-$v" >/dev/null 2>&1 && { echo "already archived"; exit 0; }
+          tar -czf "vitalparallax-data-$v.tar.gz" -C snapshot/current .
+          gh release create "data-$v" "vitalparallax-data-$v.tar.gz" --title "Data $v" --notes "Verified data snapshot. Each source keeps its own licence, see DATA-LICENSES.md."

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite the original data publisher first. To cite this platform, use the entry below.
+title: "VitalParallax: population health statistics with sources and uncertainty"
+type: software
+authors:
+  - name: Sahil Lab
+version: 1.0.0
+date-released: 2026-12-29
+repository-code: https://github.com/sahiljangra12/vital-parallax
+url: https://sahillab.com/vital-parallax/

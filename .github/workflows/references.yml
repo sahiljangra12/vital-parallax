@@ -1,0 +1,39 @@
+name: References
+# Weekly comparison of the evidence library with PubMed. On the first Saturday of a month it also lists new papers for a person to read. It changes nothing by itself.
+on:
+  schedule:
+    - cron: "7 17 * * 6"
+  push:
+    branches: [main]
+    paths: ["registry/evidence.json", "pipeline/references.py", ".github/workflows/references.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: references
+# With this shell a failed command stops the job even when its output is piped to tee.
+defaults:
+  run:
+    shell: bash
+jobs:
+  check:
+    if: vars.AUTOMATION_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { GH_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with: { persist-credentials: false }
+      - name: Compare with PubMed
+        run: |
+          d=""; if [ "$(date +%-d)" -le 7 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then d="--discover"; fi
+          python3 pipeline/references.py $d | tee refs.md; cat refs.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with: { name: references, path: refs.md, retention-days: 90 }
+      - name: Ask a person to look, once
+        if: failure()
+        run: |
+          gh label create references --color FBCA04 2>/dev/null || true
+          [ "$(gh issue list --label references --state open --json number --jq length)" != "0" ] || gh issue create --title "A paper in the evidence library no longer matches PubMed" --label references --body "It may have been retracted or corrected. Details: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
