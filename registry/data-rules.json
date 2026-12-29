@@ -1,4 +1,59 @@
 {
- "rules": [],
- "cautions": []
+ "rules": [
+  {
+   "indicators": [
+    "rd-spending"
+   ],
+   "above": 20,
+   "reason": "No country spends more than about 7% of its output on research. The source value is in the wrong unit."
+  }
+ ],
+ "cautions": [
+  {
+   "indicators": [
+    "maternal-mortality",
+    "maternal-mortality-who",
+    "maternal-lifetime-risk"
+   ],
+   "entity": "*",
+   "note": "These are modelled estimates with wide uncertainty where deaths are not registered. Read the interval, not only the middle value, before you compare countries."
+  },
+  {
+   "indicators": [
+    "maternal-mortality-national"
+   ],
+   "entity": "*",
+   "note": "Each country reports this in its own way. Use the modelled series to compare countries."
+  },
+  {
+   "indicators": [
+    "suicide-rate-std"
+   ],
+   "entity": "*",
+   "note": "Registration, stigma and legal rules differ between countries, so some of the gap between countries reflects reporting."
+  },
+  {
+   "indicators": [
+    "psychiatrists",
+    "psychologists",
+    "mental-health-nurses",
+    "mental-health-social-workers",
+    "mental-health-outpatient",
+    "mental-hospital-beds",
+    "mental-health-budget"
+   ],
+   "entity": "*",
+   "note": "This comes from the WHO Mental Health Atlas. Each country has only one or two values, and the years differ."
+  },
+  {
+   "indicators": [
+    "life-expectancy",
+    "life-expectancy-female",
+    "life-expectancy-male",
+    "life-expectancy-who"
+   ],
+   "entity": "*",
+   "note": "Period life expectancy sums up death rates in one year. It is not a forecast of how long people born that year will live."
+  }
+ ]
 }

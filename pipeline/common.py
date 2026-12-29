@@ -40,6 +40,26 @@ def fetch(url, tries=5, timeout=90, opener=urllib.request.urlopen, sleep=time.sl
     raise FetchError(f"{url} -> {err}")
 
 
+def fetch_lines(url, keep, timeout=300):
+    """Read a very large text file line by line and hold on to the header and the wanted rows only."""
+    if url.split("/")[2] not in ALLOWED_HOSTS or not url.startswith("https://"):
+        raise FetchError("host not allowed")
+    err = None
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
+                head = r.readline().decode("latin-1").strip()
+                return head, [l.decode("latin-1").strip() for l in r if keep(l[:40].decode("latin-1"))]
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                raise FetchError(f"{url} -> HTTP 404") from e
+            err = e
+        except Exception as e:  # network errors and truncated bodies
+            err = e
+        time.sleep(3 * (i + 1))
+    raise FetchError(f"{url} -> {err}")
+
+
 def fetch_json(url, **kw):
     return json.loads(fetch(url, **kw))
 

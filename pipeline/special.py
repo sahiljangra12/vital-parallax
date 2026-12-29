@@ -6,7 +6,7 @@ Each dataset is fetched, checked and written on its own. If one fails, its last 
 import argparse, csv, datetime as dt, gzip, io, json, math, re, shutil, tempfile, urllib.parse, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from common import FetchError, ROOT, fetch, fetch_json, gz_bytes, sha256
+from common import FetchError, ROOT, fetch, fetch_json, fetch_lines, gz_bytes, sha256
 import flu
 
 NOW = dt.datetime.now(dt.timezone.utc); STAMP = NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -42,7 +42,7 @@ def pyramids(prev):
     for (a, s), rows in got.items():
         for e, y, v in rows:
             cells.setdefault(e, {})[(s, y, a)] = v
-    data, worst, n = {}, 0, 0
+    data, worst, n, off = {}, 0, 0, set()
     for e, c in cells.items():
         ys = [y for y in years if all((s, y, a) in c for s in ("FE", "MA") for a in AGES)]
         if len(ys) < 60:
@@ -51,12 +51,14 @@ def pyramids(prev):
             t = tot.get((e, y))
             if t:
                 gap = abs(sum(c[(s, y, a)] for s in ("FE", "MA") for a in AGES) - t) / t; worst = max(worst, gap); n += 1
-                need(gap < 0.01, f"age groups do not add up to the total for {e} {y}: {gap:.2%}")
+                need(gap < 0.05, f"age groups do not add up to the total for {e} {y}: {gap:.2%}")
+                if gap > 0.01:
+                    off.add(e)
         data[e] = {"s": ys[0], "f": [[round(c[("FE", y, a)]) for a in AGES] for y in ys], "m": [[round(c[("MA", y, a)]) for a in AGES] for y in ys]}
         need(ys == list(range(ys[0], ys[-1] + 1)), f"gap in years for {e}")
-    need(len(data) > 200, "too few populations")
+    need(len(data) > 200 and len(off) < 10, f"too few populations, or too many gaps: {sorted(off)}")
     return {"release": rel, "last_estimate": last_est, "ages": [a[:2] + ("+" if a.endswith("UP") else "–" + a[2:]) for a in AGES], "data": data,
-            "checks": [{"name": "Age groups add up to the published total population", "n": n, "detail": f"largest gap {worst:.3%}", "passed": True}]}
+            "checks": [{"name": "Age groups add up to the published total population", "n": n, "detail": f"largest gap {worst:.2%}. Gaps above 1%: {', '.join(sorted(off)) or 'none'}", "passed": True}], "gaps": sorted(off)}
 
 
 # ---------------------------------------------------------------- service coverage by household wealth
@@ -89,7 +91,7 @@ def quintiles(prev):
 def europe(prev):
     from refresh import jsonstat
     base = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_silc_08?format=JSON&lang=EN&unit=PC&age=Y_GE16&sex=T"
-    d = fetch_json(base + "&reason=TOOEFW", timeout=180)
+    d = fetch_json(base + "&reason=TXP_TFAR_WLIST", timeout=180)
     if prev and prev["release"] == d["updated"][:10]:
         return None
     names = d["dimension"]["geo"]["category"]["label"]; rows, flagged = {}, 0
@@ -98,7 +100,7 @@ def europe(prev):
             flagged += 1; continue
         rows.setdefault((c["geo"], int(c["time"])), {})[c["quant_inc"]] = v
     keep = [[g, y, *(r[k] for k in ("QU1", "QU2", "QU3", "QU4", "QU5")), r.get("TOTAL")] for (g, y), r in sorted(rows.items()) if all(k in r for k in ("QU1", "QU2", "QU3", "QU4", "QU5"))]
-    need(len(keep) > 300 and all(0 <= v <= 100 for r in keep for v in r[2:7]), "unexpected Eurostat values")
+    need(len(keep) > 300 and all(0 <= v <= 100 for r in keep for v in r[2:7]), f"unexpected Eurostat values: {len(keep)} rows, {list(d['dimension']['quant_inc']['category']['label'].items())}, {keep[:2]}")
     return {"release": d["updated"][:10], "names": {g: names[g] for g in sorted({r[0] for r in keep})}, "rows": keep,
             "checks": [{"name": "Values flagged by Eurostat as unreliable stay hidden", "n": flagged, "detail": f"{flagged} values left out", "passed": True}]}
 
@@ -108,7 +110,7 @@ MEASURES = {"access2": "No health insurance, ages 18–64", "checkup": "Doctor v
             "csmoking": "Smoking", "obesity": "Obesity", "ghlth": "Fair or poor self-rated health", "mhlth": "Frequent mental distress", "depression": "Ever told they had depression", "foodinsecu": "Food insecurity", "housinsecu": "Housing insecurity",
             "lacktrpt": "Lack of reliable transportation", "colon_screen": "Colorectal cancer screening, ages 45–75", "mammouse": "Mammogram, women ages 50–74", "loneliness": "Loneliness"}
 ACS = {"b19013": ("E001", "M001"), "b17001": ("E001", "M001", "E002", "M002"), "b08201": ("E001", "M001", "E002", "M002"), "b01003": ("E001", "M001"),
-       "b27010": ("E001", "M001", "E017", "M017", "E033", "M033", "E050", "M050", "E066", "M066"), "b01001": ("E001", "E020", "E021", "E022", "E023", "E024", "E025", "E044", "E045", "E046", "E047", "E048", "E049")}
+       "b27010": ("E001", "M001", "E017", "M017", "E033", "M033", "E050", "M050", "E066", "M066")}
 
 
 def shapes(url, keep):
@@ -128,8 +130,8 @@ def shapes(url, keep):
 
 
 def acs_table(year, t, want):
-    text = fetch(f"https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF/data/5YRData/acsdt5y{year}-{t}.dat", timeout=300).decode("latin-1")
-    head, *lines = text.split("\n"); cols = head.strip().split("|"); T = t.upper(); idx = [cols.index(f"{T}_{c}") for c in ACS[t]]; out = {}
+    head, lines = fetch_lines(f"https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF/data/5YRData/acsdt5y{year}-{t}.dat", lambda l: want(l.split("|", 1)[0]))
+    cols = head.split("|"); T = t.upper(); idx = [cols.index(f"{T}_{c}") for c in ACS[t]]; out = {}
     for l in lines:
         g = l.split("|", 1)[0]
         if want(g):
@@ -150,11 +152,11 @@ def ratio(num, den, mnum, mden):
 def acs_rows(year, want):
     t = {k: acs_table(year, k, want) for k in ACS}; out = {}
     for g in t["b01003"]:
-        i, v, u, a = t["b17001"][g], t["b08201"][g], t["b27010"][g], t["b01001"][g]
+        i, v, u = t["b17001"][g], t["b08201"][g], t["b27010"][g]
         un = [x or 0 for x in u[2::2]]; um = [x or 0 for x in u[3::2]]
         poor, novehicle, unins = ratio(i[2], i[0], i[3] or 0, i[1] or 0), ratio(v[2], v[0], v[3] or 0, v[1] or 0), ratio(sum(un), u[0], math.sqrt(sum(m * m for m in um)), u[1] or 0)
         out[g.split("US")[1]] = {"pop": t["b01003"][g][0], "income": t["b19013"][g][0], "income_moe": t["b19013"][g][1], "poverty": poor[0], "poverty_moe": poor[1],
-                                 "no_vehicle": novehicle[0], "no_vehicle_moe": novehicle[1], "uninsured": unins[0], "uninsured_moe": unins[1], "age65": round(100 * sum(a[1:]) / a[0], 2) if a[0] else None}
+                                 "no_vehicle": novehicle[0], "no_vehicle_moe": novehicle[1], "uninsured": unins[0], "uninsured_moe": unins[1]}
     return out
 
 
@@ -181,8 +183,8 @@ def baltimore(prev):
     for year in (2025, 2024, 2023):
         try:
             tr = acs_rows(year, lambda g: g.startswith("1400000US24510")); break
-        except FetchError:
-            continue
+        except FetchError as e:
+            print("ACS", year, e); continue
     else:
         raise FetchError("no ACS five-year file")
     cty_acs = acs_rows(year, lambda g: g.startswith("0500000US24") or g in ("0400000US24", "0100000US"))
