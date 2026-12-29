@@ -14,7 +14,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: operations
+  group: operations-${{ inputs.task || github.event.schedule }}
 # With this shell a failed command stops the job even when its output is piped to tee.
 defaults:
   run:

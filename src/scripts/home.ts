@@ -23,7 +23,7 @@ function layout() {
   X = [new Float32Array(2 * n), A, B, C]; ribbon(0); axis(b, ah, mid, cw, step, rows); dirty = true;
 }
 /** Decorative opening: a slow ribbon of dots. It shows no measurement. */
-function ribbon(t: number) { const R = X[0], n = D.n, wide = W > 900; for (let i = 0; i < n; i++) { const u = (ph[3 * i] + t * 0.000004) % 1, v = ph[3 * i + 1], x = wide ? W * (0.36 + 0.7 * u) : u * (W + 80) - 40, c = wide ? H * (1.14 - 1.02 * u) : H * 0.25, tw = Math.sin(u * 7.2 + t * 0.00016 + 0.6), th = (wide ? H * 0.15 : H * 0.09) * (0.35 + 0.65 * Math.abs(tw)); R[2 * i] = x; R[2 * i + 1] = c + Math.sin(u * 5.1 - t * 0.0001) * H * 0.045 + v * th * (tw < 0 ? -1 : 1); } }
+function ribbon(t: number) { const R = X[0], n = D.n, wide = W > 900; for (let i = 0; i < n; i++) { const u = (ph[3 * i] + t * 0.000004) % 1, v = ph[3 * i + 1], x = wide ? W * (0.46 + 0.6 * u) : u * (W + 80) - 40, c = wide ? H * (1.16 - 1.04 * u) : H * 0.25, tw = Math.sin(u * 7.2 + t * 0.00016 + 0.6), th = (wide ? H * 0.15 : H * 0.09) * (0.35 + 0.65 * Math.abs(tw)); R[2 * i] = x; R[2 * i + 1] = c + Math.sin(u * 5.1 - t * 0.0001) * H * 0.045 + v * th * (tw < 0 ? -1 : 1); } }
 function axis(b: { x: number; y: number; w: number; h: number }, ah: number, mid: number, cw: number, step: number, rows: number) {
   const T = (x: number, y: number, s: string, a = 'middle') => `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${a}">${s}</text>`; for (const a of axes) a.setAttribute('viewBox', `0 0 ${W} ${H}`);
   axes[1].innerHTML = D.ages.map((a, k) => (k % 2 === 0 ? T(mid, b.y + b.h - 26 - (k + 0.5) * ah + 4, a) : '')).join('') + T(mid - step * D.pyrMax / rows / 2 - 30, b.y + b.h, 'Men and boys') + T(mid + step * D.pyrMax / rows / 2 + 30, b.y + b.h, 'Women and girls');
