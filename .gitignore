@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+snapshot/
+public/data/
+public/geography/
+__pycache__/
+*.pyc
+test-results/
+playwright-report/

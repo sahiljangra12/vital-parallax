@@ -1,0 +1,167 @@
+id	source	code	topics	title	unit	kind	decimals	adj	num	den	est
+life-expectancy	wdi	SP.DYN.LE00.IN	life	Life expectancy at birth	years	years	1	period life table	Person-years lived by a hypothetical cohort at this year's death rates	Births in the hypothetical cohort	modelled
+life-expectancy-female	wdi	SP.DYN.LE00.FE.IN	life	Life expectancy at birth, female	years	years	1	period life table	Person-years lived by a hypothetical female cohort	Births in the hypothetical cohort	modelled
+life-expectancy-male	wdi	SP.DYN.LE00.MA.IN	life	Life expectancy at birth, male	years	years	1	period life table	Person-years lived by a hypothetical male cohort	Births in the hypothetical cohort	modelled
+survival-65-female	wdi	SP.DYN.TO65.FE.ZS	life	Survival to age 65, female	% of cohort	share	1	period life table	Newborn girls expected to reach 65 at this year's death rates	Newborn girls in the cohort	modelled
+survival-65-male	wdi	SP.DYN.TO65.MA.ZS	life	Survival to age 65, male	% of cohort	share	1	period life table	Newborn boys expected to reach 65 at this year's death rates	Newborn boys in the cohort	modelled
+healthy-life-expectancy	who	WHOSIS_000002;SEX_BTSX	life	Healthy life expectancy at birth (HALE)	years	years	1	period life table, adjusted for time in poor health	Years lived in full health by a hypothetical cohort	Births in the hypothetical cohort	modelled
+healthy-life-expectancy-female	who	WHOSIS_000002;SEX_FMLE	life	Healthy life expectancy at birth, female	years	years	1	period life table, adjusted for time in poor health	Years lived in full health by a hypothetical female cohort	Births in the hypothetical cohort	modelled
+healthy-life-expectancy-male	who	WHOSIS_000002;SEX_MLE	life	Healthy life expectancy at birth, male	years	years	1	period life table, adjusted for time in poor health	Years lived in full health by a hypothetical male cohort	Births in the hypothetical cohort	modelled
+life-expectancy-60	who	WHOSIS_000015;SEX_BTSX	life,population	Life expectancy at age 60	further years	years	1	period life table	Person-years lived after age 60 by a hypothetical cohort	People in the cohort who reach 60	modelled
+life-expectancy-who	who	WHOSIS_000001;SEX_BTSX	life	Life expectancy at birth, WHO life tables	years	years	1	period life table	Person-years lived by a hypothetical cohort at this year's death rates	Births in the hypothetical cohort	modelled
+death-rate	wdi	SP.DYN.CDRT.IN	mortality,population	Crude death rate	deaths per 1,000 people	rate	1	crude	Deaths in the year	Midyear population	modelled
+adult-mortality-female	wdi	SP.DYN.AMRT.FE	mortality	Adult mortality, female	per 1,000 women alive at 15	rate	0	period life table	Women expected to die between 15 and 60 at this year's rates	Women alive at 15	modelled
+adult-mortality-male	wdi	SP.DYN.AMRT.MA	mortality	Adult mortality, male	per 1,000 men alive at 15	rate	0	period life table	Men expected to die between 15 and 60 at this year's rates	Men alive at 15	modelled
+premature-ncd-mortality	wdi	SH.DYN.NCOM.ZS	mortality,chronic	Premature mortality from four major chronic diseases	% dying between 30 and 70	share	1	period life table	People aged 30 expected to die before 70 from cardiovascular disease, cancer, diabetes or chronic respiratory disease	People alive at 30	modelled
+premature-ncd-mortality-female	wdi	SH.DYN.NCOM.FE.ZS	mortality,chronic	Premature chronic disease mortality, female	% dying between 30 and 70	share	1	period life table	Women aged 30 expected to die before 70 from the four diseases	Women alive at 30	modelled
+premature-ncd-mortality-male	wdi	SH.DYN.NCOM.MA.ZS	mortality,chronic	Premature chronic disease mortality, male	% dying between 30 and 70	share	1	period life table	Men aged 30 expected to die before 70 from the four diseases	Men alive at 30	modelled
+ncd-mortality-std	who	WHS2_131;SEX_BTSX	mortality,chronic	Chronic disease death rate, age-standardized	per 100,000 people	rate	0	age-standardized: WHO World Standard	Deaths from noncommunicable diseases, by age	Population, by age, weighted to the WHO World Standard	modelled
+deaths-ncd-share	wdi	SH.DTH.NCOM.ZS	mortality,chronic	Deaths from chronic diseases	% of all deaths	share	1	crude	Deaths from noncommunicable diseases	All deaths	modelled
+deaths-communicable-share	wdi	SH.DTH.COMM.ZS	mortality	Deaths from infectious, maternal, newborn and nutritional causes	% of all deaths	share	1	crude	Deaths from these causes	All deaths	modelled
+deaths-injury-share	wdi	SH.DTH.INJR.ZS	mortality	Deaths from injuries	% of all deaths	share	1	crude	Deaths from injuries	All deaths	modelled
+road-traffic-deaths	wdi	SH.STA.TRAF.P5	mortality	Road traffic death rate	per 100,000 people	rate	1	crude	Deaths from road traffic injury	Population	modelled
+poisoning-deaths	wdi	SH.STA.POIS.P5	mortality	Unintentional poisoning death rate	per 100,000 people	rate	2	crude	Deaths from unintentional poisoning	Population	modelled
+tuberculosis-incidence	wdi	SH.TBS.INCD	mortality,performance	Tuberculosis incidence	new cases per 100,000 people	rate	0	crude	Estimated new and relapse cases in the year	Population	modelled
+hiv-incidence	wdi	SH.HIV.INCD.TL.P3	mortality	HIV incidence	new infections per 1,000 uninfected people	rate	2	crude	New HIV infections in the year	Uninfected population	modelled
+hiv-prevalence	wdi	SH.DYN.AIDS.ZS	mortality	HIV prevalence, ages 15–49	% of people ages 15–49	share	1	crude	People ages 15–49 living with HIV	Population ages 15–49	modelled
+malaria-incidence	wdi	SH.MLR.INCD.P3	mortality	Malaria incidence	cases per 1,000 people at risk	rate	1	crude	Estimated new malaria cases	Population living where malaria is transmitted	modelled
+preventable-mortality-eu	eurostat	hlth_cd_apr;mortalit=PRVT;icd10=TOTAL;sex=T;unit=RT	mortality,performance	Preventable mortality, Europe	per 100,000 people under 75	rate	1	age-standardized: European Standard Population 2013	Deaths before 75 from causes avoidable through public health and prevention	Population under 75, weighted to the European Standard Population	admin
+treatable-mortality-eu	eurostat	hlth_cd_apr;mortalit=TRT;icd10=TOTAL;sex=T;unit=RT	mortality,performance	Treatable mortality, Europe	per 100,000 people under 75	rate	1	age-standardized: European Standard Population 2013	Deaths before 75 from causes avoidable through timely health care	Population under 75, weighted to the European Standard Population	admin
+hospital-beds	wdi	SH.MED.BEDS.ZS	infrastructure	Hospital beds	per 1,000 people	rate	1	crude	Inpatient beds in public, private, general and specialized hospitals	Population	admin
+physicians	wdi	SH.MED.PHYS.ZS	infrastructure	Physicians	per 1,000 people	rate	1	crude	Generalist and specialist medical practitioners	Population	admin
+nurses	wdi	SH.MED.NUMW.P3	infrastructure	Nurses and midwives	per 1,000 people	rate	1	crude	Nursing and midwifery personnel	Population	admin
+community-health-workers	wdi	SH.MED.CMHW.P3	infrastructure	Community health workers	per 1,000 people	rate	2	crude	Community health workers	Population	admin
+surgical-workforce	wdi	SH.MED.SAOP.P5	infrastructure	Specialist surgical workforce	per 100,000 people	rate	1	crude	Specialist surgeons, anaesthetists and obstetricians	Population	admin
+dentists	who	HWF_0010	infrastructure	Dentists	per 10,000 people	rate	1	crude	Dentists	Population	admin
+pharmacists	who	HWF_0014	infrastructure	Pharmacists	per 10,000 people	rate	1	crude	Pharmacists	Population	admin
+hospital-density	who	DEVICES00	infrastructure	Hospitals	per 100,000 people	rate	2	crude	Hospitals	Population	admin
+health-spending-gdp	wdi	SH.XPD.CHEX.GD.ZS	expenditure	Health spending as a share of GDP	% of GDP	share	1	n/a	Current health expenditure, excluding capital investment	Gross domestic product	admin
+health-spending-pc	wdi	SH.XPD.CHEX.PC.CD	expenditure	Health spending per person (current US$)	current US$ per person	money-nominal	0	n/a	Current health expenditure converted at market exchange rates	Population	admin
+health-spending-pc-ppp	wdi	SH.XPD.CHEX.PP.CD	expenditure	Health spending per person, price-adjusted (PPP)	current international $ per person	money-ppp	0	n/a	Current health expenditure converted at purchasing power parity	Population	admin
+government-health-share	wdi	SH.XPD.GHED.CH.ZS	expenditure	Government share of health spending	% of health spending	share	1	n/a	Health expenditure from domestic government sources	Current health expenditure	admin
+government-health-gdp	wdi	SH.XPD.GHED.GD.ZS	expenditure	Government health spending as a share of GDP	% of GDP	share	1	n/a	Health expenditure from domestic government sources	Gross domestic product	admin
+government-health-budget	wdi	SH.XPD.GHED.GE.ZS	expenditure	Health in the government budget	% of government spending	share	1	n/a	Health expenditure from domestic government sources	General government expenditure	admin
+government-health-pc-ppp	wdi	SH.XPD.GHED.PP.CD	expenditure	Government health spending per person (PPP)	current international $ per person	money-ppp	0	n/a	Government health expenditure at purchasing power parity	Population	admin
+private-health-share	wdi	SH.XPD.PVTD.CH.ZS	expenditure	Private share of health spending	% of health spending	share	1	n/a	Health expenditure from households, insurers, firms and non-profits	Current health expenditure	admin
+private-health-pc-ppp	wdi	SH.XPD.PVTD.PP.CD	expenditure	Private health spending per person (PPP)	current international $ per person	money-ppp	0	n/a	Private health expenditure at purchasing power parity	Population	admin
+out-of-pocket-share	wdi	SH.XPD.OOPC.CH.ZS	expenditure,equity	Out-of-pocket share of health spending	% of health spending	share	1	n/a	Direct payments by households at the point of care	Current health expenditure	admin
+out-of-pocket-pc-ppp	wdi	SH.XPD.OOPC.PP.CD	expenditure	Out-of-pocket spending per person (PPP)	current international $ per person	money-ppp	0	n/a	Direct household payments at purchasing power parity	Population	admin
+external-health-share	wdi	SH.XPD.EHEX.CH.ZS	expenditure	External aid share of health spending	% of health spending	share	1	n/a	Health expenditure financed from abroad	Current health expenditure	admin
+health-capital-gdp	hnp	SH.XPD.KHEX.GD.ZS	expenditure	Capital health spending	% of GDP	share	2	n/a	Investment in health infrastructure, equipment and vehicles	Gross domestic product	admin
+gdp-per-capita-ppp	wdi	NY.GDP.PCAP.PP.KD	expenditure,equity	GDP per person, price-adjusted (constant PPP)	constant international $ per person	money-ppp	0	n/a	Gross domestic product at purchasing power parity, adjusted for inflation	Population	admin
+gdp-per-capita	wdi	NY.GDP.PCAP.CD	expenditure	GDP per person (current US$)	current US$ per person	money-nominal	0	n/a	Gross domestic product at market exchange rates	Population	admin
+population-total	wdi	SP.POP.TOTL	population	Total population	people	count	0	n/a	Residents at midyear, whatever their legal status	None: this is a count	modelled
+population-growth	wdi	SP.POP.GROW	population	Population growth	% per year	growth	2	n/a	Change in population over the year	Population a year earlier	modelled
+population-0-14	wdi	SP.POP.0014.TO.ZS	population	Population ages 0–14	% of population	share	1	n/a	People ages 0–14	Total population	modelled
+population-15-64	wdi	SP.POP.1564.TO.ZS	population	Population ages 15–64	% of population	share	1	n/a	People ages 15–64	Total population	modelled
+population-65-plus	wdi	SP.POP.65UP.TO.ZS	population	Population ages 65 and over	% of population	share	1	n/a	People ages 65 and over	Total population	modelled
+dependency-ratio	wdi	SP.POP.DPND	population	Dependency ratio	per 100 people ages 15–64	rate	1	n/a	People under 15 or over 64	People ages 15–64	modelled
+dependency-ratio-old	wdi	SP.POP.DPND.OL	population	Old-age dependency ratio	per 100 people ages 15–64	rate	1	n/a	People over 64	People ages 15–64	modelled
+dependency-ratio-young	wdi	SP.POP.DPND.YG	population	Child dependency ratio	per 100 people ages 15–64	rate	1	n/a	People under 15	People ages 15–64	modelled
+fertility-rate	wdi	SP.DYN.TFRT.IN	population	Fertility rate	births per woman	rate	2	n/a	Births a woman would have at this year's age-specific rates	One woman living through her childbearing years	modelled
+adolescent-fertility	wdi	SP.ADO.TFRT	population,maternal	Adolescent birth rate	births per 1,000 women ages 15–19	rate	1	n/a	Births to women ages 15–19	Women ages 15–19	modelled
+birth-rate	wdi	SP.DYN.CBRT.IN	population	Crude birth rate	births per 1,000 people	rate	1	crude	Live births in the year	Midyear population	modelled
+urban-population	wdi	SP.URB.TOTL.IN.ZS	population	Urban population	% of population	share	1	n/a	People living in areas the national office defines as urban	Total population	modelled
+population-density	wdi	EN.POP.DNST	population	Population density	people per km² of land	rate	1	n/a	Midyear population	Land area	modelled
+net-migration	wdi	SM.POP.NETM	population	Net migration	people	balance	0	n/a	Immigrants minus emigrants over the year	None: this is a balance	modelled
+migrant-stock	wdi	SM.POP.TOTL.ZS	population	International migrants	% of population	share	1	n/a	Residents born abroad, or foreign citizens where birthplace is unknown	Total population	modelled
+sex-ratio-birth	wdi	SP.POP.BRTH.MF	population	Sex ratio at birth	boys per girl	rate	3	n/a	Male births	Female births	modelled
+maternal-mortality	wdi	SH.STA.MMRT	maternal,mortality	Maternal mortality ratio	deaths per 100,000 live births	rate	0	ratio	Deaths from pregnancy-related causes during pregnancy or within 42 days of its end	Live births	modelled
+maternal-mortality-national	wdi	SH.STA.MMRT.NE	maternal	Maternal mortality ratio, national estimates	deaths per 100,000 live births	rate	0	ratio	Maternal deaths reported by the country, by its own method	Live births	mixed
+maternal-mortality-who	who	MDG_0000000026	maternal	Maternal mortality ratio, with uncertainty	deaths per 100,000 live births	rate	0	ratio	Deaths from pregnancy-related causes during pregnancy or within 42 days of its end	Live births	modelled
+maternal-lifetime-risk	wdi	SH.MMR.RISK.ZS	maternal	Lifetime risk of maternal death	% of 15-year-old girls	share	2	risk	Girls expected to die from a maternal cause at this year's rates	Girls alive at 15	modelled
+skilled-birth	wdi	SH.STA.BRTC.ZS	maternal,performance	Births attended by skilled staff	% of births	share	1	n/a	Births attended by a doctor, nurse or midwife	Live births in the survey or register period	mixed
+prenatal-care	wdi	SH.STA.ANVC.ZS	maternal	Prenatal care, at least one visit	% of pregnant women	share	1	n/a	Women seen at least once by skilled staff during pregnancy	Women with a live birth in the survey period	survey
+prenatal-care-four	who	WHS4_154	maternal	Prenatal care, at least four visits	% of women with a birth	share	1	n/a	Women with four or more visits during pregnancy	Women with a live birth in the survey period	survey
+modern-contraception-demand	wdi	SH.FPL.SATM.ZS	maternal	Family planning need met by modern methods	% of married women with need	share	1	n/a	Married women using a modern method	Married women who want to delay or stop childbearing	survey
+neonatal-mortality	wdi	SH.DYN.NMRT	child,mortality	Newborn mortality	deaths per 1,000 live births	rate	1	probability	Deaths in the first 28 days	Live births	modelled
+infant-mortality	wdi	SP.DYN.IMRT.IN	child,mortality	Infant mortality	deaths per 1,000 live births	rate	1	probability	Deaths before the first birthday	Live births	modelled
+under5-mortality	wdi	SH.DYN.MORT	child,mortality	Under-five mortality	deaths per 1,000 live births	rate	1	probability	Children expected to die before their fifth birthday at this year's rates	Live births	modelled
+under5-mortality-female	wdi	SH.DYN.MORT.FE	child	Under-five mortality, girls	deaths per 1,000 live births	rate	1	probability	Girls expected to die before their fifth birthday	Live-born girls	modelled
+under5-mortality-male	wdi	SH.DYN.MORT.MA	child	Under-five mortality, boys	deaths per 1,000 live births	rate	1	probability	Boys expected to die before their fifth birthday	Live-born boys	modelled
+under5-deaths	wdi	SH.DTH.MORT	child	Deaths of children under five	deaths	count	0	n/a	Deaths before the fifth birthday	None: this is a count	modelled
+child-mortality-5-14	wdi	SH.DYN.0509	child	Mortality at ages 5–9	deaths per 1,000 children aged 5	rate	1	probability	Children expected to die between 5 and 10	Children alive at 5	modelled
+stillbirth-rate	hnp	SH.DYN.STLB	maternal,child	Stillbirth rate	per 1,000 total births	rate	1	rate	Babies born with no sign of life at 28 weeks or more	Live births and stillbirths	modelled
+low-birthweight	wdi	SH.STA.BRTW.ZS	child,nutrition	Low birthweight	% of births	share	1	n/a	Newborns under 2,500 grams	Live births	modelled
+immunization-dpt	wdi	SH.IMM.IDPT	child,performance	Vaccination: diphtheria, tetanus, pertussis	% of children ages 12–23 months	share	0	n/a	Children who received three doses	Children ages 12–23 months	mixed
+immunization-measles	wdi	SH.IMM.MEAS	child,performance	Vaccination: measles, first dose	% of children ages 12–23 months	share	0	n/a	Children who received a first dose	Children ages 12–23 months	mixed
+immunization-measles-2	who	MCV2	child	Vaccination: measles, second dose	% of children at the scheduled age	share	0	n/a	Children who received a second dose	Children at the nationally recommended age	mixed
+immunization-hepb	wdi	SH.IMM.HEPB	child	Vaccination: hepatitis B	% of one-year-olds	share	0	n/a	Children who received three doses	One-year-old children	mixed
+breastfeeding	wdi	SH.STA.BFED.ZS	child,nutrition	Exclusive breastfeeding	% of infants under 6 months	share	1	n/a	Infants fed only breast milk in the previous 24 hours	Infants under 6 months	survey
+birth-registration	wdi	SP.REG.BRTH.ZS	child,equity	Birth registration	% of children under five	share	1	n/a	Children under five whose birth was registered	Children under five	survey
+diabetes	wdi	SH.STA.DIAB.ZS	chronic	Diabetes prevalence, ages 20–79	% of adults ages 20–79	share	1	age-standardized: see source	Adults ages 20–79 with type 1 or type 2 diabetes	Adults ages 20–79	modelled
+diabetes-who	who	NCD_DIABETES_PREVALENCE_AGESTD;SEX_BTSX;AGEGROUP_YEARS18-PLUS	chronic	Diabetes prevalence, adults 18 and over (WHO)	% of adults 18 and over	share	1	age-standardized: WHO World Standard	Adults with high blood glucose or HbA1c, or taking diabetes medicine	Adults 18 and over, weighted to the WHO World Standard	modelled
+hypertension	who	NCD_HYP_PREVALENCE_A;SEX_BTSX	chronic	High blood pressure, ages 30–79	% of adults ages 30–79	share	1	age-standardized: WHO World Standard	Adults with blood pressure of 140/90 or more, or taking medicine for it	Adults ages 30–79, weighted to the WHO World Standard	modelled
+hypertension-treated	who	NCD_HYP_TREATMENT_A;SEX_BTSX	chronic,performance	High blood pressure, treated	% of adults with high blood pressure	share	1	age-standardized: WHO World Standard	Adults with high blood pressure taking medicine for it	Adults ages 30–79 with high blood pressure	modelled
+hypertension-controlled	who	NCD_HYP_CONTROL_A;SEX_BTSX	chronic,performance	High blood pressure, under control	% of adults with high blood pressure	share	1	age-standardized: WHO World Standard	Adults with high blood pressure whose reading is below 140/90	Adults ages 30–79 with high blood pressure	modelled
+obesity	who	NCD_BMI_30A;SEX_BTSX;AGEGROUP_YEARS18-PLUS	chronic,nutrition	Adult obesity, age-standardized	% of adults	share	1	age-standardized: WHO World Standard	Adults with a body mass index of 30 or more	Adults 18 and over, weighted to the WHO World Standard	modelled
+obesity-crude	who	NCD_BMI_30C;SEX_BTSX;AGEGROUP_YEARS18-PLUS	chronic	Adult obesity, crude	% of adults	share	1	crude	Adults with a body mass index of 30 or more	Adults 18 and over	modelled
+tobacco	wdi	SH.PRV.SMOK	chronic	Tobacco use	% of adults 15 and over	share	1	crude	People who use any tobacco product	People 15 and over	modelled
+tobacco-female	wdi	SH.PRV.SMOK.FE	chronic	Tobacco use, women	% of women 15 and over	share	1	crude	Women who use any tobacco product	Women 15 and over	modelled
+tobacco-male	wdi	SH.PRV.SMOK.MA	chronic	Tobacco use, men	% of men 15 and over	share	1	crude	Men who use any tobacco product	Men 15 and over	modelled
+alcohol	wdi	SH.ALC.PCAP.LI	chronic	Alcohol consumption	litres of pure alcohol per person 15 and over	rate	1	crude	Recorded and unrecorded alcohol consumed in the year	People 15 and over	modelled
+inactivity	who	NCD_PAA;SEX_BTSX;AGEGROUP_YEARS18-PLUS	chronic	Insufficient physical activity	% of adults	share	1	age-standardized: WHO World Standard	Adults below the WHO recommended level of activity	Adults 18 and over, weighted to the WHO World Standard	modelled
+blood-glucose-raised	who	NCD_GLUC_04;SEX_BTSX	chronic	Raised fasting blood glucose	% of adults	share	1	age-standardized: WHO World Standard	Adults with fasting glucose of 7.0 mmol/L or more, or on medication	Adults 18 and over, weighted to the WHO World Standard	modelled
+suicide-rate-std	who	MH_12;SEX_BTSX	mental,mortality	Suicide mortality, age-standardized	deaths per 100,000 people	rate	1	age-standardized: WHO World Standard	Deaths registered or estimated as suicide	Population, weighted to the WHO World Standard	modelled
+psychiatrists	who	MH_6	mental,infrastructure	Psychiatrists in mental health care	per 100,000 people	rate	2	crude	Psychiatrists working in the mental health sector	Population	admin
+psychologists	who	MH_9	mental,infrastructure	Psychologists in mental health care	per 100,000 people	rate	2	crude	Psychologists working in the mental health sector	Population	admin
+mental-health-nurses	who	MH_7	mental,infrastructure	Nurses in mental health care	per 100,000 people	rate	2	crude	Nurses working in the mental health sector	Population	admin
+mental-health-social-workers	who	MH_8	mental	Social workers in mental health care	per 100,000 people	rate	2	crude	Social workers in the mental health sector	Population	admin
+mental-health-outpatient	who	MH_10	mental,infrastructure	Mental health outpatient facilities	per 100,000 people	rate	2	crude	Outpatient facilities for mental health	Population	admin
+mental-hospital-beds	who	MH_16	mental,infrastructure	Beds in mental hospitals	per 100,000 people	rate	1	crude	Beds in mental hospitals	Population	admin
+mental-health-budget	who	MH_4	mental,expenditure	Mental health in government health spending	% of government health spending	share	2	n/a	Government spending on mental health	Government spending on health	admin
+depressive-symptoms-eu	eurostat	hlth_ehis_mh1e;hlth_pb=DPR;sex=T;age=TOTAL;isced11=TOTAL;unit=PC	mental	Depressive symptoms, Europe	% of people 15 and over	share	1	crude	People whose answers to the PHQ-8 questionnaire suggest a depressive disorder	Survey respondents 15 and over, weighted	survey
+life-satisfaction-eu	eurostat	ilc_pw01;indic_wb=LIFESAT;sex=T;age=Y_GE16;isced11=TOTAL;unit=RTG	mental	Life satisfaction, Europe	average rating (0–10)	index	1	crude	Sum of self-reported ratings from 0 to 10	Survey respondents 16 and over, weighted	survey
+undernourishment	wdi	SN.ITK.DEFC.ZS	nutrition	Undernourishment	% of population	share	1	n/a	People whose usual food intake is below their energy needs	Population	modelled
+food-insecurity	wdi	SN.ITK.MSFI.ZS	nutrition,equity	Moderate or severe food insecurity	% of population	share	1	n/a	People in households unsure of getting enough food, or running out	Population	survey
+food-insecurity-severe	wdi	SN.ITK.SVFI.ZS	nutrition,equity	Severe food insecurity	% of population	share	1	n/a	People in households that ran out of food or went a day without eating	Population	survey
+stunting	wdi	SH.STA.STNT.ME.ZS	nutrition,child	Child stunting	% of children under five	share	1	n/a	Children more than two standard deviations below the median height for age	Children under five	modelled
+wasting	wdi	SH.STA.WAST.ZS	nutrition,child	Child wasting	% of children under five	share	1	n/a	Children more than two standard deviations below the median weight for height	Children under five	survey
+child-overweight	wdi	SH.STA.OWGH.ME.ZS	nutrition,child	Child overweight	% of children under five	share	1	n/a	Children more than two standard deviations above the median weight for height	Children under five	modelled
+child-underweight	wdi	SH.STA.MALN.ZS	nutrition,child	Child underweight	% of children under five	share	1	n/a	Children more than two standard deviations below the median weight for age	Children under five	survey
+anemia-women	wdi	SH.ANM.ALLW.ZS	nutrition,maternal	Anemia in women, ages 15–49	% of women ages 15–49	share	1	n/a	Women with hemoglobin below the WHO threshold	Women ages 15–49	modelled
+anemia-children	wdi	SH.ANM.CHLD.ZS	nutrition,child	Anemia in young children	% of children ages 6–59 months	share	1	n/a	Children with hemoglobin below the WHO threshold	Children ages 6–59 months	modelled
+vitamin-a	wdi	SN.ITK.VITA.ZS	nutrition,child	Vitamin A supplementation	% of children ages 6–59 months	share	0	n/a	Children who received two doses in the year	Children ages 6–59 months	admin
+iodized-salt	wdi	SN.ITK.SALT.ZS	nutrition	Households using iodized salt	% of households	share	1	n/a	Households with salt that contains iodine	Households in the survey	survey
+pm25-exposure	wdi	EN.ATM.PM25.MC.M3	environment	Fine particle pollution (PM2.5)	µg per m³, population-weighted mean	rate	1	n/a	Ambient concentration in each place, weighted by its population	Population	modelled
+pm25-above-guideline	wdi	EN.ATM.PM25.MC.ZS	environment	People breathing air above the WHO guideline	% of population	share	1	n/a	People living where annual mean PM2.5 is above the WHO guideline value	Population	modelled
+air-pollution-deaths	wdi	SH.STA.AIRP.P5	environment,mortality	Deaths attributed to air pollution	per 100,000 people	rate	0	age-standardized: WHO World Standard	Deaths attributed to household and ambient air pollution by a risk model	Population, weighted to the WHO World Standard	modelled
+unsafe-water-deaths	wdi	SH.STA.WASH.P5	environment,mortality	Deaths attributed to unsafe water and sanitation	per 100,000 people	rate	1	crude	Deaths attributed to unsafe water, sanitation and hygiene by a risk model	Population	modelled
+drinking-water-basic	wdi	SH.H2O.BASW.ZS	environment	Basic drinking water	% of population	share	1	n/a	People with an improved source within a 30-minute round trip	Population	mixed
+drinking-water-safe	wdi	SH.H2O.SMDW.ZS	environment	Safely managed drinking water	% of population	share	1	n/a	People with an improved source at home, available when needed and free from contamination	Population	mixed
+sanitation-basic	wdi	SH.STA.BASS.ZS	environment	Basic sanitation	% of population	share	1	n/a	People with an improved toilet not shared with other households	Population	mixed
+sanitation-safe	wdi	SH.STA.SMSS.ZS	environment	Safely managed sanitation	% of population	share	1	n/a	People with an improved, unshared toilet whose waste is safely treated	Population	mixed
+handwashing	wdi	SH.STA.HYGN.ZS	environment	Basic handwashing facilities	% of population	share	1	n/a	People with soap and water at home	Population	survey
+clean-cooking	wdi	EG.CFT.ACCS.ZS	environment	Clean cooking fuels	% of population	share	1	n/a	People who mainly cook with clean fuels and technologies	Population	modelled
+slum-population	wdi	EN.POP.SLUM.UR.ZS	environment,equity	Urban population in slums	% of urban population	share	1	n/a	Urban residents without durable housing, enough space, safe water, sanitation or secure tenure	Urban population	mixed
+low-elevation	wdi	EN.POP.EL5M.ZS	environment	People living below 5 metres elevation	% of population	share	1	n/a	People living in areas less than 5 metres above sea level	Population	modelled
+gini	wdi	SI.POV.GINI	equity	Income inequality (Gini index)	index (0–100)	index	1	n/a	Area between the Lorenz curve and perfect equality	Total area under perfect equality	survey
+poverty-extreme	wdi	SI.POV.DDAY	equity	Extreme poverty	% of population	share	1	n/a	People in households below the international poverty line	Population	survey
+literacy	wdi	SE.ADT.LITR.ZS	equity	Adult literacy	% of people 15 and over	share	1	n/a	People who can read and write a short simple statement	People 15 and over	mixed
+unemployment	wdi	SL.UEM.TOTL.ZS	equity	Unemployment	% of labour force	share	1	n/a	People without work, available and looking for it	Labour force	modelled
+water-rural	wdi	SH.H2O.BASW.RU.ZS	equity,environment	Basic drinking water, rural	% of rural population	share	1	n/a	Rural people with basic drinking water	Rural population	mixed
+water-urban	wdi	SH.H2O.BASW.UR.ZS	equity,environment	Basic drinking water, urban	% of urban population	share	1	n/a	Urban people with basic drinking water	Urban population	mixed
+sanitation-rural	wdi	SH.STA.BASS.RU.ZS	equity,environment	Basic sanitation, rural	% of rural population	share	1	n/a	Rural people with basic sanitation	Rural population	mixed
+sanitation-urban	wdi	SH.STA.BASS.UR.ZS	equity,environment	Basic sanitation, urban	% of urban population	share	1	n/a	Urban people with basic sanitation	Urban population	mixed
+birth-registration-rural	wdi	SP.REG.BRTH.RU.ZS	equity,child	Birth registration, rural	% of rural children under five	share	1	n/a	Rural children under five whose birth was registered	Rural children under five	survey
+birth-registration-urban	wdi	SP.REG.BRTH.UR.ZS	equity,child	Birth registration, urban	% of urban children under five	share	1	n/a	Urban children under five whose birth was registered	Urban children under five	survey
+unmet-need-eu	eurostat	hlth_silc_08;reason=TOOEFW;quant_inc=TOTAL;sex=T;age=Y_GE16;unit=PC	equity,performance	Unmet need for medical care, Europe	% of people 16 and over	share	1	crude	People who went without a needed examination because of cost, distance or waiting	Survey respondents 16 and over, weighted	survey
+good-health-eu	eurostat	hlth_silc_10;levels=VG_G;quant_inc=TOTAL;sex=T;age=Y_GE16;unit=PC	equity	Good self-rated health, Europe	% of people 16 and over	share	1	crude	People who rate their health good or very good	Survey respondents 16 and over, weighted	survey
+uhc-index	wdi	SH_UHC_SCI	performance	Universal health coverage index	index (0–100)	index	0	n/a	Geometric mean of coverage scores for 14 tracer services	None: this is an index	modelled
+uhc-maternal-child	wdi	SH_UHC_SCI_RMNCH	performance,maternal	UHC index: maternal and child health	index (0–100)	index	0	n/a	Mean of tracer scores for maternal, newborn and child services	None: this is an index	modelled
+uhc-infectious	wdi	SH_UHC_SCI_ID	performance	UHC index: infectious diseases	index (0–100)	index	0	n/a	Mean of tracer scores for infectious disease services	None: this is an index	modelled
+uhc-chronic	wdi	SH_UHC_SCI_NCD	performance,chronic	UHC index: chronic diseases	index (0–100)	index	0	n/a	Mean of tracer scores for chronic disease services	None: this is an index	modelled
+uhc-capacity	wdi	SH_UHC_SCI_CAPACITY	performance,infrastructure	UHC index: service capacity	index (0–100)	index	0	n/a	Mean of tracer scores for beds, staff and health security	None: this is an index	modelled
+financial-hardship	wdi	SH_UHC_FH40	performance,expenditure,equity	Financial hardship from health costs	% of population	share	1	n/a	People in households whose health payments are large or push them towards poverty	Population	survey
+catastrophic-10	who	FINPROTECTION_CATA_TOT_10_POP;RESIDENCEAREATYPE_TOTL	performance,expenditure	Health costs above 10% of household budget	% of population	share	1	n/a	People in households spending more than 10% of the total budget on health	Population	survey
+surgery-cost-risk	wdi	SH.SGR.CRSK.ZS	performance,expenditure	Risk of catastrophic cost from surgery	% of people	share	1	n/a	People for whom surgery would cost more than 10% of income	Population	modelled
+tb-treatment-success	wdi	SH.TBS.CURE.ZS	performance	Tuberculosis treatment success	% of new cases	share	0	n/a	New cases cured or completing treatment	New cases registered in the year	admin
+hiv-treatment	wdi	SH.HIV.ARTC.ZS	performance	HIV treatment coverage	% of people living with HIV	share	0	n/a	People receiving antiretroviral therapy	People living with HIV	modelled
+surgical-procedures	wdi	SH.SGR.PROC.P5	performance	Surgical procedures	per 100,000 people	rate	0	crude	Procedures in an operating theatre in the year	Population	mixed
+death-registration	wdi	SP.REG.DTHS.ZS	performance,historical	Death registration with cause	% of deaths	share	0	n/a	Deaths registered with cause-of-death information	Estimated deaths	admin
+rd-spending	wdi	GB.XPD.RSDV.GD.ZS	innovation	Research and development spending	% of GDP	share	2	n/a	Public and private spending on research and development, all fields	Gross domestic product	admin
+researchers	wdi	SP.POP.SCIE.RD.P6	innovation	Researchers	per million people	rate	0	n/a	Full-time equivalent researchers, all fields	Population	admin
+journal-articles	wdi	IP.JRN.ARTC.SC	innovation	Scientific and technical articles	articles	count	0	n/a	Articles in science and engineering, including medicine, by author address	None: this is a count	admin
+mri-units	who	DEVICES08	innovation,infrastructure	MRI units	per million people	rate	2	crude	Magnetic resonance imaging units	Population	admin
+ct-units	who	DEVICES09	innovation,infrastructure	CT scanners	per million people	rate	2	crude	Computed tomography units	Population	admin
+radiotherapy-units	who	DEVICES22	innovation,infrastructure	Radiotherapy units	per million people	rate	2	crude	Radiotherapy units	Population	admin
