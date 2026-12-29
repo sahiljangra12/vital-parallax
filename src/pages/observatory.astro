@@ -23,7 +23,7 @@ import Base from '@/layouts/Base.astro';
     <dl class="spec" id="ex-meta" style="margin-top:22px"></dl><p class="small muted" id="ex-source" style="margin-top:18px"></p></div></div></div>
 </Base>
 <style is:global>
-.stagebox{aspect-ratio:2.04;min-height:300px;display:grid;place-items:center}.stagebox>canvas{position:absolute;inset:0}.stagebox:has(canvas){aspect-ratio:1.42;max-height:min(74dvh,760px);width:100%}.zoom{position:absolute;right:0;bottom:8px;display:grid;gap:6px}.time{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:12px;align-items:center;margin:14px 0 16px}#ex-main:fullscreen{background:var(--bg);padding:24px 32px;overflow:auto}
-@media(max-width:900px){.stagebox{min-height:0}.stagebox:has(canvas){aspect-ratio:1}}
+.stagebox{aspect-ratio:2.04;min-height:300px;display:grid;place-items:center}.stagebox>canvas{position:absolute;inset:0}.stagebox:has(canvas),.stagebox:empty{aspect-ratio:1.42;max-height:min(74dvh,760px);width:100%}.zoom{position:absolute;right:0;bottom:8px;display:grid;gap:6px}.time{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:12px;align-items:center;margin:14px 0 16px}#ex-main:fullscreen{background:var(--bg);padding:24px 32px;overflow:auto}
+@media(max-width:900px){.stagebox{min-height:0}.stagebox:has(canvas),.stagebox:empty{aspect-ratio:1}}
 </style>
 <script>import '@/scripts/sheet'; import '@/scripts/explore';</script>

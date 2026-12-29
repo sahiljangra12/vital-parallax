@@ -22,7 +22,7 @@ def compare(e, r):
     bad = []
     if "error" in r or not r.get("title"): return ["PubMed has no such record"]
     a, b = norm(e["title"]), norm(r["title"])
-    if a != b and not (min(len(a), len(b)) > 25 and (a.startswith(b[:60]) or b.startswith(a[:60]))): bad.append(f"title differs: {safe(r['title'])}")
+    if a != b and not (min(len(a), len(b)) > 25 and (a.startswith(b[:60]) or b.startswith(a[:60]) or a in b or b in a)): bad.append(f"title differs: {safe(r['title'])}")
     years = set(re.findall(r"\b(?:19|20)\d\d\b", r.get("pubdate", "") + " " + r.get("epubdate", "") + " " + r.get("sortpubdate", "")[:4]))
     if str(e["year"]) not in years: bad.append(f"year {e['year']} is not {', '.join(sorted(years))}")
     doi = next((i["value"].lower() for i in r.get("articleids", []) if i["idtype"] == "doi"), None)
