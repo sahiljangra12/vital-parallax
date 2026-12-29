@@ -1,0 +1,453 @@
+{
+  "id" : "w9j2-ggv5",
+  "name" : "NCHS - Death rates and life expectancy at birth",
+  "assetType" : "dataset",
+  "attribution" : "NCHS/DVS",
+  "averageRating" : 0,
+  "category" : "National Center for Health Statistics",
+  "createdAt" : 1436463600,
+  "description" : "This dataset of U.S. mortality trends since 1900 highlights the differences in age-adjusted death rates and life expectancy at birth by race and sex.\n\nAge-adjusted death rates (deaths per 100,000) after 1998 are calculated based on the 2000 U.S. standard population. Populations used for computing death rates for 2011–2017 are postcensal estimates based on the 2010 census, estimated as of July 1, 2010. Rates for census years are based on populations enumerated in the corresponding censuses. Rates for noncensus years between 2000 and 2010 are revised using updated intercensal population estimates and may differ from rates previously published. Data on age-adjusted death rates prior to 1999 are taken from historical data (see References below).\n\nLife expectancy data are available up to 2017. Due to changes in categories of race used in publications, data are not available for the black population consistently before 1968, and not at all before 1960. More information on historical data on age-adjusted death rates is available at https://www.cdc.gov/nchs/nvss/mortality/hist293.htm.\n\nSOURCES\n\nCDC/NCHS, National Vital Statistics System, historical data, 1900-1998 (see https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm); CDC/NCHS, National Vital Statistics System, mortality data (see http://www.cdc.gov/nchs/deaths.htm); and CDC WONDER (see http://wonder.cdc.gov).\n\nREFERENCES\n\n1. National Center for Health Statistics, Data Warehouse. Comparability of cause-of-death between ICD revisions. 2008. Available from: http://www.cdc.gov/nchs/nvss/mortality/comparability_icd.htm.\n\n2. National Center for Health Statistics. Vital statistics data available. Mortality multiple cause files. Hyattsville, MD: National Center for Health Statistics. Available from: https://www.cdc.gov/nchs/data_access/vitalstatsonline.htm.\n\n3. Kochanek KD, Murphy SL, Xu JQ, Arias E. Deaths: Final data for 2017. National Vital Statistics Reports; vol 68 no 9. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_09-508.pdf.\n\n4. Arias E, Xu JQ. United States life tables, 2017. National Vital Statistics Reports; vol 68 no 7. Hyattsville, MD: National Center for Health Statistics. 2019. Available from: https://www.cdc.gov/nchs/data/nvsr/nvsr68/nvsr68_07-508.pdf.\n\n5. National Center for Health Statistics. Historical Data, 1900-1998. 2009. Available from: https://www.cdc.gov/nchs/nvss/mortality_historical_data.htm.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 115451,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1528117254,
+  "licenseId" : "USGOV_WORKS",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 26694138,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1504105286,
+  "publicationGroup" : 3466916,
+  "publicationStage" : "published",
+  "rowClass" : "",
+  "rowsUpdatedAt" : 1599577329,
+  "tableId" : 14432238,
+  "totalTimesRated" : 0,
+  "viewCount" : 84444,
+  "viewLastModified" : 1797287062,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1504105286,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 740919,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1504105286,
+    "targetAudience" : "public",
+    "workflowId" : 2100,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "ki96-txhe",
+      "displayName" : "NCHS"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 318015785,
+    "name" : "Year",
+    "dataTypeName" : "number",
+    "fieldName" : "year",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 29634418,
+    "width" : 148,
+    "cachedContents" : {
+      "largest" : "2018",
+      "non_null" : "1071",
+      "average" : "1957.5",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1972",
+        "count" : "9"
+      }, {
+        "item" : "2000",
+        "count" : "9"
+      }, {
+        "item" : "1951",
+        "count" : "9"
+      }, {
+        "item" : "1970",
+        "count" : "9"
+      }, {
+        "item" : "1931",
+        "count" : "9"
+      }, {
+        "item" : "1934",
+        "count" : "9"
+      }, {
+        "item" : "1907",
+        "count" : "9"
+      }, {
+        "item" : "1961",
+        "count" : "9"
+      }, {
+        "item" : "1952",
+        "count" : "9"
+      }, {
+        "item" : "2017",
+        "count" : "9"
+      }, {
+        "item" : "1981",
+        "count" : "9"
+      }, {
+        "item" : "1976",
+        "count" : "9"
+      }, {
+        "item" : "2018",
+        "count" : "9"
+      }, {
+        "item" : "1937",
+        "count" : "9"
+      }, {
+        "item" : "1998",
+        "count" : "9"
+      }, {
+        "item" : "1974",
+        "count" : "9"
+      }, {
+        "item" : "1936",
+        "count" : "9"
+      }, {
+        "item" : "1973",
+        "count" : "9"
+      }, {
+        "item" : "1982",
+        "count" : "9"
+      }, {
+        "item" : "1909",
+        "count" : "9"
+      } ],
+      "smallest" : "1900",
+      "not_null" : "1062",
+      "count" : "1071",
+      "sum" : "2043630",
+      "cardinality" : "119"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "true",
+      "align" : "right"
+    }
+  }, {
+    "id" : 318015783,
+    "name" : "Race",
+    "dataTypeName" : "text",
+    "fieldName" : "race",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 29634416,
+    "width" : 148,
+    "cachedContents" : {
+      "largest" : "White",
+      "non_null" : "1071",
+      "null" : "0",
+      "top" : [ {
+        "item" : "White",
+        "count" : "357"
+      }, {
+        "item" : "Black",
+        "count" : "357"
+      }, {
+        "item" : "All Races",
+        "count" : "357"
+      } ],
+      "smallest" : "All Races",
+      "not_null" : "1062",
+      "count" : "1071",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 318015784,
+    "name" : "Sex",
+    "dataTypeName" : "text",
+    "fieldName" : "sex",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 29634417,
+    "width" : 136,
+    "cachedContents" : {
+      "largest" : "Male",
+      "non_null" : "1071",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Both Sexes",
+        "count" : "357"
+      }, {
+        "item" : "Female",
+        "count" : "357"
+      }, {
+        "item" : "Male",
+        "count" : "357"
+      } ],
+      "smallest" : "Both Sexes",
+      "not_null" : "1062",
+      "count" : "1071",
+      "cardinality" : "3"
+    },
+    "format" : { }
+  }, {
+    "id" : 318015786,
+    "name" : "Average Life Expectancy (Years)",
+    "dataTypeName" : "number",
+    "fieldName" : "average_life_expectancy",
+    "position" : 4,
+    "renderTypeName" : "number",
+    "tableColumnId" : 29634419,
+    "width" : 376,
+    "cachedContents" : {
+      "largest" : "81.4",
+      "non_null" : "1065",
+      "average" : "64.11729468599034",
+      "null" : "6",
+      "top" : [ {
+        "item" : "66.8",
+        "count" : "11"
+      }, {
+        "item" : "71.1",
+        "count" : "9"
+      }, {
+        "item" : "74.7",
+        "count" : "9"
+      }, {
+        "item" : "73.9",
+        "count" : "9"
+      }, {
+        "item" : "78.7",
+        "count" : "9"
+      }, {
+        "item" : "75.3",
+        "count" : "8"
+      }, {
+        "item" : "66.6",
+        "count" : "8"
+      }, {
+        "item" : "69.5",
+        "count" : "8"
+      }, {
+        "item" : "72",
+        "count" : "8"
+      }, {
+        "item" : "71.4",
+        "count" : "8"
+      }, {
+        "item" : "78.9",
+        "count" : "8"
+      }, {
+        "item" : "75.5",
+        "count" : "8"
+      }, {
+        "item" : "78.8",
+        "count" : "7"
+      }, {
+        "item" : "73.4",
+        "count" : "7"
+      }, {
+        "item" : "78.5",
+        "count" : "7"
+      }, {
+        "item" : "52.5",
+        "count" : "7"
+      }, {
+        "item" : "70.2",
+        "count" : "7"
+      }, {
+        "item" : "70.5",
+        "count" : "7"
+      }, {
+        "item" : "72.2",
+        "count" : "7"
+      }, {
+        "item" : "64.5",
+        "count" : "7"
+      } ],
+      "smallest" : "29.1",
+      "not_null" : "1062",
+      "count" : "1071",
+      "sum" : "66361.4",
+      "cardinality" : "379"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  }, {
+    "id" : 318015787,
+    "name" : "Age-adjusted Death Rate",
+    "dataTypeName" : "number",
+    "fieldName" : "mortality",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 29634420,
+    "width" : 208,
+    "cachedContents" : {
+      "largest" : "3845.7",
+      "non_null" : "1071",
+      "average" : "1614.076819923372",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1556.8",
+        "count" : "2"
+      }, {
+        "item" : "1354.6",
+        "count" : "2"
+      }, {
+        "item" : "1049.5",
+        "count" : "2"
+      }, {
+        "item" : "1332.5",
+        "count" : "2"
+      }, {
+        "item" : "1213.1",
+        "count" : "2"
+      }, {
+        "item" : "725.3",
+        "count" : "2"
+      }, {
+        "item" : "1529.7",
+        "count" : "2"
+      }, {
+        "item" : "855.1",
+        "count" : "2"
+      }, {
+        "item" : "2087.0",
+        "count" : "2"
+      }, {
+        "item" : "907.1",
+        "count" : "2"
+      }, {
+        "item" : "1309.0",
+        "count" : "2"
+      }, {
+        "item" : "723.6",
+        "count" : "2"
+      }, {
+        "item" : "1391.1",
+        "count" : "2"
+      }, {
+        "item" : "1570.4",
+        "count" : "2"
+      }, {
+        "item" : "1766.9",
+        "count" : "2"
+      }, {
+        "item" : "1532.0",
+        "count" : "2"
+      }, {
+        "item" : "738.3",
+        "count" : "2"
+      }, {
+        "item" : "723.9",
+        "count" : "2"
+      }, {
+        "item" : "1580.0",
+        "count" : "2"
+      }, {
+        "item" : "1012.2",
+        "count" : "2"
+      } ],
+      "smallest" : "611.3",
+      "not_null" : "1062",
+      "count" : "1071",
+      "sum" : "1685096.2",
+      "cardinality" : "1039"
+    },
+    "format" : {
+      "precisionStyle" : "standard",
+      "noCommas" : "false",
+      "precision" : "1",
+      "align" : "right"
+    }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "Public Domain U.S. Government",
+    "termsLink" : "https://www.usa.gov/government-works"
+  },
+  "metadata" : {
+    "rdfSubject" : "0",
+    "rdfClass" : "",
+    "custom_fields" : {
+      "Data Quality" : {
+        "Suggested Citation" : "National Center for Health Statistics. NCHS - Death rates and life expectancy at birth. Date accessed [Last accessed date]. Available from https://data.cdc.gov/d/w9j2-ggv5."
+      },
+      "Common Core" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Homepage" : "https://www.cdc.gov/nchs/data-visualization/mortality-trends/index.htm",
+        "Contact Name" : "National Center for Health Statistics",
+        "Issued" : "2015-07-09",
+        "Update Frequency" : "irregular",
+        "Temporal Applicability" : "1900/2017",
+        "Program Code" : "009:020",
+        "Geographic Coverage" : "United States",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      },
+      "Common Core 3" : {
+        "Contact Email" : "cdcinfo@cdc.gov",
+        "Geographic Name" : "United States",
+        "Contact Name" : "National Center for Health Statistics",
+        "Access Rights" : "public",
+        "Update Frequency" : "irregular",
+        "Temporal Applicability" : "1900/2017",
+        "Program Code" : "009:020",
+        "Restriction Status" : "public",
+        "Publisher" : "National Center for Health Statistics",
+        "Bureau Code" : "009:20",
+        "Public Access Level" : "public"
+      }
+    },
+    "rowLabel" : "Average life expectancy, age-adjusted death rate by sex, race and year",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "table" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "ki96-txhe",
+    "displayName" : "NCHS",
+    "profileImageUrlLarge" : "/api/users/ki96-txhe/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/ki96-txhe/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/ki96-txhe/profile_images/TINY",
+    "screenName" : "NCHS",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula" ]
+  },
+  "tags" : [ "death rates", "life expectancy", "mortality", "united states", "nchs" ],
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

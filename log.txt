@@ -1,0 +1,92 @@
+wb_sources.json 200 13048 Mon, 28 Dec 2026 20:48:55 GMT https://api.worldbank.org/v2/sources?format=json&per_page=100
+x2 200 1477861 Mon, 28 Dec 2026 14:21:16 GMT https://api.worldbank.org/v2/indicator?format=json&source=2&per_page=5000
+x16 200 330270 Tue, 29 Dec 2026 02:38:32 GMT https://api.worldbank.org/v2/indicator?format=json&source=16&per_page=5000
+x39 200 261689 Tue, 29 Dec 2026 19:06:16 GMT https://api.worldbank.org/v2/indicator?format=json&source=39&per_page=5000
+x40 200 98766 Tue, 29 Dec 2026 11:42:08 GMT https://api.worldbank.org/v2/indicator?format=json&source=40&per_page=5000
+x14 200 961328 Tue, 29 Dec 2026 00:51:32 GMT https://api.worldbank.org/v2/indicator?format=json&source=14&per_page=5000
+x12 200 2554298 Mon, 28 Dec 2026 20:16:32 GMT https://api.worldbank.org/v2/indicator?format=json&source=12&per_page=5000
+wb40.json 200 19071 Tue, 29 Dec 2026 19:06:18 GMT https://api.worldbank.org/v2/country/IND/indicator/SP.POP.6569.FE?source=40&format=json&per_page=200
+wb2pyr.json 200 1137 Tue, 29 Dec 2026 19:06:19 GMT https://api.worldbank.org/v2/country/IND/indicator/SP.POP.6569.FE?format=json&per_page=5
+wbmeta.json 200 2558 Mon, 28 Dec 2026 21:10:33 GMT https://api.worldbank.org/v2/sources/2/series/SH.XPD.CHEX.PP.CD/metadata?format=json
+wbmeta40.json 200 704 Tue, 29 Dec 2026 19:06:19 GMT https://api.worldbank.org/v2/sources/40/series/SP.POP.6569.FE/metadata?format=json
+wbmeta16.json 200 4441 Tue, 29 Dec 2026 19:06:19 GMT https://api.worldbank.org/v2/sources/16/series/SH.STA.MMRT/metadata?format=json
+x 200 415164 None https://ghoapi.azureedge.net/api/Indicator
+who_WHOSIS_000001.json 200 85773 None https://ghoapi.azureedge.net/api/WHOSIS_000001?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_WHOSIS_000002.json 200 85777 None https://ghoapi.azureedge.net/api/WHOSIS_000002?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_NCDMORT3070.json 200 88783 None https://ghoapi.azureedge.net/api/NCDMORT3070?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_NCD_BMI_30A.json 200 166501 None https://ghoapi.azureedge.net/api/NCD_BMI_30A?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_NCD_HYP_PREVALENCE_A.json 200 108032 None https://ghoapi.azureedge.net/api/NCD_HYP_PREVALENCE_A?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DE
+who_NCD_HYP_TREATMENT_A.json 200 107750 None https://ghoapi.azureedge.net/api/NCD_HYP_TREATMENT_A?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU
+who_NCD_HYP_CONTROL_A.json 200 106927 None https://ghoapi.azureedge.net/api/NCD_HYP_CONTROL_A?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%2
+who_NCD_DIABETES_PREVALENCE_AGESTD.json 200 251995 None https://ghoapi.azureedge.net/api/NCD_DIABETES_PREVALENCE_AGESTD?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20
+who_NCD_GLUC_04.json 200 128187 None https://ghoapi.azureedge.net/api/NCD_GLUC_04?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_WHS2_131.json 200 85432 None https://ghoapi.azureedge.net/api/WHS2_131?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_UHC_INDEX_REPORTED.json 200 27210 None https://ghoapi.azureedge.net/api/UHC_INDEX_REPORTED?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%
+who_FINPROTECTION_CATA_TOT_10_POP.json 200 29824 None https://ghoapi.azureedge.net/api/FINPROTECTION_CATA_TOT_10_POP?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20e
+who_MH_6.json 200 1178 None https://ghoapi.azureedge.net/api/MH_6?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_7.json 200 632 None https://ghoapi.azureedge.net/api/MH_7?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_8.json 200 632 None https://ghoapi.azureedge.net/api/MH_8?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_9.json 200 1178 None https://ghoapi.azureedge.net/api/MH_9?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_10.json 200 1179 None https://ghoapi.azureedge.net/api/MH_10?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_12.json 200 84555 None https://ghoapi.azureedge.net/api/MH_12?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MH_17.json 200 1179 None https://ghoapi.azureedge.net/api/MH_17?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_HWF_0001.json 200 40071 None https://ghoapi.azureedge.net/api/HWF_0001?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_HWF_0006.json 200 26453 None https://ghoapi.azureedge.net/api/HWF_0006?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_HWF_0010.json 200 38879 None https://ghoapi.azureedge.net/api/HWF_0010?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_HWF_0014.json 200 32569 None https://ghoapi.azureedge.net/api/HWF_0014?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_AIR_41.json 200 22562 None https://ghoapi.azureedge.net/api/AIR_41?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_SDGPM25.json 200 86691 None https://ghoapi.azureedge.net/api/SDGPM25?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV.json 200 94512 None https://ghoapi.azureedge.net/api/NUTRITION_ANAEMIA_REPRODUCTIVEAGE_PREV?$filter=SpatialDim%20eq%20%27IND%27%20or%20Spati
+who_NUTSTUNTINGPREV.json 200 101589 None https://ghoapi.azureedge.net/api/NUTSTUNTINGPREV?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_M_Est_tob_curr_std.json 200 45498 None https://ghoapi.azureedge.net/api/M_Est_tob_curr_std?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%
+who_SA_0000001688.json 200 29823 None https://ghoapi.azureedge.net/api/SA_0000001688?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_NCD_PAA.json 200 254424 None https://ghoapi.azureedge.net/api/NCD_PAA?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_WHS4_154.json 200 6992 None https://ghoapi.azureedge.net/api/WHS4_154?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_SDGSUICIDE.json 200 127041 None https://ghoapi.azureedge.net/api/SDGSUICIDE?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_GHED_CHEGDP_SHA2011.json 200 28435 None https://ghoapi.azureedge.net/api/GHED_CHEGDP_SHA2011?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU
+who_GHED_CHE_pc_PPP_SHA2011.json 200 98 None https://ghoapi.azureedge.net/api/GHED_CHE_pc_PPP_SHA2011?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%2
+who_WHS9_85.json 200 82 None https://ghoapi.azureedge.net/api/WHS9_85?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_WHS6_102.json 200 28496 None https://ghoapi.azureedge.net/api/WHS6_102?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+who_MDG_0000000026.json 200 45717 None https://ghoapi.azureedge.net/api/MDG_0000000026?$filter=SpatialDim%20eq%20%27IND%27%20or%20SpatialDim%20eq%20%27DEU%27
+cdc_yjkw-uj5s.json 200 8223 Thu, 04 Dec 2025 10:40:53 GMT https://data.cdc.gov/resource/yjkw-uj5s.json?$limit=3
+cdcmeta_yjkw-uj5s.json 200 169191 None https://data.cdc.gov/api/views/yjkw-uj5s.json
+cdc_cwsq-ngmh.json 200 1958 Fri, 12 Dec 2025 17:27:31 GMT https://data.cdc.gov/resource/cwsq-ngmh.json?$limit=3
+cdcmeta_cwsq-ngmh.json 200 41288 None https://data.cdc.gov/api/views/cwsq-ngmh.json
+cdc_swc5-untb.json 200 1921 Thu, 04 Dec 2025 10:35:59 GMT https://data.cdc.gov/resource/swc5-untb.json?$limit=3
+cdcmeta_swc5-untb.json 200 38929 None https://data.cdc.gov/api/views/swc5-untb.json
+cdc_w9j2-ggv5.json 200 328 Tue, 08 Sep 2020 15:02:09 GMT https://data.cdc.gov/resource/w9j2-ggv5.json?$limit=3
+cdcmeta_w9j2-ggv5.json 200 13790 None https://data.cdc.gov/api/views/w9j2-ggv5.json
+cdc_6rkc-nb2q.json 200 253 Tue, 08 Sep 2020 14:08:01 GMT https://data.cdc.gov/resource/6rkc-nb2q.json?$limit=3
+cdcmeta_6rkc-nb2q.json 200 11334 None https://data.cdc.gov/api/views/6rkc-nb2q.json
+cdc_bi63-dtpu.json 200 547 Thu, 24 Oct 2019 14:19:44 GMT https://data.cdc.gov/resource/bi63-dtpu.json?$limit=3
+cdcmeta_bi63-dtpu.json 200 16711 None https://data.cdc.gov/api/views/bi63-dtpu.json
+cdc_mpgq-jmmr.json 200 19249 Wed, 23 Dec 2026 16:42:17 GMT https://data.cdc.gov/resource/mpgq-jmmr.json?$limit=3
+cdcmeta_mpgq-jmmr.json 200 629466 None https://data.cdc.gov/api/views/mpgq-jmmr.json
+cdc_ua7e-t2fy.json 200 19249 Tue, 29 Dec 2026 14:16:31 GMT https://data.cdc.gov/resource/ua7e-t2fy.json?$limit=3
+cdcmeta_ua7e-t2fy.json 200 645406 None https://data.cdc.gov/api/views/ua7e-t2fy.json
+cdc_v6ab-adf5.json 200 214 Tue, 08 Sep 2020 14:06:39 GMT https://data.cdc.gov/resource/v6ab-adf5.json?$limit=3
+cdcmeta_v6ab-adf5.json 200 11064 None https://data.cdc.gov/api/views/v6ab-adf5.json
+places_balt.json 200 543216 Thu, 04 Dec 2025 10:40:53 GMT https://data.cdc.gov/resource/yjkw-uj5s.json?$where=countyfips='24510'&$limit=400
+places_balt_long.json 200 1875 Fri, 12 Dec 2025 17:27:31 GMT https://data.cdc.gov/resource/cwsq-ngmh.json?$where=countyfips='24510'&$limit=3
+places_md_cty.json 200 1158194 Thu, 04 Dec 2025 10:35:59 GMT https://data.cdc.gov/resource/swc5-untb.json?stateabbr=MD&$limit=2500
+acs.json 200 8764 Thu, 10 Dec 2026 16:06:31 GMT https://api.census.gov/data/missing_key.html
+acs24.json 200 8764 Thu, 10 Dec 2026 16:06:31 GMT https://api.census.gov/data/missing_key.html
+acsfile.html 200 19070 Mon, 28 Dec 2026 17:16:01 GMT https://www2.census.gov/programs-surveys/acs/summary_file/
+acs_b27.dat 200 17884943 Thu, 31 Oct 2024 14:52:11 GMT https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b19013.dat
+tract.zip 200 808800 Tue, 16 Apr 2024 12:24:28 GMT https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_24_tract_500k.zip
+tigerweb.json 200 24677 None https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_ACS2023/MapServer?f=json
+hpsa.csv 200 49480646 Tue, 29 Dec 2026 12:11:33 GMT https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv
+hpsamh.csv 200 25952936 Tue, 29 Dec 2026 12:11:19 GMT https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_MH.csv
+hc.csv 200 13225691 Tue, 29 Dec 2026 12:04:53 GMT https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv
+cms.json 200 81486 Tue, 29 Dec 2026 19:07:03 GMT https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?conditions[0][property]=state&conditions[0][value]=
+cmsmeta.json 200 1271 Tue, 29 Dec 2026 18:45:19 GMT https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u
+bnia.json 200 435 None https://data-bniajfi.opendata.arcgis.com/api/search/v1/collections/all/items?q=life%20expectancy&limit=8
+balt_hosp.json 200 102070 None https://opendata.maryland.gov/api/catalog/v1?q=hospital&limit=15
+es_unmet.json 200 28619 None https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_silc_08?format=JSON&unit=PC&age=Y_GE16&sex=T&ge
+es_avoid.json 200 93870 None https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_cd_apr?format=JSON&geo=DE&sex=T
+es_le_edu.json 200 49634 None https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_mlexpecedu?format=JSON&geo=SE&sex=T
+es_silc10.json 200 13861 None https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_silc_10?format=JSON&geo=DE&sex=T&age=Y_GE16
+epmc.json 200 196 None https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/S0140-6736(18)30994-2&format=json&resultType=c
+openalex.json 200 51389 None https://api.openalex.org/works?filter=primary_topic.field.id:36&per-page=2
+whoterms.html 200 200607 Thu, 24 Dec 2026 12:30:16 GMT https://www.who.int/about/policies/publishing/copyright
+unicef.xml 200 1526 None https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,CME,1.0/IND.CME_MRY0T4._T._T?format=csv&startPeriod=2020

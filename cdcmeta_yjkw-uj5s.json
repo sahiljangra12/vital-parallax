@@ -1,0 +1,1679 @@
+{
+  "id" : "yjkw-uj5s",
+  "name" : "PLACES: Census Tract Data (GIS Friendly Format), 2025 release",
+  "assetType" : "dataset",
+  "attribution" : "Centers for Disease Control and Prevention, National Center for Chronic Disease Prevention and Health Promotion, Division of Population Health",
+  "attributionLink" : "http://www.cdc.gov/nccdphp/dph/",
+  "averageRating" : 0,
+  "category" : "500 Cities & Places",
+  "createdAt" : 1603139045,
+  "description" : "This dataset contains model-based census tract level estimates in GIS-friendly format. PLACES covers the entire United States—50 states and the District of Columbia—at county, place, census tract, and ZIP Code Tabulation Area levels. It provides information uniformly on this large scale for local areas at four geographic levels. Estimates were provided by the Centers for Disease Control and Prevention (CDC), Division of Population Health, Epidemiology and Surveillance Branch. PLACES was funded by the Robert Wood Johnson Foundation in conjunction with the CDC Foundation. Data sources used to generate these model-based estimates are Behavioral Risk Factor Surveillance System (BRFSS) 2023 or 2022 data, Census Bureau 2020 population data, and American Community Survey (ACS) 2019-2023 or 2018–2022 estimates. The 2025 release uses 2023 BRFSS data for 35 measures and 2022 BRFSS data for 5 measures (all teeth lost, dental visits, mammograms, colorectal cancer screening,  and short sleep duration) that the survey collects data on every other year. These data can be joined with the Census tract 2023 boundary file in a GIS system to produce maps for 40 measures at the census tract level. An ArcGIS Online feature service is also available for users to make maps online or to add data to desktop GIS software.\nhttps://cdcarcgis.maps.arcgis.com/home/item.html?id=3b7221d4e47740cab9235b839fa55cd7",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 16323,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "licenseId" : "PUBLIC_DOMAIN",
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41783826,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1764844851,
+  "publicationGroup" : 17685375,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1764844763,
+  "rowsUpdatedBy" : "fjjr-gap9",
+  "tableId" : 20189637,
+  "totalTimesRated" : 0,
+  "viewCount" : 56595,
+  "viewLastModified" : 1797288216,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1690285899,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 7238214,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1690285899,
+    "targetAudience" : "public",
+    "workflowId" : 2100,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1690285899,
+      "failureCount" : 0,
+      "startedAt" : 1690285899,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "fjjr-gap9",
+      "displayName" : "CDC UserSA"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 622300508,
+    "name" : "StateAbbr",
+    "dataTypeName" : "text",
+    "description" : "State abbreviation",
+    "fieldName" : "stateabbr",
+    "position" : 1,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716558,
+    "width" : 115,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "WY",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CA",
+        "count" : "9070"
+      }, {
+        "item" : "TX",
+        "count" : "6844"
+      }, {
+        "item" : "NY",
+        "count" : "5289"
+      }, {
+        "item" : "FL",
+        "count" : "5077"
+      }, {
+        "item" : "PA",
+        "count" : "3408"
+      }, {
+        "item" : "IL",
+        "count" : "3258"
+      }, {
+        "item" : "OH",
+        "count" : "3154"
+      }, {
+        "item" : "MI",
+        "count" : "2904"
+      }, {
+        "item" : "GA",
+        "count" : "2784"
+      }, {
+        "item" : "NC",
+        "count" : "2647"
+      }, {
+        "item" : "NJ",
+        "count" : "2169"
+      }, {
+        "item" : "VA",
+        "count" : "2166"
+      }, {
+        "item" : "WA",
+        "count" : "1770"
+      }, {
+        "item" : "AZ",
+        "count" : "1740"
+      }, {
+        "item" : "IN",
+        "count" : "1685"
+      }, {
+        "item" : "TN",
+        "count" : "1682"
+      }, {
+        "item" : "MO",
+        "count" : "1648"
+      }, {
+        "item" : "MA",
+        "count" : "1597"
+      }, {
+        "item" : "WI",
+        "count" : "1525"
+      }, {
+        "item" : "MN",
+        "count" : "1500"
+      } ],
+      "smallest" : "AK",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300509,
+    "name" : "StateDesc",
+    "dataTypeName" : "text",
+    "description" : "State name",
+    "fieldName" : "statedesc",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716554,
+    "width" : 115,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "Wyoming",
+      "null" : "0",
+      "top" : [ {
+        "item" : "California",
+        "count" : "9070"
+      }, {
+        "item" : "Texas",
+        "count" : "6844"
+      }, {
+        "item" : "New York",
+        "count" : "5289"
+      }, {
+        "item" : "Florida",
+        "count" : "5077"
+      }, {
+        "item" : "Pennsylvania",
+        "count" : "3408"
+      }, {
+        "item" : "Illinois",
+        "count" : "3258"
+      }, {
+        "item" : "Ohio",
+        "count" : "3154"
+      }, {
+        "item" : "Michigan",
+        "count" : "2904"
+      }, {
+        "item" : "Georgia",
+        "count" : "2784"
+      }, {
+        "item" : "North Carolina",
+        "count" : "2647"
+      }, {
+        "item" : "New Jersey",
+        "count" : "2169"
+      }, {
+        "item" : "Virginia",
+        "count" : "2166"
+      }, {
+        "item" : "Washington",
+        "count" : "1770"
+      }, {
+        "item" : "Arizona",
+        "count" : "1740"
+      }, {
+        "item" : "Indiana",
+        "count" : "1685"
+      }, {
+        "item" : "Tennessee",
+        "count" : "1682"
+      }, {
+        "item" : "Missouri",
+        "count" : "1648"
+      }, {
+        "item" : "Massachusetts",
+        "count" : "1597"
+      }, {
+        "item" : "Wisconsin",
+        "count" : "1525"
+      }, {
+        "item" : "Minnesota",
+        "count" : "1500"
+      } ],
+      "smallest" : "Alabama",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300510,
+    "name" : "CountyName",
+    "dataTypeName" : "text",
+    "description" : "County name",
+    "fieldName" : "countyname",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716638,
+    "width" : 146,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "Ziebach",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Los Angeles",
+        "count" : "2474"
+      }, {
+        "item" : "Cook",
+        "count" : "1336"
+      }, {
+        "item" : "Harris",
+        "count" : "1117"
+      }, {
+        "item" : "Orange",
+        "count" : "1060"
+      }, {
+        "item" : "Jefferson",
+        "count" : "1011"
+      }, {
+        "item" : "Maricopa",
+        "count" : "993"
+      }, {
+        "item" : "Montgomery",
+        "count" : "956"
+      }, {
+        "item" : "Kings",
+        "count" : "807"
+      }, {
+        "item" : "Wayne",
+        "count" : "758"
+      }, {
+        "item" : "Clark",
+        "count" : "756"
+      }, {
+        "item" : "San Diego",
+        "count" : "735"
+      }, {
+        "item" : "Miami-Dade",
+        "count" : "698"
+      }, {
+        "item" : "Dallas",
+        "count" : "686"
+      }, {
+        "item" : "Queens",
+        "count" : "684"
+      }, {
+        "item" : "Washington",
+        "count" : "673"
+      }, {
+        "item" : "Suffolk",
+        "count" : "642"
+      }, {
+        "item" : "Franklin",
+        "count" : "600"
+      }, {
+        "item" : "Middlesex",
+        "count" : "549"
+      }, {
+        "item" : "Marion",
+        "count" : "530"
+      }, {
+        "item" : "Riverside",
+        "count" : "517"
+      } ],
+      "smallest" : "Abbeville",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300511,
+    "name" : "CountyFIPS",
+    "dataTypeName" : "text",
+    "description" : "County FIPS code",
+    "fieldName" : "countyfips",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716556,
+    "width" : 150,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "56045",
+      "null" : "0",
+      "top" : [ {
+        "item" : "06037",
+        "count" : "2474"
+      }, {
+        "item" : "17031",
+        "count" : "1328"
+      }, {
+        "item" : "48201",
+        "count" : "1110"
+      }, {
+        "item" : "04013",
+        "count" : "993"
+      }, {
+        "item" : "36047",
+        "count" : "776"
+      }, {
+        "item" : "06073",
+        "count" : "735"
+      }, {
+        "item" : "12086",
+        "count" : "698"
+      }, {
+        "item" : "36081",
+        "count" : "684"
+      }, {
+        "item" : "48113",
+        "count" : "643"
+      }, {
+        "item" : "06059",
+        "count" : "612"
+      }, {
+        "item" : "26163",
+        "count" : "583"
+      }, {
+        "item" : "32003",
+        "count" : "535"
+      }, {
+        "item" : "06065",
+        "count" : "517"
+      }, {
+        "item" : "53033",
+        "count" : "494"
+      }, {
+        "item" : "06071",
+        "count" : "465"
+      }, {
+        "item" : "48439",
+        "count" : "447"
+      }, {
+        "item" : "39035",
+        "count" : "422"
+      }, {
+        "item" : "12011",
+        "count" : "415"
+      }, {
+        "item" : "06085",
+        "count" : "408"
+      }, {
+        "item" : "42101",
+        "count" : "389"
+      } ],
+      "smallest" : "01001",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300512,
+    "name" : "TractFIPS",
+    "dataTypeName" : "text",
+    "description" : "Census tract FIPS code",
+    "fieldName" : "tractfips",
+    "position" : 5,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716566,
+    "width" : 148,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "56045951300",
+      "null" : "0",
+      "top" : [ {
+        "item" : "22029000300",
+        "count" : "1"
+      }, {
+        "item" : "18181958600",
+        "count" : "1"
+      }, {
+        "item" : "26163524300",
+        "count" : "1"
+      }, {
+        "item" : "35001003729",
+        "count" : "1"
+      }, {
+        "item" : "12009064602",
+        "count" : "1"
+      }, {
+        "item" : "48439111572",
+        "count" : "1"
+      }, {
+        "item" : "48465950302",
+        "count" : "1"
+      }, {
+        "item" : "21133950100",
+        "count" : "1"
+      }, {
+        "item" : "34033020300",
+        "count" : "1"
+      }, {
+        "item" : "45045002105",
+        "count" : "1"
+      }, {
+        "item" : "11001009511",
+        "count" : "1"
+      }, {
+        "item" : "01107050300",
+        "count" : "1"
+      }, {
+        "item" : "13121010603",
+        "count" : "1"
+      }, {
+        "item" : "24003750803",
+        "count" : "1"
+      }, {
+        "item" : "06037139600",
+        "count" : "1"
+      }, {
+        "item" : "37129011608",
+        "count" : "1"
+      }, {
+        "item" : "49057210508",
+        "count" : "1"
+      }, {
+        "item" : "17031801603",
+        "count" : "1"
+      }, {
+        "item" : "12011070311",
+        "count" : "1"
+      }, {
+        "item" : "51143011302",
+        "count" : "1"
+      } ],
+      "smallest" : "01001020100",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300513,
+    "name" : "TotalPopulation",
+    "dataTypeName" : "text",
+    "description" : "Total population of Census 2020",
+    "fieldName" : "totalpopulation",
+    "position" : 6,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716565,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "9994",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3068",
+        "count" : "37"
+      }, {
+        "item" : "3380",
+        "count" : "35"
+      }, {
+        "item" : "3811",
+        "count" : "35"
+      }, {
+        "item" : "3847",
+        "count" : "34"
+      }, {
+        "item" : "2703",
+        "count" : "34"
+      }, {
+        "item" : "3927",
+        "count" : "33"
+      }, {
+        "item" : "2768",
+        "count" : "33"
+      }, {
+        "item" : "4186",
+        "count" : "33"
+      }, {
+        "item" : "2878",
+        "count" : "33"
+      }, {
+        "item" : "4422",
+        "count" : "33"
+      }, {
+        "item" : "3115",
+        "count" : "32"
+      }, {
+        "item" : "2763",
+        "count" : "32"
+      }, {
+        "item" : "3670",
+        "count" : "32"
+      }, {
+        "item" : "3850",
+        "count" : "32"
+      }, {
+        "item" : "3688",
+        "count" : "32"
+      }, {
+        "item" : "2986",
+        "count" : "32"
+      }, {
+        "item" : "3823",
+        "count" : "32"
+      }, {
+        "item" : "3728",
+        "count" : "32"
+      }, {
+        "item" : "3573",
+        "count" : "32"
+      }, {
+        "item" : "3693",
+        "count" : "32"
+      } ],
+      "smallest" : "1000",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300514,
+    "name" : "TotalPop18plus",
+    "dataTypeName" : "number",
+    "description" : "Total population 18 and plus of Census 2020",
+    "fieldName" : "totalpop18plus",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 154610546,
+    "cachedContents" : {
+      "non_null" : "83522",
+      "largest" : "31280",
+      "null" : "0",
+      "top" : [ {
+        "item" : "3251",
+        "count" : "44"
+      }, {
+        "item" : "2719",
+        "count" : "44"
+      }, {
+        "item" : "2692",
+        "count" : "43"
+      }, {
+        "item" : "2982",
+        "count" : "43"
+      }, {
+        "item" : "2644",
+        "count" : "41"
+      }, {
+        "item" : "3033",
+        "count" : "41"
+      }, {
+        "item" : "2891",
+        "count" : "41"
+      }, {
+        "item" : "2889",
+        "count" : "41"
+      }, {
+        "item" : "2950",
+        "count" : "40"
+      }, {
+        "item" : "2872",
+        "count" : "40"
+      }, {
+        "item" : "2614",
+        "count" : "40"
+      }, {
+        "item" : "3165",
+        "count" : "40"
+      }, {
+        "item" : "2643",
+        "count" : "40"
+      }, {
+        "item" : "2852",
+        "count" : "40"
+      }, {
+        "item" : "2896",
+        "count" : "39"
+      }, {
+        "item" : "2533",
+        "count" : "39"
+      }, {
+        "item" : "2305",
+        "count" : "39"
+      }, {
+        "item" : "2993",
+        "count" : "39"
+      }, {
+        "item" : "2841",
+        "count" : "39"
+      }, {
+        "item" : "2695",
+        "count" : "38"
+      } ],
+      "smallest" : "50",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300515,
+    "name" : "ACCESS2_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of lack of health insurance among adults aged 18-64 years, 2023",
+    "fieldName" : "access2_crudeprev",
+    "position" : 8,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716574,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "59.0",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "6.9",
+        "count" : "844"
+      }, {
+        "item" : "7.6",
+        "count" : "826"
+      }, {
+        "item" : "7.7",
+        "count" : "822"
+      }, {
+        "item" : "7.0",
+        "count" : "799"
+      }, {
+        "item" : "7.4",
+        "count" : "798"
+      }, {
+        "item" : "6.1",
+        "count" : "790"
+      }, {
+        "item" : "6.6",
+        "count" : "783"
+      }, {
+        "item" : "6.8",
+        "count" : "783"
+      }, {
+        "item" : "7.2",
+        "count" : "777"
+      }, {
+        "item" : "6.3",
+        "count" : "774"
+      }, {
+        "item" : "6.4",
+        "count" : "770"
+      }, {
+        "item" : "6.7",
+        "count" : "760"
+      }, {
+        "item" : "7.8",
+        "count" : "756"
+      }, {
+        "item" : "7.3",
+        "count" : "749"
+      }, {
+        "item" : "8.0",
+        "count" : "748"
+      }, {
+        "item" : "8.3",
+        "count" : "742"
+      }, {
+        "item" : "7.5",
+        "count" : "736"
+      }, {
+        "item" : "5.8",
+        "count" : "734"
+      }, {
+        "item" : "7.9",
+        "count" : "734"
+      }, {
+        "item" : "5.6",
+        "count" : "733"
+      } ],
+      "smallest" : "1.7",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300516,
+    "name" : "ACCESS2_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of lack of health insurance among adults aged 18-64 years",
+    "fieldName" : "access2_crude95ci",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716639,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 19.0)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "( 4.9,  7.6)",
+        "count" : "86"
+      }, {
+        "item" : "( 5.4,  8.3)",
+        "count" : "81"
+      }, {
+        "item" : "( 4.4,  7.1)",
+        "count" : "78"
+      }, {
+        "item" : "( 5.4,  8.4)",
+        "count" : "78"
+      }, {
+        "item" : "( 4.9,  7.7)",
+        "count" : "77"
+      }, {
+        "item" : "( 3.7,  5.9)",
+        "count" : "77"
+      }, {
+        "item" : "( 4.4,  6.8)",
+        "count" : "76"
+      }, {
+        "item" : "( 4.2,  6.7)",
+        "count" : "76"
+      }, {
+        "item" : "( 5.5,  8.6)",
+        "count" : "75"
+      }, {
+        "item" : "( 5.3,  8.2)",
+        "count" : "75"
+      }, {
+        "item" : "( 4.6,  7.4)",
+        "count" : "75"
+      }, {
+        "item" : "( 3.7,  5.8)",
+        "count" : "74"
+      }, {
+        "item" : "( 4.5,  6.9)",
+        "count" : "73"
+      }, {
+        "item" : "( 4.5,  7.2)",
+        "count" : "73"
+      }, {
+        "item" : "( 5.0,  7.8)",
+        "count" : "73"
+      }, {
+        "item" : "( 4.1,  6.6)",
+        "count" : "73"
+      }, {
+        "item" : "( 5.1,  7.6)",
+        "count" : "73"
+      }, {
+        "item" : "( 5.2,  8.0)",
+        "count" : "72"
+      }, {
+        "item" : "( 4.7,  7.3)",
+        "count" : "72"
+      }, {
+        "item" : "( 5.3,  8.3)",
+        "count" : "71"
+      } ],
+      "smallest" : "(10.0, 13.2)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300517,
+    "name" : "ARTHRITIS_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of arthritis among adults, 2023",
+    "fieldName" : "arthritis_crudeprev",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716655,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "56.2",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "25.3",
+        "count" : "481"
+      }, {
+        "item" : "26.4",
+        "count" : "479"
+      }, {
+        "item" : "24.0",
+        "count" : "475"
+      }, {
+        "item" : "25.7",
+        "count" : "474"
+      }, {
+        "item" : "25.6",
+        "count" : "473"
+      }, {
+        "item" : "24.6",
+        "count" : "470"
+      }, {
+        "item" : "23.1",
+        "count" : "469"
+      }, {
+        "item" : "21.6",
+        "count" : "467"
+      }, {
+        "item" : "25.1",
+        "count" : "467"
+      }, {
+        "item" : "22.9",
+        "count" : "466"
+      }, {
+        "item" : "22.6",
+        "count" : "465"
+      }, {
+        "item" : "25.2",
+        "count" : "463"
+      }, {
+        "item" : "29.4",
+        "count" : "462"
+      }, {
+        "item" : "25.4",
+        "count" : "460"
+      }, {
+        "item" : "25.5",
+        "count" : "457"
+      }, {
+        "item" : "23.2",
+        "count" : "457"
+      }, {
+        "item" : "23.4",
+        "count" : "457"
+      }, {
+        "item" : "28.4",
+        "count" : "453"
+      }, {
+        "item" : "25.0",
+        "count" : "453"
+      }, {
+        "item" : "26.0",
+        "count" : "453"
+      } ],
+      "smallest" : "2.4",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300518,
+    "name" : "ARTHRITIS_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of arthritis among adults",
+    "fieldName" : "arthritis_crude95ci",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716557,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 13.8)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "(27.8, 34.8)",
+        "count" : "41"
+      }, {
+        "item" : "(19.0, 23.2)",
+        "count" : "36"
+      }, {
+        "item" : "(19.8, 24.6)",
+        "count" : "36"
+      }, {
+        "item" : "(22.2, 27.1)",
+        "count" : "35"
+      }, {
+        "item" : "(19.0, 23.3)",
+        "count" : "34"
+      }, {
+        "item" : "(19.2, 23.9)",
+        "count" : "34"
+      }, {
+        "item" : "(18.6, 23.1)",
+        "count" : "34"
+      }, {
+        "item" : "(19.0, 23.6)",
+        "count" : "34"
+      }, {
+        "item" : "(21.1, 25.9)",
+        "count" : "33"
+      }, {
+        "item" : "(22.0, 26.8)",
+        "count" : "33"
+      }, {
+        "item" : "(26.3, 32.9)",
+        "count" : "33"
+      }, {
+        "item" : "(16.6, 19.8)",
+        "count" : "33"
+      }, {
+        "item" : "(19.0, 23.7)",
+        "count" : "33"
+      }, {
+        "item" : "(18.0, 22.3)",
+        "count" : "33"
+      }, {
+        "item" : "(20.5, 25.4)",
+        "count" : "32"
+      }, {
+        "item" : "(25.3, 31.1)",
+        "count" : "32"
+      }, {
+        "item" : "(19.5, 24.2)",
+        "count" : "32"
+      }, {
+        "item" : "(27.4, 34.0)",
+        "count" : "32"
+      }, {
+        "item" : "(21.8, 26.9)",
+        "count" : "32"
+      }, {
+        "item" : "(26.7, 33.5)",
+        "count" : "32"
+      } ],
+      "smallest" : "(10.0, 11.6)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300519,
+    "name" : "BINGE_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of binge drinking among adults, 2023",
+    "fieldName" : "binge_crudeprev",
+    "position" : 12,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716545,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "38.1",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "16.3",
+        "count" : "1350"
+      }, {
+        "item" : "15.9",
+        "count" : "1333"
+      }, {
+        "item" : "15.8",
+        "count" : "1316"
+      }, {
+        "item" : "15.5",
+        "count" : "1310"
+      }, {
+        "item" : "15.6",
+        "count" : "1309"
+      }, {
+        "item" : "16.2",
+        "count" : "1281"
+      }, {
+        "item" : "15.2",
+        "count" : "1280"
+      }, {
+        "item" : "15.7",
+        "count" : "1271"
+      }, {
+        "item" : "16.0",
+        "count" : "1269"
+      }, {
+        "item" : "15.4",
+        "count" : "1262"
+      }, {
+        "item" : "16.4",
+        "count" : "1250"
+      }, {
+        "item" : "16.1",
+        "count" : "1235"
+      }, {
+        "item" : "16.6",
+        "count" : "1219"
+      }, {
+        "item" : "15.3",
+        "count" : "1214"
+      }, {
+        "item" : "15.1",
+        "count" : "1212"
+      }, {
+        "item" : "15.0",
+        "count" : "1209"
+      }, {
+        "item" : "16.8",
+        "count" : "1197"
+      }, {
+        "item" : "16.5",
+        "count" : "1180"
+      }, {
+        "item" : "14.8",
+        "count" : "1175"
+      }, {
+        "item" : "14.9",
+        "count" : "1147"
+      } ],
+      "smallest" : "1.7",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300520,
+    "name" : "BINGE_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of binge drinking among adults",
+    "fieldName" : "binge_crude95ci",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716552,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 15.4)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "(11.5, 17.0)",
+        "count" : "89"
+      }, {
+        "item" : "(12.9, 18.4)",
+        "count" : "88"
+      }, {
+        "item" : "(11.6, 17.2)",
+        "count" : "83"
+      }, {
+        "item" : "(11.8, 17.4)",
+        "count" : "83"
+      }, {
+        "item" : "(13.4, 19.1)",
+        "count" : "82"
+      }, {
+        "item" : "(13.1, 19.0)",
+        "count" : "82"
+      }, {
+        "item" : "(11.3, 16.8)",
+        "count" : "80"
+      }, {
+        "item" : "(12.9, 17.9)",
+        "count" : "80"
+      }, {
+        "item" : "(13.2, 18.3)",
+        "count" : "80"
+      }, {
+        "item" : "(13.4, 18.6)",
+        "count" : "79"
+      }, {
+        "item" : "(12.7, 17.7)",
+        "count" : "79"
+      }, {
+        "item" : "(11.9, 17.6)",
+        "count" : "78"
+      }, {
+        "item" : "(12.5, 18.3)",
+        "count" : "78"
+      }, {
+        "item" : "(11.5, 17.1)",
+        "count" : "78"
+      }, {
+        "item" : "(12.3, 18.1)",
+        "count" : "77"
+      }, {
+        "item" : "(11.7, 17.3)",
+        "count" : "76"
+      }, {
+        "item" : "(13.2, 18.4)",
+        "count" : "76"
+      }, {
+        "item" : "(11.9, 17.5)",
+        "count" : "76"
+      }, {
+        "item" : "(12.6, 18.5)",
+        "count" : "76"
+      }, {
+        "item" : "(12.9, 18.7)",
+        "count" : "75"
+      } ],
+      "smallest" : "(10.0, 12.5)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300521,
+    "name" : "BPHIGH_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of high blood pressure among adults, 2023",
+    "fieldName" : "bphigh_crudeprev",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716586,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "80.9",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "32.3",
+        "count" : "507"
+      }, {
+        "item" : "31.3",
+        "count" : "497"
+      }, {
+        "item" : "33.5",
+        "count" : "486"
+      }, {
+        "item" : "33.0",
+        "count" : "485"
+      }, {
+        "item" : "32.5",
+        "count" : "485"
+      }, {
+        "item" : "32.2",
+        "count" : "483"
+      }, {
+        "item" : "34.1",
+        "count" : "482"
+      }, {
+        "item" : "34.7",
+        "count" : "480"
+      }, {
+        "item" : "32.4",
+        "count" : "478"
+      }, {
+        "item" : "32.8",
+        "count" : "477"
+      }, {
+        "item" : "33.1",
+        "count" : "477"
+      }, {
+        "item" : "30.8",
+        "count" : "477"
+      }, {
+        "item" : "30.9",
+        "count" : "476"
+      }, {
+        "item" : "33.3",
+        "count" : "476"
+      }, {
+        "item" : "32.9",
+        "count" : "474"
+      }, {
+        "item" : "32.6",
+        "count" : "471"
+      }, {
+        "item" : "35.7",
+        "count" : "470"
+      }, {
+        "item" : "31.9",
+        "count" : "469"
+      }, {
+        "item" : "31.2",
+        "count" : "469"
+      }, {
+        "item" : "31.0",
+        "count" : "468"
+      } ],
+      "smallest" : "5.5",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300522,
+    "name" : "BPHIGH_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of high blood pressure among adults",
+    "fieldName" : "bphigh_crude95ci",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716562,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 14.5)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "(29.7, 35.8)",
+        "count" : "30"
+      }, {
+        "item" : "(29.8, 36.0)",
+        "count" : "29"
+      }, {
+        "item" : "(29.8, 36.1)",
+        "count" : "29"
+      }, {
+        "item" : "(28.2, 34.5)",
+        "count" : "28"
+      }, {
+        "item" : "(27.5, 33.7)",
+        "count" : "28"
+      }, {
+        "item" : "(27.9, 34.1)",
+        "count" : "28"
+      }, {
+        "item" : "(28.0, 33.8)",
+        "count" : "27"
+      }, {
+        "item" : "(28.5, 34.7)",
+        "count" : "26"
+      }, {
+        "item" : "(27.8, 33.8)",
+        "count" : "26"
+      }, {
+        "item" : "(29.9, 36.3)",
+        "count" : "26"
+      }, {
+        "item" : "(27.6, 34.2)",
+        "count" : "26"
+      }, {
+        "item" : "(28.3, 34.7)",
+        "count" : "26"
+      }, {
+        "item" : "(30.1, 36.9)",
+        "count" : "26"
+      }, {
+        "item" : "(30.4, 36.8)",
+        "count" : "26"
+      }, {
+        "item" : "(29.2, 35.3)",
+        "count" : "26"
+      }, {
+        "item" : "(29.2, 35.6)",
+        "count" : "25"
+      }, {
+        "item" : "(28.9, 35.4)",
+        "count" : "25"
+      }, {
+        "item" : "(27.3, 33.7)",
+        "count" : "25"
+      }, {
+        "item" : "(30.6, 37.1)",
+        "count" : "25"
+      }, {
+        "item" : "(29.6, 35.5)",
+        "count" : "25"
+      } ],
+      "smallest" : "(10.0, 12.6)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300523,
+    "name" : "BPMED_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of taking medicine to control high blood pressure among adults with high blood pressure, 2023",
+    "fieldName" : "bpmed_crudeprev",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716581,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "94.6",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "78.0",
+        "count" : "772"
+      }, {
+        "item" : "77.9",
+        "count" : "754"
+      }, {
+        "item" : "77.7",
+        "count" : "752"
+      }, {
+        "item" : "77.4",
+        "count" : "750"
+      }, {
+        "item" : "77.2",
+        "count" : "747"
+      }, {
+        "item" : "77.6",
+        "count" : "732"
+      }, {
+        "item" : "79.0",
+        "count" : "730"
+      }, {
+        "item" : "79.2",
+        "count" : "730"
+      }, {
+        "item" : "78.4",
+        "count" : "728"
+      }, {
+        "item" : "78.5",
+        "count" : "727"
+      }, {
+        "item" : "78.6",
+        "count" : "720"
+      }, {
+        "item" : "78.9",
+        "count" : "717"
+      }, {
+        "item" : "78.8",
+        "count" : "715"
+      }, {
+        "item" : "79.1",
+        "count" : "714"
+      }, {
+        "item" : "78.2",
+        "count" : "710"
+      }, {
+        "item" : "77.5",
+        "count" : "705"
+      }, {
+        "item" : "78.7",
+        "count" : "702"
+      }, {
+        "item" : "76.9",
+        "count" : "694"
+      }, {
+        "item" : "77.3",
+        "count" : "693"
+      }, {
+        "item" : "79.3",
+        "count" : "677"
+      } ],
+      "smallest" : "12.3",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300524,
+    "name" : "BPMED_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of taking medicine to control high blood pressure among adults with high blood pressure",
+    "fieldName" : "bpmed_crude95ci",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716637,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "(93.4, 95.6)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "(75.0, 80.4)",
+        "count" : "77"
+      }, {
+        "item" : "(76.2, 81.7)",
+        "count" : "74"
+      }, {
+        "item" : "(76.4, 81.8)",
+        "count" : "73"
+      }, {
+        "item" : "(74.7, 80.2)",
+        "count" : "73"
+      }, {
+        "item" : "(75.1, 80.6)",
+        "count" : "70"
+      }, {
+        "item" : "(76.5, 81.8)",
+        "count" : "70"
+      }, {
+        "item" : "(74.6, 80.2)",
+        "count" : "69"
+      }, {
+        "item" : "(76.1, 81.4)",
+        "count" : "69"
+      }, {
+        "item" : "(75.9, 81.5)",
+        "count" : "68"
+      }, {
+        "item" : "(75.6, 81.2)",
+        "count" : "68"
+      }, {
+        "item" : "(75.2, 80.6)",
+        "count" : "67"
+      }, {
+        "item" : "(75.6, 81.1)",
+        "count" : "67"
+      }, {
+        "item" : "(74.8, 80.4)",
+        "count" : "66"
+      }, {
+        "item" : "(74.7, 80.4)",
+        "count" : "65"
+      }, {
+        "item" : "(76.2, 81.8)",
+        "count" : "65"
+      }, {
+        "item" : "(75.8, 81.1)",
+        "count" : "65"
+      }, {
+        "item" : "(75.7, 81.2)",
+        "count" : "65"
+      }, {
+        "item" : "(75.6, 81.0)",
+        "count" : "65"
+      }, {
+        "item" : "(76.6, 82.1)",
+        "count" : "64"
+      }, {
+        "item" : "(74.4, 80.2)",
+        "count" : "64"
+      } ],
+      "smallest" : "(10.6, 14.2)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300525,
+    "name" : "CANCER_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of cancer (non-skin) or melanoma among adults, 2023",
+    "fieldName" : "cancer_crudeprev",
+    "position" : 18,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716573,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "27.0",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "9.4",
+        "count" : "1237"
+      }, {
+        "item" : "9.3",
+        "count" : "1214"
+      }, {
+        "item" : "9.6",
+        "count" : "1177"
+      }, {
+        "item" : "9.2",
+        "count" : "1170"
+      }, {
+        "item" : "9.5",
+        "count" : "1160"
+      }, {
+        "item" : "9.0",
+        "count" : "1160"
+      }, {
+        "item" : "9.1",
+        "count" : "1157"
+      }, {
+        "item" : "8.8",
+        "count" : "1152"
+      }, {
+        "item" : "9.9",
+        "count" : "1135"
+      }, {
+        "item" : "8.6",
+        "count" : "1135"
+      }, {
+        "item" : "9.7",
+        "count" : "1130"
+      }, {
+        "item" : "8.9",
+        "count" : "1113"
+      }, {
+        "item" : "10.0",
+        "count" : "1106"
+      }, {
+        "item" : "8.3",
+        "count" : "1096"
+      }, {
+        "item" : "8.7",
+        "count" : "1071"
+      }, {
+        "item" : "9.8",
+        "count" : "1070"
+      }, {
+        "item" : "8.4",
+        "count" : "1064"
+      }, {
+        "item" : "8.5",
+        "count" : "1050"
+      }, {
+        "item" : "8.2",
+        "count" : "1045"
+      }, {
+        "item" : "8.1",
+        "count" : "1043"
+      } ],
+      "smallest" : "0.5",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300526,
+    "name" : "CANCER_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of cancer (non-skin) or melanoma among adults ",
+    "fieldName" : "cancer_crude95ci",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716633,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 12.5)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "( 8.2, 10.0)",
+        "count" : "472"
+      }, {
+        "item" : "( 4.4,  5.4)",
+        "count" : "470"
+      }, {
+        "item" : "( 7.6,  9.3)",
+        "count" : "466"
+      }, {
+        "item" : "( 7.2,  8.8)",
+        "count" : "464"
+      }, {
+        "item" : "( 8.5, 10.4)",
+        "count" : "463"
+      }, {
+        "item" : "( 4.9,  6.0)",
+        "count" : "456"
+      }, {
+        "item" : "( 4.5,  5.5)",
+        "count" : "454"
+      }, {
+        "item" : "( 7.5,  9.2)",
+        "count" : "452"
+      }, {
+        "item" : "( 8.3, 10.1)",
+        "count" : "449"
+      }, {
+        "item" : "( 8.4, 10.2)",
+        "count" : "448"
+      }, {
+        "item" : "( 4.8,  5.9)",
+        "count" : "447"
+      }, {
+        "item" : "( 7.8,  9.5)",
+        "count" : "447"
+      }, {
+        "item" : "( 8.1,  9.9)",
+        "count" : "446"
+      }, {
+        "item" : "( 5.4,  6.6)",
+        "count" : "445"
+      }, {
+        "item" : "( 8.6, 10.5)",
+        "count" : "444"
+      }, {
+        "item" : "( 4.7,  5.8)",
+        "count" : "441"
+      }, {
+        "item" : "( 7.7,  9.4)",
+        "count" : "437"
+      }, {
+        "item" : "( 4.0,  4.9)",
+        "count" : "432"
+      }, {
+        "item" : "( 8.7, 10.6)",
+        "count" : "431"
+      }, {
+        "item" : "( 3.6,  4.4)",
+        "count" : "425"
+      } ],
+      "smallest" : "( 0.4,  0.5)",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : { }
+  }, {
+    "id" : 622300527,
+    "name" : "CASTHMA_CrudePrev",
+    "dataTypeName" : "number",
+    "description" : "Model-based estimate for crude prevalence of current asthma among adults, 2023",
+    "fieldName" : "casthma_crudeprev",
+    "position" : 20,
+    "renderTypeName" : "number",
+    "tableColumnId" : 124716641,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "18.8",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "10.3",
+        "count" : "2473"
+      }, {
+        "item" : "10.1",
+        "count" : "2427"
+      }, {
+        "item" : "9.9",
+        "count" : "2415"
+      }, {
+        "item" : "10.4",
+        "count" : "2394"
+      }, {
+        "item" : "10.2",
+        "count" : "2387"
+      }, {
+        "item" : "10.0",
+        "count" : "2367"
+      }, {
+        "item" : "10.6",
+        "count" : "2366"
+      }, {
+        "item" : "10.7",
+        "count" : "2333"
+      }, {
+        "item" : "10.8",
+        "count" : "2316"
+      }, {
+        "item" : "10.5",
+        "count" : "2301"
+      }, {
+        "item" : "10.9",
+        "count" : "2278"
+      }, {
+        "item" : "9.8",
+        "count" : "2254"
+      }, {
+        "item" : "11.0",
+        "count" : "2195"
+      }, {
+        "item" : "9.7",
+        "count" : "2149"
+      }, {
+        "item" : "9.6",
+        "count" : "2133"
+      }, {
+        "item" : "11.1",
+        "count" : "2081"
+      }, {
+        "item" : "11.2",
+        "count" : "1957"
+      }, {
+        "item" : "9.5",
+        "count" : "1900"
+      }, {
+        "item" : "9.3",
+        "count" : "1868"
+      }, {
+        "item" : "11.3",
+        "count" : "1849"
+      } ],
+      "smallest" : "5.9",
+      "count" : "83522",
+      "cardinality" : "83522"
+    },
+    "format" : {
+      "precision" : "1"
+    }
+  }, {
+    "id" : 622300528,
+    "name" : "CASTHMA_Crude95CI",
+    "dataTypeName" : "text",
+    "description" : "Estimated confidence interval for crude prevalence of current asthma among adults",
+    "fieldName" : "casthma_crude95ci",
+    "position" : 21,
+    "renderTypeName" : "text",
+    "tableColumnId" : 124716662,
+    "cachedContents" : {
+      "non_null" : "78815",
+      "largest" : "( 9.9, 13.3)",
+      "null" : "4707",
+      "top" : [ {
+        "item" : "( 9.1, 11.6)",
+        "count" : "688"
+      }, {
+        "item" : "( 8.9, 11.4)",
+        "count" : "686"
+ 

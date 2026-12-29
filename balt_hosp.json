@@ -1,0 +1,2452 @@
+{
+  "results" :
+    [
+      {
+        "resource" :
+          {
+            "name" : "Hospitals Map",
+            "id" : "2kxr-ajui",
+            "resource_name" : null,
+            "parent_fxf" : [ "tmfr-3h8a" ],
+            "description" : "The geographic locations of all hospitals in Nova Scotia by their civic address.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "map",
+            "updatedAt" : "2026-04-08T11:53:46.000Z",
+            "createdAt" : "2021-09-07T12:09:09.000Z",
+            "metadata_updated_at" : "2021-09-09T12:11:13.000Z",
+            "data_updated_at" : "2026-04-08T11:53:46.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 84,
+                "page_views_last_month" : 364,
+                "page_views_total" : 16603,
+                "page_views_last_week_log" : 6.409390936137703,
+                "page_views_last_month_log" : 8.51175265376738,
+                "page_views_total_log" : 14.01924321660361
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 1129,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "visualization_canvas_map",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-09-07T13:07:58.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health and Wellness",
+            "domain_tags" : [ "facility", "type", "er level", "hospital" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Detailed-Metadata_Geographic-Region-Name",
+                  "value" : "Nova Scotia"
+                },
+                {
+                  "key" : "Detailed-Metadata_Department",
+                  "value" : "Health and Wellness"
+                },
+                {
+                  "key" : "Detailed-Metadata_Usage-Considerations",
+                  "value" : "Some of the hospitals may consist of multiple civic address locations as part of a larger complex of structures.  The addresses cited are the civic address of the primary facility/site."
+                },
+                {
+                  "key" : "Detailed-Metadata_Spatial",
+                  "value" : "Extent is West -66.288241, East -59.903732, North 46.843586, South 43.731548"
+                },
+                { "key" : "Detailed-Metadata_Language", "value" : "eng" },
+                {
+                  "key" : "Detailed-Metadata_Frequency",
+                  "value" : "As needed"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.novascotia.ca",
+            "license" : "Nova Scotia Open Government Licence"
+          },
+        "permalink" : "https://data.novascotia.ca/d/2kxr-ajui",
+        "link" : "https://data.novascotia.ca/Health-and-Wellness/Hospitals-Map/2kxr-ajui",
+        "owner" :
+          {
+            "id" : "9pyy-md4w",
+            "user_type" : "interactive",
+            "display_name" : "Open Data Nova Scotia"
+          },
+        "creator" :
+          {
+            "id" : "9pyy-md4w",
+            "user_type" : "interactive",
+            "display_name" : "Open Data Nova Scotia"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Profile of Hospitals",
+            "id" : "q8me-hzr8",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-12-03T15:38:40.000Z",
+            "createdAt" : "2026-02-04T20:36:11.000Z",
+            "metadata_updated_at" : "2026-12-03T15:38:38.000Z",
+            "data_updated_at" : "2026-12-03T15:38:40.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 654,
+                "page_views_last_month" : 2925,
+                "page_views_total" : 27713,
+                "page_views_last_week_log" : 9.355351096424812,
+                "page_views_last_month_log" : 11.514714054138487,
+                "page_views_total_log" : 14.758327331570193
+              },
+            "columns_name" :
+              [
+                "DHSS License #",
+                "Phone",
+                "PPS Psych?",
+                "City",
+                "Facility ID",
+                "Psych Beds Licensed",
+                "Alcohol/Drug Treatment Beds",
+                "Facility Name",
+                "Critical Access Hospital?",
+                "Accredited?",
+                "LTC Beds",
+                "PPS Rehab?",
+                "Total Beds Licensed for this Facility",
+                "ICU Beds Licensed",
+                "Facility Type",
+                "Administrator Name",
+                "Current License Expiration Date",
+                "CMS Provider Number",
+                "ZIP",
+                "State",
+                "Rehab Beds Licensed",
+                "OB Beds Licensed",
+                "FAX",
+                "Region",
+                "County",
+                "Hospital License Type",
+                "Swingbeds?",
+                "Address",
+                "Pediatric Beds Licensed",
+                "Med/Surg Beds Licensed",
+                "Neonatal ICU Beds Licensed",
+                "Accreditation Body"
+              ],
+            "columns_field_name" :
+              [
+                "dhss_license",
+                "phone",
+                "ppspsych",
+                "city",
+                "facility_id",
+                "psych_beds_licensed",
+                "alcohol_drug_treatment_beds",
+                "facility_name",
+                "critacchosp",
+                "accredited",
+                "ltcbeds",
+                "ppsrehab",
+                "total_beds_licensed_for_this",
+                "icu_beds_licensed",
+                "facility_type",
+                "administrator_full_name",
+                "current_license_expiration",
+                "cms_provider_number",
+                "zip",
+                "state",
+                "rehab_beds_licensed",
+                "ob_beds_licensed",
+                "fax",
+                "region",
+                "county",
+                "hospital_license_type",
+                "swingbeds",
+                "address",
+                "pediatric_beds_licensed",
+                "med_surg_beds_licensed",
+                "neo_natal_icu_beds_licensed",
+                "accredbody"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Checkbox",
+                "Checkbox",
+                "Number",
+                "Checkbox",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Calendar date",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Checkbox",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                {},
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                { "view" : "date" },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                {},
+                {},
+                { "displayStyle" : "default" },
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {}
+              ],
+            "download_count" : 1310,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2026-02-04T20:49:02.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_tags" : [],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.mo.gov" },
+        "permalink" : "https://data.mo.gov/d/q8me-hzr8",
+        "link" : "https://data.mo.gov/dataset/Profile-of-Hospitals/q8me-hzr8",
+        "owner" :
+          {
+            "id" : "d292-j76c",
+            "user_type" : "interactive",
+            "display_name" : "Becky Edvall"
+          },
+        "creator" :
+          {
+            "id" : "d292-j76c",
+            "user_type" : "interactive",
+            "display_name" : "Becky Edvall"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospital-Acquired Infections: Beginning 2008",
+            "id" : "utrt-zdsi",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "All acute care hospitals are required to report certain hospital-acquired infections (HAIs) to the New York State Department of Health (NYSDOH). This includes central line-associated blood stream infections; surgical site infections following colon, hip replacement/revision, coronary artery bypass graft, and hysterectomy; Clostridium difficile infections; and carbapenem-resistant Enterobacteriaceae infections.",
+            "attribution" : "New York State Department of Health",
+            "attribution_link" : "http://www.health.ny.gov/statistics/facilities/hospital/hospital_acquired_infections/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-02-25T15:00:45.000Z",
+            "createdAt" : "2013-01-09T20:19:13.000Z",
+            "metadata_updated_at" : "2026-02-25T15:00:12.000Z",
+            "data_updated_at" : "2026-02-25T15:00:45.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 73,
+                "page_views_last_month" : 334,
+                "page_views_total" : 86630,
+                "page_views_last_week_log" : 6.209453365628951,
+                "page_views_last_month_log" : 8.388017285345136,
+                "page_views_total_log" : 16.402595750268027
+              },
+            "columns_name" :
+              [
+                "School Districts 2016.shp",
+                "Indicator Value",
+                "Indicator Lower Confidence Limit",
+                "Indicator Upper Confidence Limit",
+                "Local Waterfront Revitalization Program (LWRP) Communities",
+                "NYS Senate Districts",
+                "Counties",
+                "New York Zip Codes",
+                "New Georeferenced Column (state)",
+                "New Georeferenced Column (city)",
+                "New Georeferenced Column (address)",
+                "Infections Predicted",
+                "Infections Observed",
+                "Year",
+                "Indicator Name",
+                "Denominator",
+                "New Georeferenced Column (zip)",
+                "Hospital Name",
+                "Comparison Results",
+                "New Georeferenced Column",
+                "Indicator Units",
+                "Facility ID"
+              ],
+            "columns_field_name" :
+              [
+                ":@computed_region_5edz_4hdv",
+                "indicator_value",
+                "indicator_lower_confidence_limit",
+                "indicator_upper_confidence_limit",
+                ":@computed_region_8ire_itmf",
+                ":@computed_region_assa_msit",
+                ":@computed_region_9yqb_tdyd",
+                ":@computed_region_43an_4dx5",
+                "geocoded_column_state",
+                "geocoded_column_city",
+                "geocoded_column_address",
+                "infections_predicted",
+                "infections_observed",
+                "year",
+                "indicator_name",
+                "denominator",
+                "geocoded_column_zip",
+                "hospital_name",
+                "comparison_results",
+                "geocoded_column",
+                "indicator_units",
+                "pfi"
+              ],
+            "columns_datatype" :
+              [
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Point",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "This column was automatically created in order to record in what polygon from the dataset 'School Districts 2016.shp' (5edz-4hdv) the point in column 'geocoded_column' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "For CLABSI indicators within ICUs, this is the unadjusted CLABSI rate.\nFor SSI procedure‐specific indicators, this is the risk adjusted SSI rate.\nFor CLABSI and SSI SIRs, this is the SIR.\nFor CDI hospital onset, this is the adjusted CDI rate.\nFor CDI Community Onset Not‐My‐Hospital and Possibly‐My‐Hospital associated, these are the unadjusted CDI rates.\nFor CRE, these are unadjusted CRE rates.",
+                "Lower 95% confidence limit for indicator.",
+                "Upper 95% confidence limit for indicator.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Local Waterfront Revitalization Program (LWRP) Communities' (8ire-itmf) the point in column 'geocoded_column' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'NYS Senate Districts' (assa-msit) the point in column 'geocoded_column' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Counties' (9yqb-tdyd) the point in column 'geocoded_column' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'New York Zip Codes' (43an-4dx5) the point in column 'geocoded_column' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "",
+                "",
+                "",
+                "The number of infections predicted to occur in the hospital based on average infection rates in NYS among similar patients\nin the same year.\nFor CLABSIs, the number of predicted infections is calculated using CLABSI rates within each location (and NICU\nbirthweight category) in NYS in a given year. Result is shown if at least 50 central line days were reported.\nFor SSIs, the number of predicted infections is calculated from procedure‐specific logistic regression models (see annual\nNYS reports for risk factors included in the models). Result is shown as long as at least 20 procedures were performed.\nFor CDI, the number of predicted infections is calculated from regression models (see annual NYS reports for risk factors\nincluded in the models).\nCRE data were not risk adjusted so the number of predicted infections is not shown.\nNo results are shown for “New York State – All Hospitals” since the predicted number is the same as the observed number.",
+                "Number of infections reported by hospital in the given year.\nResult is shown as long as at least 20 procedures were performed (for SSI data) or at least 50 central line days were\nreported (for CLABSI data).",
+                "Year of data. Hospital‐specific pilot year data are not included. Thus, start dates are 2008 for CLABSIs in ICUs, colon SSIs,\nCABG SSIs, and hip SSIs; 2010 for C. difficile; 2013 for hysterectomy SSIs, 2014 for CRE, and 2015 for CLABSIs in wards. All\nhospitals with complete data for a given year are included. In the case of hospital closures, data are provided up to the last\ncomplete year prior to closure.",
+                "Central line-associated blood stream infection (CLABSI) indicators",
+                "For CLABSI indicators, this is the number of central line days.\nFor SSI indicators, this is the number of procedures.\nFor CDI hospital onset prior to 2015, this is the number of patient days at risk (i.e. excluding first three days of admission)\nexcluding newborns and NICU.\nFor CDI hospital onset in 2015, this is the number of patient days excluding newborns and NICU.\nHospital‐Acquired Infection Data\nDATA DICTIONARY\nDecember 2016\nNYS Department of Health, Bureau of Healthcare‐Associated Infections Pg. 4 of 9\nFor CDI Possibly‐My‐Hospital‐associated, this is the number of patient days excluding newborns and NICU.\nFor CDI Community Onset Not‐My‐Hospital, this is the number of admissions excluding newborns and NICU.\nFor CRE Hospital Onset, this is the number of patient days.\nFor CRE admission prevalence, this is the number of admissions.\nFor all CDI and CRE indicators, beginning in 2015 all denominators exclude inpatient rehabilitation units and inpatient\npsychiatric units with different Centers for Medicaid and Medicare Services Certification Numbers CCNs.",
+                "",
+                "Hospital Name",
+                "For CLABSI, SSI, and hospital onset CDI a statistical test was performed to determine if each hospital performed\nsignificantly better or worse than average for the given year. Result may be:\nSignificantly higher than NYS average,\nSignificantly lower than NYS average,\nNot significantly different than NYS average,\nNot compared ‐ if fewer than 20 procedures (SSI) or 50 central line days (CLABSI), or specialty hospital (CDI).",
+                "",
+                "Describes numerator and denominator used to calculate indicator. The SIR does not have units because it is the number of\nobserved infections divided by the number of predicted infections.",
+                "New York State (NYS) Facility Identification Number.\nFour hospitals report combined data from two campuses. In these cases, all data was assigned to one campus\n(1737->1740, 0698->0694, 0686->0699, 0042->0058).\nFacility ID ‘0000’ represents the sum (or average) of all the reported data in NYS."
+              ],
+            "columns_format" :
+              [
+                {},
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {},
+                { "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {},
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                }
+              ],
+            "download_count" : 10980,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2019-09-06T16:06:08.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [ "quality-safety-costs", "infection", "surgery", "hospital" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Resources_See-Also",
+                  "value" : "http://www.cdc.gov/nhsn/"
+                },
+                {
+                  "key" : "Dataset-Summary_Dataset-Owner",
+                  "value" : "Bureau of Healthcare - Associated Infections"
+                },
+                {
+                  "key" : "Dataset-Summary_Units",
+                  "value" : "Hospital Acquired Infections"
+                },
+                {
+                  "key" : "Dataset-Summary_Contact-Information",
+                  "value" : " "
+                },
+                {
+                  "key" : "Dataset-Summary_Granularity",
+                  "value" : "Facility"
+                },
+                {
+                  "key" : "Dataset-Summary_Coverage",
+                  "value" : "Statewide, Acute Care Hospitals"
+                },
+                {
+                  "key" : "Dataset-Summary_Data-Frequency",
+                  "value" : "Yearly"
+                },
+                {
+                  "key" : "Dataset-Summary_Posting-Frequency",
+                  "value" : "Yearly"
+                },
+                {
+                  "key" : "Dataset-Summary_Organization",
+                  "value" : "Office of Public Health"
+                },
+                {
+                  "key" : "Dataset-Summary_Time-Period",
+                  "value" : "Beginning 2008"
+                },
+                {
+                  "key" : "Dataset-Information_Agency",
+                  "value" : "Health, Department of"
+                },
+                {
+                  "key" : "Notes_Notes",
+                  "value" : "This is an electronic version of the hospital data summarized in annual HAI reports, available on the DOH public website at: http://www.health.ny.gov/statistics/facilities/hospital/hospital_acquired_infections/. The Department of Health grants users permission to reproduce materials published by the Department on this Website so long as the original report, \"Hospital-Acquired Infections, New York State [year]\" and applicable data caveats as described in the report, and repeated here in the data dictionary, are referenced. Hospitals submit the required HAI data using the Centers for Disease Control and Prevention's (CDC's) National Healthcare Safety Network (NHSN) website. The NYSDOH validates the data using several methods: checks for inconsistent or duplicate information; checks for completeness in reporting using secondary datasets; and checks for the validity of the data by auditing a sample of medical charts. As a result of these validation activities, hospitals may be asked to modify their original data submissions."
+                },
+                {
+                  "key" : "Disclaimers_Limitations",
+                  "value" : "PLEASE NOTE: Because of the complicated nature of the risk-adjustment methodology used to produce the HAI rates, the advice of a statistician is recommended before attempting to manipulate the data. Hospital-specific risk-adjusted rates cannot simply be combined. In addition, due to NYSDOH validation audits which may involve data from both the current and previous calendar year, a revised data file will be published the year after the original data file was released."
+                }
+              ]
+          },
+        "metadata" : { "domain" : "health.data.ny.gov" },
+        "permalink" : "https://health.data.ny.gov/d/utrt-zdsi",
+        "link" : "https://health.data.ny.gov/Health/Hospital-Acquired-Infections-Beginning-2008/utrt-zdsi",
+        "owner" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          },
+        "creator" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospitals",
+            "id" : "tmfr-3h8a",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The geographic locations of all hospitals in Nova Scotia by their civic address.",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-04-08T11:53:46.000Z",
+            "createdAt" : "2016-04-20T12:21:12.000Z",
+            "metadata_updated_at" : "2026-04-08T11:53:45.000Z",
+            "data_updated_at" : "2026-04-08T11:53:46.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 47,
+                "page_views_last_month" : 192,
+                "page_views_total" : 5161,
+                "page_views_last_week_log" : 5.584962500721157,
+                "page_views_last_month_log" : 7.592457037268081,
+                "page_views_total_log" : 12.333714426093971
+              },
+            "columns_name" :
+              [ "TOWN", "COUNTY", "Address", "the_geom", "FACILITY", "TYPE" ],
+            "columns_field_name" :
+              [ "town", "county", "address", "the_geom", "facility", "type" ],
+            "columns_datatype" :
+              [ "Text", "Text", "Text", "Point", "Text", "Text" ],
+            "columns_description" : [ "", "", "", "", "", "" ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {} ],
+            "download_count" : 4971,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2021-09-07T11:46:01.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health and Wellness",
+            "domain_tags" : [ "er level", "type", "hospital", "facility" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Detailed-Metadata_Geographic-Region-Name",
+                  "value" : "Nova Scotia"
+                },
+                {
+                  "key" : "Detailed-Metadata_Department",
+                  "value" : "Health and Wellness"
+                },
+                {
+                  "key" : "Detailed-Metadata_Related-Documents",
+                  "value" : "Available in GBD format: https://nsgi.novascotia.ca/WSF_DDS/DDS.svc/DownloadFile?tkey=fhrTtdnDvfytwLz6&id=92708 and in SHP format: https://nsgi.novascotia.ca/WSF_DDS/DDS.svc/DownloadFile?tkey=fhrTtdnDvfytwLz6&id=73"
+                },
+                {
+                  "key" : "Detailed-Metadata_Usage-Considerations",
+                  "value" : "Some of the hospitals may consist of multiple civic address locations as part of a larger complex of structures.  The addresses cited are the civic address of the primary facility/site."
+                },
+                {
+                  "key" : "Detailed-Metadata_Spatial",
+                  "value" : "Extent is West -66.288241, East -59.903732, North 46.843586, South 43.731548"
+                },
+                { "key" : "Detailed-Metadata_Language", "value" : "eng" },
+                {
+                  "key" : "Detailed-Metadata_Frequency",
+                  "value" : "Annually"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.novascotia.ca",
+            "license" : "Nova Scotia Open Government Licence"
+          },
+        "permalink" : "https://data.novascotia.ca/d/tmfr-3h8a",
+        "link" : "https://data.novascotia.ca/Health-and-Wellness/Hospitals/tmfr-3h8a",
+        "owner" :
+          {
+            "id" : "9pyy-md4w",
+            "user_type" : "interactive",
+            "display_name" : "Open Data Nova Scotia"
+          },
+        "creator" :
+          {
+            "id" : "9pyy-md4w",
+            "user_type" : "interactive",
+            "display_name" : "Open Data Nova Scotia"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospitals - Chicago",
+            "id" : "ucpz-2r55",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Hospitals in Chicago. To view or use these files, compression software, like WinZip, and special GIS software, such as ESRI ArcGIS, is required. The .dbf file may also be opened in Excel, Access or other database programs.",
+            "attribution" : "City of Chicago",
+            "attribution_link" : "http://www.cityofchicago.org",
+            "contact_email" : null,
+            "type" : "file",
+            "updatedAt" : "2011-08-28T19:42:50.000Z",
+            "createdAt" : "2011-01-19T15:09:59.000Z",
+            "metadata_updated_at" : "2011-08-28T19:42:50.000Z",
+            "data_updated_at" : "2011-01-19T15:09:59.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 20,
+                "page_views_last_month" : 160,
+                "page_views_total" : 21280,
+                "page_views_last_week_log" : 4.392317422778761,
+                "page_views_last_month_log" : 7.330916878114618,
+                "page_views_total_log" : 14.377278324615247
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 11432,
+            "provenance" : "official",
+            "lens_view_type" : "blobby",
+            "lens_display_type" : "blob",
+            "locked" : false,
+            "backend" : "not_a_dataset",
+            "blob_mime_type" : "application/zip; charset=binary",
+            "hide_from_data_json" : false,
+            "publication_date" : "2011-04-17T00:03:09.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health & Human Services",
+            "domain_tags" : [ "facilities", "shapefiles", "gis" ],
+            "domain_metadata" :
+              [
+                { "key" : "Metadata_Frequency", "value" : "" },
+                { "key" : "Metadata_Data-Owner", "value" : "" },
+                { "key" : "Metadata_Time-Period", "value" : "" }
+              ]
+          },
+        "metadata" : { "domain" : "data.cityofchicago.org" },
+        "permalink" : "https://data.cityofchicago.org/d/ucpz-2r55",
+        "link" : "https://data.cityofchicago.org/Health-Human-Services/Hospitals-Chicago/ucpz-2r55",
+        "owner" :
+          {
+            "id" : "scy9-9wg4",
+            "user_type" : "interactive",
+            "display_name" : "cocadmin"
+          },
+        "creator" :
+          {
+            "id" : "scy9-9wg4",
+            "user_type" : "interactive",
+            "display_name" : "cocadmin"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospital Maternity Information: Beginning 2008",
+            "id" : "net3-iygw",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "New York State's Maternity Information Law requires each hospital to provide information about its childbirth practices and procedures. This information can help you to better understand what you can expect, learn more about your childbirth choices, and plan for your baby's birth.",
+            "attribution" : "New York State Department of Health",
+            "attribution_link" : "http://www.health.ny.gov/statistics/facilities/hospital/maternity/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-05-01T16:42:39.000Z",
+            "createdAt" : "2014-05-08T16:21:02.000Z",
+            "metadata_updated_at" : "2026-05-01T16:42:39.000Z",
+            "data_updated_at" : "2026-03-11T18:31:38.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 74,
+                "page_views_last_month" : 509,
+                "page_views_total" : 77157,
+                "page_views_last_week_log" : 6.22881869049588,
+                "page_views_last_month_log" : 8.994353436858859,
+                "page_views_total_log" : 16.23552812755703
+              },
+            "columns_name" :
+              [
+                "Measure Name",
+                "Category",
+                "Count",
+                "Percent",
+                "Denominator",
+                "Year",
+                "Facility ID",
+                "Hospital Name",
+                "Hospital County",
+                "Measure ID"
+              ],
+            "columns_field_name" :
+              [
+                "measurename",
+                "category",
+                "count",
+                "pct",
+                "denominator",
+                "year",
+                "pfi",
+                "hospname",
+                "county",
+                "measureid"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "Description of the maternity measure",
+                "The measure category",
+                "Aggregate number for each category",
+                "Percent for each category ",
+                "Denominator used for the measure ",
+                "Year the data represents",
+                "Facility ID assigned by the Department",
+                "Name of the facility",
+                "The county in which the facility is located",
+                "Unique ID for measure name"
+              ],
+            "columns_format" :
+              [
+                { "align" : "left" },
+                { "displayStyle" : "plain", "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "noCommas" : "true",
+                  "precision" : "1",
+                  "align" : "right",
+                  "percentScale" : "100",
+                  "precisionStyle" : "percentage",
+                  "view" : "percent_bar_and_text"
+                },
+                {},
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                }
+              ],
+            "download_count" : 5911,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-04-25T19:12:50.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [ "vital statistics", "live birth", "hospital", "maternity" ],
+            "domain_metadata" :
+              [
+                { "key" : "Dataset-Summary_Coverage", "value" : "Statewide" },
+                {
+                  "key" : "Dataset-Summary_Time-Period",
+                  "value" : "Beginning 2008"
+                },
+                {
+                  "key" : "Dataset-Summary_Office/Division",
+                  "value" : "Office of Health Quality Services and Analytics"
+                },
+                {
+                  "key" : "Dataset-Summary_Posting-Frequency",
+                  "value" : "Monthly"
+                },
+                {
+                  "key" : "Dataset-Information_Agency",
+                  "value" : "Health, Department of"
+                }
+              ]
+          },
+        "metadata" :
+          { "domain" : "health.data.ny.gov", "license" : "See Terms of Use" },
+        "permalink" : "https://health.data.ny.gov/d/net3-iygw",
+        "link" : "https://health.data.ny.gov/Health/Hospital-Maternity-Information-Beginning-2008/net3-iygw",
+        "owner" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          },
+        "creator" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospitals",
+            "id" : "677d-kzp6",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Address and Locations for Hospitals in Montgomery County, MD and the immediate vicinity.",
+            "attribution" : "Montgomery County, MD",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2023-07-05T13:24:07.000Z",
+            "createdAt" : "2012-02-28T21:22:48.000Z",
+            "metadata_updated_at" : "2023-07-05T13:24:07.000Z",
+            "data_updated_at" : "2012-09-14T19:21:53.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 21,
+                "page_views_last_month" : 106,
+                "page_views_total" : 3013,
+                "page_views_last_week_log" : 4.459431618637297,
+                "page_views_last_month_log" : 6.7414669864011465,
+                "page_views_total_log" : 11.557463701597824
+              },
+            "columns_name" :
+              [
+                "NAME",
+                "Council Districts 7",
+                "Zip Codes",
+                "Municipalities",
+                "Communities",
+                "Councils",
+                "URL",
+                "LOCATION",
+                "PHONE",
+                "ZIP CODE",
+                "IN COUNTY",
+                "ADDRESS",
+                "LATITUDE",
+                "LONGITUDE",
+                "CITY"
+              ],
+            "columns_field_name" :
+              [
+                "name",
+                ":@computed_region_6vgr_duib",
+                ":@computed_region_d7bw_bq6x",
+                ":@computed_region_rbt8_3x7n",
+                ":@computed_region_kbsp_ykn9",
+                ":@computed_region_tx5f_5em3",
+                "url",
+                "location",
+                "phone",
+                "zip_code",
+                "in_county",
+                "address",
+                "latitude",
+                "longitude",
+                "city"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Point",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Hospital Name",
+                "This column was automatically created in order to record in what polygon from the dataset 'Council Districts 7' (6vgr-duib) the point in column 'location' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "",
+                "",
+                "",
+                "",
+                "Internet address (URL) for the Hospital's website",
+                "Location field generated to indicate the location of the Hospital on a map",
+                "Primary telephone number for the Hospital",
+                "5 digit postal Zip Code for the Hospital",
+                "Indicates whether the Hospital is located in Montgomery County (\"In-County\") or a neighboring jurisdiction (\"Out-of-County\")",
+                "Street Address of the Hospital",
+                "Latitude location for the Hospital",
+                "Longitude location for the Hospital",
+                "City for the Hospital"
+              ],
+            "columns_format" :
+              [
+                { "align" : "left" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                { "align" : "left" },
+                { "view" : "address_coords", "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" }
+              ],
+            "download_count" : 6437,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2023-07-05T13:24:07.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health and Human Services",
+            "domain_tags" : [ "hospital", "health", "doctor", "healthcare" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Dataset-Information_Departments",
+                  "value" : "Technology Services, Department of"
+                },
+                {
+                  "key" : "Dataset-Information_Update-Frequency",
+                  "value" : "As Needed"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "data.montgomerycountymd.gov" },
+        "permalink" : "https://data.montgomerycountymd.gov/d/677d-kzp6",
+        "link" : "https://data.montgomerycountymd.gov/Health-and-Human-Services/Hospitals/677d-kzp6",
+        "owner" :
+          {
+            "id" : "yr5d-z7h2",
+            "user_type" : "interactive",
+            "display_name" : "John Gillick"
+          },
+        "creator" :
+          {
+            "id" : "yr5d-z7h2",
+            "user_type" : "interactive",
+            "display_name" : "John Gillick"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospital Profile",
+            "id" : "7a62-tptu",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "This dataset supports the New York State Department of Health Hospital Profile website and includes demographic, inspection, complaint summary, and enforcement fine data for hospitals in New York State. \n\nPlease refer to the attachments and the additional resources section for more information.",
+            "attribution" : "New York State Department of Health",
+            "attribution_link" : "https://profiles.health.ny.gov/hospital/",
+            "contact_email" : null,
+            "type" : "file",
+            "updatedAt" : "2023-04-27T14:36:50.000Z",
+            "createdAt" : "2017-12-05T19:10:29.000Z",
+            "metadata_updated_at" : "2023-04-27T14:36:50.000Z",
+            "data_updated_at" : "2017-12-05T19:10:29.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 60,
+                "page_views_last_month" : 215,
+                "page_views_total" : 12566,
+                "page_views_last_week_log" : 5.930737337562887,
+                "page_views_last_month_log" : 7.754887502163469,
+                "page_views_total_log" : 13.61735266958768
+              },
+            "columns_name" : [],
+            "columns_field_name" : [],
+            "columns_datatype" : [],
+            "columns_description" : [],
+            "columns_format" : [],
+            "download_count" : 2014,
+            "provenance" : "official",
+            "lens_view_type" : "blobby",
+            "lens_display_type" : "blob",
+            "locked" : false,
+            "backend" : "not_a_dataset",
+            "blob_mime_type" : "application/x-zip-compressed",
+            "hide_from_data_json" : false,
+            "publication_date" : "2017-12-05T19:10:29.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [
+                "enforcements",
+                "complaints",
+                "citations",
+                "profiles",
+                "inspections",
+                "hospitals",
+                "fines",
+                "surveillance"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Additional-Resources_See-Also",
+                  "value" : "CMS Hospital Compare: https://www.medicare.gov/hospitalcompare/search.html"
+                },
+                {
+                  "key" : "Additional-Resources_See-Also-",
+                  "value" : "NYS Hospital Profile: https://profiles.health.ny.gov/hospital/"
+                },
+                {
+                  "key" : "Dataset-Summary_Dataset-Owner",
+                  "value" : "Division of Hospitals & Diagnostic and Treatment Centers"
+                },
+                {
+                  "key" : "Dataset-Summary_Units",
+                  "value" : "Inspection – listing of citations; Complaints - complaints received and reviewed, per 10,000 patient days, and substantiation rates; Fines – listing of fines"
+                },
+                {
+                  "key" : "Dataset-Summary_Granularity",
+                  "value" : "Facility"
+                },
+                { "key" : "Dataset-Summary_Coverage", "value" : "Statewide" },
+                {
+                  "key" : "Dataset-Summary_Office/Division",
+                  "value" : "Office of Primary Care and Health Systems Management"
+                },
+                {
+                  "key" : "Dataset-Summary_Program-Owner",
+                  "value" : "Division of Hospitals & Diagnostic and Treatment Centers"
+                },
+                {
+                  "key" : "Dataset-Summary_Posting-Frequency",
+                  "value" : "Quarterly"
+                },
+                {
+                  "key" : "Dataset-Summary_Time-Period",
+                  "value" : "Last 3 years, per reporting period"
+                },
+                {
+                  "key" : "Dataset-Information_Agency",
+                  "value" : "Health, Department of"
+                },
+                {
+                  "key" : "Notes_Notes",
+                  "value" : "Since no new hospital enforcements and complaints were added in the current Q1 2022 update, the complaint file from the previous quarter's update is included."
+                },
+                {
+                  "key" : "Disclaimers_Limitations",
+                  "value" : "Contains lag due to posting process."
+                }
+              ]
+          },
+        "metadata" : { "domain" : "health.data.ny.gov" },
+        "permalink" : "https://health.data.ny.gov/d/7a62-tptu",
+        "link" : "https://health.data.ny.gov/Health/Hospital-Profile/7a62-tptu",
+        "owner" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          },
+        "creator" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospital Inpatient Discharges (SPARCS De-Identified): In-Hospital/30-Day Acute Stroke Mortality Rates by Hospital: Beginning 2013",
+            "id" : "r29i-yr49",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The dataset contains hospital stroke designation and Coverdell registry participation status, acute stroke discharges counts (numerators, denominators), observed, expected and risk-adjusted acute stroke in-hospital/30-day post admission mortality rates with corresponding 95% confidence intervals. Mortality rates risk adjustment was based on the methodology developed by the New York State Department of Health.\r\n\r\nThe purpose of this data set is reporting of hospital-specific risk adjusted acute stroke mortality rates (RAMR) to inform hospitals, to aid initiatives to improve hospital quality performance and measurement, and to identify performance outliers for public reporting.",
+            "attribution" : "New York State Department of Health",
+            "attribution_link" : "http://www.health.ny.gov/statistics/sparcs/",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-04-02T14:07:27.000Z",
+            "createdAt" : "2016-01-28T20:38:52.000Z",
+            "metadata_updated_at" : "2025-04-02T14:07:27.000Z",
+            "data_updated_at" : "2016-02-11T17:00:35.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 29,
+                "page_views_last_month" : 129,
+                "page_views_total" : 65450,
+                "page_views_last_week_log" : 4.906890595608519,
+                "page_views_last_month_log" : 7.022367813028454,
+                "page_views_total_log" : 15.998127614256553
+              },
+            "columns_name" :
+              [
+                "Hospital Name",
+                "Facility Id",
+                "Lower 95CI RAR",
+                "Year",
+                "Stroke Cases",
+                "Compare to State",
+                "Upper 95CI RAR",
+                "Risk Adjusted Rate",
+                "Expected Rate",
+                "Observed Rate",
+                "Died",
+                "Coverdell Hospital",
+                "Stroke Designated Center",
+                "Hospital County"
+              ],
+            "columns_field_name" :
+              [
+                "hospital_name",
+                "pfi",
+                "lower_95ci_rar",
+                "year",
+                "stroke_cases",
+                "compare_to_state",
+                "upper_95ci_rar",
+                "risk_adjusted_rate",
+                "expected_rate",
+                "observed_rate",
+                "died",
+                "coverdell_hospital",
+                "stroke_designated_center",
+                "hospital_county"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "The name of the facility where services were performed based on the Permanent Facility Identifier (PFI), as maintained by the NYSDOH Division of Health Facility Planning. ",
+                "Permanent Facility Identifier.",
+                "Lower 95% confidence interval around Risk Adjusted Rate",
+                "The year of the hospital data used for the rate calculation.",
+                "Hospital discharges with primary diagnosis of stroke (refer to Methods for definition).  Hospitals that had no cases or less than 30 stroke discharges have been removed from the data file.",
+                "Statistical significance of comparison: RAR to Statewide Rate. \nValues:  Above, Below, NS (Not significantly different)",
+                "Upper 95% confidence interval around Risk Adjusted Rate",
+                "The Risk Adjusted Rate (RAR), per 100 discharges: \n(Observed Rate / Expected Rate) * Statewide Rate",
+                "The Expected Mortality Rate, per 100 discharges:\n(Expected Number of Deaths / Stroke Cases) * 100. \nRefer to Methods for definitions and risk adjustment model specifications.",
+                "The Observed Mortality Rate, per 100 discharges: \n(Died / Stroke Cases) * 100",
+                "Number of discharges with in-hospital or 30-days post admission death. For more details refer to Methods.",
+                "Hospital participates in Paul Coverdell National Acute Stroke Registry (NASR) as of the end of the evaluation time period. http://www.health.ny.gov/facilities/hospital/stroke_centers/coverdell_hospitals.htm ",
+                "Hospital is a stroke designation center as of end of the evaluation time period. http://www.health.ny.gov/professionals/ems/stroke/stroke.htm ",
+                "A description of the county in which the hospital is located."
+              ],
+            "columns_format" :
+              [
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "precision" : "2",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "true",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "precision" : "2",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "precision" : "2",
+                  "align" : "right"
+                },
+                { "align" : "right" },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "precision" : "2",
+                  "align" : "right"
+                },
+                {
+                  "precisionStyle" : "standard",
+                  "noCommas" : "false",
+                  "align" : "right"
+                },
+                { "align" : "left" },
+                { "align" : "left" },
+                { "align" : "left" }
+              ],
+            "download_count" : 5341,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2016-02-11T19:20:36.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" :
+              [
+                "inpatient",
+                "stroke",
+                "quality",
+                "all payer",
+                "ip-c",
+                "sparcs",
+                "mortality"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Dataset-Summary_Organization",
+                  "value" : "Office of Health Services Quality and Analytics"
+                },
+                {
+                  "key" : "Dataset-Information_Agency",
+                  "value" : "Health, Department of"
+                }
+              ]
+          },
+        "metadata" : { "domain" : "health.data.ny.gov" },
+        "permalink" : "https://health.data.ny.gov/d/r29i-yr49",
+        "link" : "https://health.data.ny.gov/Health/Hospital-Inpatient-Discharges-SPARCS-De-Identified/r29i-yr49",
+        "owner" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          },
+        "creator" :
+          {
+            "id" : "s9j2-nqmr",
+            "user_type" : "interactive",
+            "display_name" : "Open Data NY - DOH"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "IDPH Hospital Directory",
+            "id" : "53nt-jwqq",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Directory of Illinois-licensed hospital facilities under the Hospital Licensing Act (210 ILCS 85) and 77 Ill. Adm. Code 250, including facility name and DBA, physical address, county, telephone number, license number, hospital facility type, and license expiration date. Includes general, critical access, pediatric, psychiatric, rehabilitation, and long-term acute care hospitals. Sourced from the Illinois Department of Public Health (IDPH), Division of Health Care Facilities and Programs.",
+            "attribution" : "IDPH",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-11-13T22:34:33.000Z",
+            "createdAt" : "2025-01-25T00:52:03.000Z",
+            "metadata_updated_at" : "2026-11-13T22:34:32.000Z",
+            "data_updated_at" : "2026-11-13T22:34:33.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 6,
+                "page_views_last_month" : 15,
+                "page_views_total" : 100,
+                "page_views_last_week_log" : 2.807354922057604,
+                "page_views_last_month_log" : 4.0,
+                "page_views_total_log" : 6.6582114827517955
+              },
+            "columns_name" :
+              [
+                "License Number",
+                "Facility Name",
+                "Address",
+                "City",
+                "County",
+                "Zip",
+                "Phone",
+                "Facility Type",
+                "Exp. Date"
+              ],
+            "columns_field_name" :
+              [
+                "license_number",
+                "facility_name",
+                "address",
+                "city",
+                "county",
+                "zip",
+                "phone",
+                "facility_type",
+                "exp_date"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Calendar date"
+              ],
+            "columns_description" :
+              [
+                "IDPH facility identification number",
+                "Official licensed facility name, including legal entity and DBA designation where applicable",
+                "Street address of the facility",
+                "City where the facility is located",
+                "Illinois county where the facility is located",
+                "5-digit ZIP code",
+                "Main facility phone number",
+                "License category: General Hospital, Critical Access Hospital, Pediatric Hospital, Psychiatric Hospital, Rehabilitation Hospital, or Long Term Acute Care Hospital",
+                "License expiration date"
+              ],
+            "columns_format" :
+              [
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                {},
+                {},
+                { "decimalSeparator" : ".", "groupSeparator" : "," },
+                {},
+                {},
+                { "view" : "date" }
+              ],
+            "download_count" : 77,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2025-09-24T16:23:15.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health and Human Services",
+            "domain_tags" :
+              [
+                "critical access hospitals",
+                "licensed facilities",
+                "illinois",
+                "idph",
+                "hospital service area",
+                "hospital planning area",
+                "hospital beds",
+                "hospital",
+                "health service area",
+                "health planning area",
+                "healthcare"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Organizations_Organization",
+                  "value" : "Department of Public Health"
+                },
+                { "key" : "Data-Management_Maintainer", "value" : "IDPH" }
+              ]
+          },
+        "metadata" : { "domain" : "illinois-edp.data.socrata.com" },
+        "permalink" : "https://illinois-edp.data.socrata.com/d/53nt-jwqq",
+        "link" : "https://illinois-edp.data.socrata.com/Health-and-Human-Services/IDPH-Hospital-Directory/53nt-jwqq",
+        "owner" :
+          {
+            "id" : "qtnz-sddg",
+            "user_type" : "team",
+            "display_name" : "DPH - Division of Health Data and Policy"
+          },
+        "creator" :
+          {
+            "id" : "qtnz-sddg",
+            "user_type" : "team",
+            "display_name" : "DPH - Division of Health Data and Policy"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "COVID-19 Aggregate Hospitalizations Current Weekly County Health",
+            "id" : "kayn-sjhx",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "Weekly updates have finished with the June 28th update.\n“Note: Beginning 7/13/2022, the hospitals are no longer reporting data on airborne isolation beds resulting in null values being displayed for the airborne isolation bed metrics.”\nThis dataset contains aggregate hospitalization data related to COVID-19 patient which includes availability of ICU beds, patients on ventilators, ventilators in use, and total patients hospitalized data at the state and county level for Pennsylvania residents.  \nData will be updated between 11:30 am to 1:30pm each Wednesday.",
+            "attribution" : "Department of Health",
+            "attribution_link" : "https://www.health.pa.gov/topics/disease/coronavirus/Pages/Cases.aspx",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2025-07-22T15:20:42.000Z",
+            "createdAt" : "2020-10-08T15:49:11.000Z",
+            "metadata_updated_at" : "2025-07-22T15:20:42.000Z",
+            "data_updated_at" : "2023-06-29T12:18:17.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 169,
+                "page_views_last_month" : 361,
+                "page_views_total" : 194234,
+                "page_views_last_week_log" : 7.409390936137703,
+                "page_views_last_month_log" : 8.499845887083206,
+                "page_views_total_log" : 17.567443663745763
+              },
+            "columns_name" :
+              [
+                "Latitude",
+                "County FIPS",
+                "COVID-19 Patients on Ventilators",
+                "14-day average Medical/surgical beds available",
+                "Date of data",
+                "Adult ICU Beds Total",
+                "Longitude",
+                "COVID-ICU Mean",
+                "Adult ICU beds, percent available",
+                "14-day average Medical/surgical beds total",
+                "14-day average Adult ICU beds available",
+                "Pediatric ICU Beds Total",
+                "14-day average Total ventilators in use",
+                "14-day average Adult ICU beds total",
+                "Pediatric Beds Available",
+                "Total Ventilators in use",
+                " Pediatric beds, percent available",
+                "14-day average Pediatric beds total",
+                "Total Ventilators",
+                "COVID-19 Patients Hospitalized",
+                "Medical/surgical beds, percent available",
+                "14-day average Total ventilators",
+                "Medical/Surgical Beds Available",
+                "Pediatric Beds Total",
+                "14-day average COVID-19 patients on ventilators",
+                "14-day average Pediatric ICU beds total",
+                "Pediatric ICU beds, percent available",
+                "County",
+                "Georeference Latitude & Longitude",
+                "14-day average Pediatric ICU beds available",
+                "Pediatric ICU Beds Available",
+                "COVID-ICU",
+                "14-day average Pediatric beds available",
+                "Medical/Surgical Beds Total",
+                "Adult ICU Beds Available",
+                "14-day average COVID-19 patients hospitalized",
+                "Pa School Districts (2019-06)",
+                "Pa House Districts (2020-01)",
+                "Municipality Boundary",
+                "Pa Senatorial Districts (2020-01)",
+                "Pennsylvania County Boundaries"
+              ],
+            "columns_field_name" :
+              [
+                "latitude",
+                "county_fips",
+                "covid_vents",
+                "med_avail_mean",
+                "date",
+                "icu_total",
+                "longitude",
+                "covid_icu_mean",
+                "icu_percent",
+                "med_total_mean",
+                "icu_avail_mean",
+                "pic_total",
+                "vents_use_mean",
+                "icu_total_mean",
+                "ped_avail",
+                "vents_use",
+                "ped_percent",
+                "ped_total_mean",
+                "vents",
+                "covid_patients",
+                "med_percent",
+                "vents_mean",
+                "med_avail",
+                "ped_total",
+                "covid_vents_mean",
+                "pic_total_mean",
+                "pic_percent",
+                "county",
+                "georeference_latitude__longitude",
+                "pic_avail_mean",
+                "pic_avail",
+                "covid_icu",
+                "ped_avail_mean",
+                "med_total",
+                "icu_avail",
+                "covid_patients_mean",
+                ":@computed_region_rayf_jjgk",
+                ":@computed_region_r6rf_p9et",
+                ":@computed_region_amqz_jbr4",
+                ":@computed_region_d3gw_znnf",
+                ":@computed_region_nmsq_hqvv"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Number",
+                "Calendar date",
+                "Number",
+                "Text",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Text",
+                "Point",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number",
+                "Number"
+              ],
+            "columns_description" :
+              [
+                "This is a latitude generic point within the county to help create map visualizations",
+                "This is the 5-digit Federal Information Processing Standard (FIPS) code that designate the State association. Each State has its own 2-digit number and each County within the state has its own 3-digit number which are combined into a 5-digit number to uniquely identify every US county. For more technical details : Federal Information Processing Standards Publications (FIPS PUBS) are issued by the National Institute of Standards and Technology (NIST) after approval by the Secretary of Commerce pursuant to Section 111 (d) of the Federal Property and Administrative Services Act of 1949 as amended by the Computer Security Act of 1987, Public Law 100-235. Federal Information Processing Standard (FIPS) 6-4, Counties and Equivalent Entities of the U.S., Its Possessions, and Associated Areas -- 90 Aug 31 , provides the names and codes that represent the counties and other entities treated as equivalent legal and/or statistical subdivisions of the 50 States, the District of Columbia, and the possessions and freely associated areas of the United States. Counties are considered to be the \"first-order subdivisions\" of each State and statistically equivalent entity, regardless of their local designations (county, parish, borough, etc.). Information gathered from census data -https://www.census.gov/library/reference/code-lists/ansi.html",
+                "COVID-19 patients on ventilators",
+                "Medical/surgical beds available, 14-day average",
+                "Date of data, always 12:00 UTC",
+                "Adult ICU beds total",
+                "This is a longitude generic point within the county to help create map visualizations",
+                "The mean for COVID Patients in Intensive Care Unit (ICU), 14-day average. ",
+                "Adult ICU beds, percent available",
+                "Medical/surgical beds total, 14-day average",
+                "Adult ICU beds available, 14-day average",
+                "Pediatrics ICU beds total",
+                "Total ventilators in use, 14-day average",
+                "Adult ICU beds total, 14-day average",
+                "Pediatrics beds available",
+                "Total ventilators in use",
+                " Pediatric beds, percent available",
+                "Pediatric beds total, 14-day average",
+                "Total ventilators",
+                "COVID-19 patients hospitalized",
+                "Medical/surgical beds, percent available",
+                "Total ventilators, 14-day average",
+                "Medical/surgical beds available",
+                "Pediatrics beds total",
+                "COVID-19 patients on ventilators, 14-day average",
+                "Pediatric ICU beds total, 14-day average",
+                "Pediatric ICU beds, percent available",
+                " County, region, or state name",
+                "Georeferenced column for use in creating mapping visualizations with both a generic latitude and longitude of the county",
+                "Pediatric ICU beds available, 14-day average",
+                "Pediatrics ICU beds available",
+                "COVID Patients in Intensive Care Unit (ICU). ",
+                "Pediatric beds available, 14-day average",
+                "Medical/surgical beds total",
+                "Adult ICU beds available",
+                " COVID-19 patients hospitalized, 14-day average",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa School Districts (2019-06)' (rayf-jjgk) the point in column 'georeference_latitude__longitude' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa House Districts (2020-01)' (r6rf-p9et) the point in column 'georeference_latitude__longitude' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Municipality Boundary' (amqz-jbr4) the point in column 'georeference_latitude__longitude' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pa Senatorial Districts (2020-01)' (d3gw-znnf) the point in column 'georeference_latitude__longitude' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "This column was automatically created in order to record in what polygon from the dataset 'Pennsylvania County Boundaries' (nmsq-hqvv) the point in column 'georeference_latitude__longitude' is located.  This enables the creation of region maps (choropleths) in the visualization canvas and data lens."
+              ],
+            "columns_format" :
+              [
+                {},
+                {},
+                {},
+                {},
+                { "view" : "date" },
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 113565,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2020-12-16T21:39:18.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Covid 19",
+            "domain_tags" :
+              [ "death", "virus", "hospital", "health", "doh", "covid" ],
+            "domain_metadata" :
+              [
+                { "key" : "Data-Management_Release-Level", "value" : "Final" },
+                {
+                  "key" : "Data-Management_Business-Owner",
+                  "value" : "Department of Health (DOH)"
+                },
+                {
+                  "key" : "Data-Management_Update-Frequency",
+                  "value" : "Static"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.pa.gov",
+            "license" : "Public Domain U.S. Government"
+          },
+        "permalink" : "https://data.pa.gov/d/kayn-sjhx",
+        "link" : "https://data.pa.gov/Covid-19/COVID-19-Aggregate-Hospitalizations-Current-Weekly/kayn-sjhx",
+        "owner" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          },
+        "creator" :
+          {
+            "id" : "6jh9-ydjy",
+            "user_type" : "interactive",
+            "display_name" : "Jere Matthews"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospital",
+            "id" : "6h9w-qcb8",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The purpose of this dataset is to indicate the boundary of each hospital in Cook County, Illinois.",
+            "attribution" : "Cook County GIS Department",
+            "attribution_link" : "http://www.co.cook.il.us/portal/server.pt/community/geographic_information_systems/315/geographic_information_systems/463",
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2026-01-27T20:57:19.000Z",
+            "createdAt" : "2014-02-28T16:54:14.000Z",
+            "metadata_updated_at" : "2026-01-27T20:57:19.000Z",
+            "data_updated_at" : "2014-02-28T16:54:14.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 14,
+                "page_views_last_month" : 86,
+                "page_views_total" : 1442,
+                "page_views_last_week_log" : 3.9068905956085187,
+                "page_views_last_month_log" : 6.442943495848729,
+                "page_views_total_log" : 10.494855584491198
+              },
+            "columns_name" :
+              [
+                "ADDRESS",
+                "CFTYPE",
+                "GNISCODE",
+                "CFSUBTYPE",
+                "SHAPE_len",
+                "the_geom",
+                "CFNAME",
+                "SHAPE_area",
+                "SOURCE",
+                "MERGEID",
+                "COMMENT",
+                "Community",
+                "Jurisdicti"
+              ],
+            "columns_field_name" :
+              [
+                "address",
+                "cftype",
+                "gniscode",
+                "cfsubtype",
+                "shape_len",
+                "the_geom",
+                "cfname",
+                "shape_area",
+                "source",
+                "mergeid",
+                "comment",
+                "community",
+                "jurisdicti"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Number",
+                "MultiPolygon",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [ "", "", "", "", "", "", "", "", "", "", "", "", "" ],
+            "columns_format" :
+              [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 2616,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : null
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health & Human Services",
+            "domain_tags" :
+              [
+                "hospital",
+                "cook county",
+                "places of interest",
+                "offline data",
+                "northeastern illinois",
+                "illinois",
+                "hospitals",
+                "facilities and structures"
+              ],
+            "domain_metadata" : []
+          },
+        "metadata" :
+          {
+            "domain" : "datacatalog.cookcountyil.gov",
+            "license" : "Public Domain"
+          },
+        "permalink" : "https://datacatalog.cookcountyil.gov/d/6h9w-qcb8",
+        "link" : "https://datacatalog.cookcountyil.gov/Health-Human-Services/Hospital/6h9w-qcb8",
+        "owner" :
+          {
+            "id" : "c4hp-bxcu",
+            "user_type" : "interactive",
+            "display_name" : "David"
+          },
+        "creator" :
+          {
+            "id" : "c4hp-bxcu",
+            "user_type" : "interactive",
+            "display_name" : "David"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "Hospitals in the ACT",
+            "id" : "yg3r-apa2",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "A list of hospitals in the ACT detailed in the Health Services Directory (HSD).",
+            "attribution" : "Shared Services Health ICT – Health Projects",
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "dataset",
+            "updatedAt" : "2019-04-22T22:55:50.000Z",
+            "createdAt" : "2013-12-19T22:02:25.000Z",
+            "metadata_updated_at" : "2019-04-22T22:55:50.000Z",
+            "data_updated_at" : "2013-12-19T22:02:42.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 3,
+                "page_views_last_month" : 75,
+                "page_views_total" : 3713,
+                "page_views_last_week_log" : 2.0,
+                "page_views_last_month_log" : 6.247927513443586,
+                "page_views_total_log" : 11.858758099935422
+              },
+            "columns_name" :
+              [
+                "Location 1 (address)",
+                "Location 1",
+                "Location 1 (city)",
+                "Location 1 (zip)",
+                "Zip Codes",
+                "Name:",
+                "Location 1 (state)",
+                "Public / Private",
+                "Emergency Dept Equipped?"
+              ],
+            "columns_field_name" :
+              [
+                "location_1_address",
+                "location_1",
+                "location_1_city",
+                "location_1_zip",
+                ":@computed_region_m3s3_eev9",
+                "name",
+                "location_1_state",
+                "public_private",
+                "emergency_dept_equipped"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Point",
+                "Text",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "This column was automatically created in order to record in what polygon from the dataset 'Zip Codes' (m3s3-eev9) the point in column 'location_1' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 5272,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2013-12-19T22:19:07.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [ "emergency", "health", "hospital", "medical" ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Data-Set-Coverage_Update-Regularity",
+                  "value" : "As required"
+                },
+                {
+                  "key" : "Data-Set-Coverage_Geospatial-Coverage",
+                  "value" : "ACT"
+                },
+                {
+                  "key" : "Contributing-Agency_Agency-Name",
+                  "value" : "Commerce Works Directorate - Shared Services Health ICT "
+                },
+                {
+                  "key" : "Contributing-Agency_Directorate",
+                  "value" : "Health"
+                },
+                {
+                  "key" : "Contributing-Agency_Contact-Email",
+                  "value" : "HealthACT@act.gov.au"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "www.data.act.gov.au",
+            "license" : "Creative Commons Attribution 4.0 International"
+          },
+        "permalink" : "https://www.data.act.gov.au/d/yg3r-apa2",
+        "link" : "https://www.data.act.gov.au/Health/Hospitals-in-the-ACT/yg3r-apa2",
+        "owner" :
+          {
+            "id" : "cqpn-mbgv",
+            "user_type" : "interactive",
+            "display_name" : "Jason Ammann"
+          },
+        "creator" :
+          {
+            "id" : "cqpn-mbgv",
+            "user_type" : "interactive",
+            "display_name" : "Jason Ammann"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "County Hospitals",
+            "id" : "hgu2-yg52",
+            "resource_name" : "county-hospitals",
+            "parent_fxf" : [ "9r2z-mnpp" ],
+            "description" : "A list of hospitals and medical facilities within Prince George's County",
+            "attribution" : null,
+            "attribution_link" : null,
+            "contact_email" : null,
+            "type" : "filter",
+            "updatedAt" : "2014-10-21T13:03:26.000Z",
+            "createdAt" : "2014-07-14T15:52:07.000Z",
+            "metadata_updated_at" : "2014-10-21T13:03:26.000Z",
+            "data_updated_at" : "2014-07-14T16:00:20.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 27,
+                "page_views_last_month" : 75,
+                "page_views_total" : 5048,
+                "page_views_last_week_log" : 4.807354922057604,
+                "page_views_last_month_log" : 6.247927513443586,
+                "page_views_total_log" : 12.301781962051106
+              },
+            "columns_name" :
+              [
+                "Telephone",
+                "Address",
+                "Icon",
+                "Address (zip)",
+                "Zip Codes",
+                "Address (city)",
+                "Facility Name",
+                "Address (address)",
+                "Address (state)",
+                "Website"
+              ],
+            "columns_field_name" :
+              [
+                "telephone",
+                "address",
+                "icon",
+                "address_zip",
+                ":@computed_region_87xh_ddyp",
+                "address_city",
+                "facility_name",
+                "address_address",
+                "address_state",
+                "website"
+              ],
+            "columns_datatype" :
+              [
+                "Text",
+                "Point",
+                "Photo",
+                "Text",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "",
+                "",
+                "",
+                "",
+                "This column was automatically created in order to record in what polygon from the dataset 'Zip Codes' (87xh-ddyp) the point in column 'address' is located. This enables the creation of region maps (choropleths) in the visualization canvas and data lens.",
+                "",
+                "",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" : [ {}, {}, {}, {}, {}, {}, {}, {}, {}, {} ],
+            "download_count" : 287,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2014-07-14T16:00:24.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "Health",
+            "domain_tags" : [ "medical", "hospital" ],
+            "domain_metadata" : []
+          },
+        "metadata" : { "domain" : "data.princegeorgescountymd.gov" },
+        "permalink" : "https://data.princegeorgescountymd.gov/d/hgu2-yg52",
+        "link" : "https://data.princegeorgescountymd.gov/Health/County-Hospitals/hgu2-yg52",
+        "owner" :
+          {
+            "id" : "n37g-73fa",
+            "user_type" : "interactive",
+            "display_name" : "Kamala Kotrike"
+          },
+        "creator" :
+          {
+            "id" : "n37g-73fa",
+            "user_type" : "interactive",
+            "display_name" : "Kamala Kotrike"
+          }
+      },
+      {
+        "resource" :
+          {
+            "name" : "COVID-19 Hospital Data from the National Hospital Care Survey",
+            "id" : "q3t8-zr7t",
+            "resource_name" : null,
+            "parent_fxf" : [],
+            "description" : "The National Hospital Care Survey (NHCS) collects data on patient care in hospital-based settings to describe patterns of health care delivery and utilization in the United States. Settings currently include inpatient and emergency departments (ED). Additionally, the NHCS contributes data that may inform public health emergencies as the survey is designed to capture emerging diseases and viruses that require hospitalizations, including COVID-19 encounters. The 2020 - 2023 NHCS are not yet fully operational so it is important to note that these data are not nationally representative.\n\nThe data are from 26 hospitals submitting inpatient and 26 hospitals submitting ED Uniform Bill (UB)-04 administrative claims from March 18, 2020-December 26, 2023.  Even though the data are not nationally representative, they can provide insight on the impact of COVID-19 on various types of hospitals throughout the country. This information is not available in other hospital reporting systems. The NHCS data from these hospitals can show results by a combination of indicators related to COVID-19, such as length of inpatient stay, in-hospital mortality, comorbidities, and intubation or ventilator use. NHCS data allow for reporting on patient conditions and treatments within the hospital over time.",
+            "attribution" : "NCHS/DHCS",
+            "attribution_link" : null,
+            "contact_email" : "cdcinfo@cdc.gov",
+            "type" : "dataset",
+            "updatedAt" : "2026-12-14T22:16:00.000Z",
+            "createdAt" : "2020-12-15T17:38:48.000Z",
+            "metadata_updated_at" : "2026-12-14T22:16:00.000Z",
+            "data_updated_at" : "2024-07-29T20:35:37.000Z",
+            "page_views" :
+              {
+                "page_views_last_week" : 82,
+                "page_views_last_month" : 398,
+                "page_views_total" : 26319,
+                "page_views_last_week_log" : 6.375039431346925,
+                "page_views_last_month_log" : 8.640244936222347,
+                "page_views_total_log" : 14.683871868622605
+              },
+            "columns_name" :
+              [
+                "End_Time",
+                "Subgroup",
+                "Time",
+                "Start_Time",
+                "Value",
+                "Figure",
+                "Setting",
+                "Measure",
+                "Group",
+                "Indicator"
+              ],
+            "columns_field_name" :
+              [
+                "end_time",
+                "subgroup",
+                "time",
+                "start_time",
+                "value",
+                "figure",
+                "setting",
+                "measure",
+                "group",
+                "indicator"
+              ],
+            "columns_datatype" :
+              [
+                "Calendar date",
+                "Text",
+                "Number",
+                "Calendar date",
+                "Number",
+                "Text",
+                "Text",
+                "Text",
+                "Text",
+                "Text"
+              ],
+            "columns_description" :
+              [
+                "Week ending date",
+                "",
+                "Reporting Period",
+                "Week starting date",
+                "",
+                "Corresponds to Figures reported on https://www.cdc.gov/nchs/covid19/nhcs.htm",
+                "ED = Emergency Department, IP = Inpatient",
+                "",
+                "",
+                ""
+              ],
+            "columns_format" :
+              [
+                { "view" : "date" },
+                {},
+                {},
+                { "view" : "date" },
+                { "precision" : "1" },
+                {},
+                {},
+                {},
+                {},
+                {}
+              ],
+            "download_count" : 9322,
+            "provenance" : "official",
+            "lens_view_type" : "tabular",
+            "lens_display_type" : "table",
+            "locked" : false,
+            "backend" : "nbe",
+            "blob_mime_type" : null,
+            "hide_from_data_json" : false,
+            "publication_date" : "2023-07-12T14:41:59.000Z"
+          },
+        "classification" :
+          {
+            "categories" : [],
+            "tags" : [],
+            "domain_category" : "National Center for Health Statistics",
+            "domain_tags" :
+              [
+                "ventilator use",
+                "respiratory illness",
+                "mortality",
+                "intubation",
+                "inpatient",
+                "hospital encounters",
+                "emergency department",
+                "covid-19",
+                "screenings"
+              ],
+            "domain_metadata" :
+              [
+                {
+                  "key" : "Common-Core_Contact-Email",
+                  "value" : "cdcinfo@cdc.gov"
+                },
+                { "key" : "Common-Core_Program-Code", "value" : "009:020" },
+                {
+                  "key" : "Common-Core_Public-Access-Level",
+                  "value" : "public"
+                },
+                {
+                  "key" : "Common-Core_Temporal-Applicability",
+                  "value" : "2020-03-18/2023-12-26"
+                },
+                { "key" : "Common-Core_Language", "value" : "en-US" },
+                {
+                  "key" : "Common-Core_Geographic-Coverage",
+                  "value" : "United States"
+                },
+                {
+                  "key" : "Common-Core_Publisher",
+                  "value" : "National Center for Health Statistics"
+                },
+                { "key" : "Common-Core_Update-Frequency", "value" : "R/P2M" },
+                {
+                  "key" : "Common-Core_Homepage",
+                  "value" : "https://www.cdc.gov/nchs/covid19/nhcs.htm"
+                },
+                { "key" : "Common-Core_Bureau-Code", "value" : "009:20" },
+                { "key" : "Common-Core_Issued", "value" : "2020-12-15" },
+                {
+                  "key" : "Common-Core_Contact-Name",
+                  "value" : "National Center for Health Statistics"
+                },
+                {
+                  "key" : "Data-Quality_Suggested-Citation",
+                  "value" : "National Center for Health Statistics. COVID-19 Hospital Data from the National Hospital Care Survey. Data accessed [Last accessed date]. Available from: https://data.cdc.gov/d/q3t8-zr7t."
+                },
+                {
+                  "key" : "Common-Core-3_Restriction-Status",
+                  "value" : "public"
+                },
+                {
+                  "key" : "Common-Core-3_Contact-Email",
+                  "value" : "cdcinfo@cdc.gov"
+                },
+                {
+                  "key" : "Common-Core-3_Geographic-Name",
+                  "value" : "United States"
+                },
+                { "key" : "Common-Core-3_Program-Code", "value" : "009:020" },
+                {
+                  "key" : "Common-Core-3_Public-Access-Level",
+                  "value" : "public"
+                },
+                {
+                  "key" : "Common-Core-3_Temporal-Applicability",
+                  "value" : "2020-03-18/2023-12-26"
+                },
+                { "key" : "Common-Core-3_Language", "value" : "en-US" },
+                {
+                  "key" : "Common-Core-3_Publisher",
+                  "value" : "National Center for Health Statistics"
+                },
+                {
+                  "key" : "Common-Core-3_Update-Frequency",
+                  "value" : "R/P2M"
+                },
+                { "key" : "Common-Core-3_Bureau-Code", "value" : "009:20" },
+                { "key" : "Common-Core-3_Access-Rights", "value" : "public" },
+                {
+                  "key" : "Common-Core-3_Contact-Name",
+                  "value" : "National Center for Health Statistics"
+                }
+              ]
+          },
+        "metadata" :
+          {
+            "domain" : "data.cdc.gov",
+            "license" : "Public Domain U.S. Government"
+          },
+        "permalink" : "https://data.cdc.gov/d/q3t8-zr7t",
+        "link" : "https://data.cdc.gov/National-Center-for-Health-Statistics/COVID-19-Hospital-Data-from-the-National-Hospital-/q3t8-zr7t",
+        "owner" :
+          {
+            "id" : "ki96-txhe",
+            "user_type" : "interactive",
+            "display_name" : "NCHS"
+          },
+        "creator" :
+          {
+            "id" : "ki96-txhe",
+            "user_type" : "interactive",
+            "display_name" : "NCHS"
+          }
+      }
+    ],
+  "resultSetSize" : 2506,
+  "timings" : { "serviceMillis" : 82, "searchMillis" : [ 41, 12 ] },
+  "warnings" : []
+}

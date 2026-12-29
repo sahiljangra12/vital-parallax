@@ -1,0 +1,1411 @@
+account.t.d	Account (% age 15+)
+account.t.d.1	Account, female (% age 15+)
+account.t.d.2	Account, male (% age 15+)
+borrow.any.t.d	Borrowed any money  (% age 15+)
+borrow.any.t.d.1	Borrowed any money, women (% age 15+)
+borrow.any.t.d.2	Borrowed any money, men (% age 15+)
+con1	Own a mobile phone  (% age 15+)
+con1.1	Own a mobile phone, women (% age 15+)
+con1.2	Own a mobile phone, men (% age 15+)
+con11	SIM number registered in own name  (% age 15+)
+con11.1	SIM number registered in own name, women (% age 15+)
+con11.2	SIM number registered in own name, men (% age 15+)
+con12d	Daily mobile phone use  (% age 15+)
+con12d.1	Daily mobile phone use, women (% age 15+)
+con12d.2	Daily mobile phone use, men (% age 15+)
+con14	Read a text message on a mobile phone  (% age 15+)
+con14.1	Read a text message on a mobile phone, women (% age 15+)
+con14.2	Read a text message on a mobile phone, men (% age 15+)
+con16	Can send a text message on a mobile phone  (% age 15+)
+con16.1	Can send a text message on a mobile phone, women (% age 15+)
+con16.2	Can send a text message on a mobile phone, men (% age 15+)
+con17a	Prefers receiving government news by SMS or text  (% age 15+)
+con17a.1	Prefers receiving government news by SMS or text, women (% age 15+)
+con17a.2	Prefers receiving government news by SMS or text, men (% age 15+)
+con17b	Prefers receiving government news by phone call  (% age 15+)
+con17b.1	Prefers receiving government news by phone call, women (% age 15+)
+con17b.2	Prefers receiving government news by phone call, men (% age 15+)
+con18	Phone has a lock (PIN, password, fingerprint)  (% age 15+)
+con18.1	Phone has a lock (PIN, password, fingerprint), women (% age 15+)
+con18.2	Phone has a lock (PIN, password, fingerprint), men (% age 15+)
+con19	Can change PIN or password on mobile phone without help  (% age 15+)
+con19.1	Can change PIN or password on mobile phone without help, women (% age 15+)
+con19.2	Can change PIN or password on mobile phone without help, men (% age 15+)
+con20	Family member sets rules for mobile phone use  (% age 15+)
+con20.1	Family member sets rules for mobile phone use, women (% age 15+)
+con20.2	Family member sets rules for mobile phone use, men (% age 15+)
+con21	Received phone call or SMS asking for money in the past 12 months  (% age 15+)
+con21.1	Received phone call or SMS asking for money in the past 12 months, women (% age 15+)
+con21.2	Received phone call or SMS asking for money in the past 12 months, men (% age 15+)
+con26d	Daily internet use  (% age 15+)
+con26d.1	Daily internet use, women (% age 15+)
+con26d.2	Daily internet use, men (% age 15+)
+con27	Buys data package for internet use  (% age 15+)
+con27.1	Buys data package for internet use, women (% age 15+)
+con27.2	Buys data package for internet use, men (% age 15+)
+con28m	Buys data package monthly  (% age 15+)
+con28m.1	Buys data package monthly, women (% age 15+)
+con28m.2	Buys data package monthly, men (% age 15+)
+con30a	Sent a voice message in past three months  (% age 15+)
+con30a.1	Sent a voice message in past three months, women (% age 15+)
+con30a.2	Sent a voice message in past three months, men (% age 15+)
+con30b	Sent a photo in past three months  (% age 15+)
+con30b.1	Sent a photo in past three months, women (% age 15+)
+con30b.2	Sent a photo in past three months, men (% age 15+)
+con30c	Used social media in past three months  (% age 15+)
+con30c.1	Used social media in past three months, women (% age 15+)
+con30c.2	Used social media in past three months, men (% age 15+)
+con30d	Read news online in past three months  (% age 15+)
+con30d.1	Read news online in past three months, women (% age 15+)
+con30d.2	Read news online in past three months, men (% age 15+)
+con30e	Accessed online info to learn/train/educate in past three months  (% age 15+)
+con30e.1	Accessed online info to learn/train/educate in past three months, women (% age 15+)
+con30e.2	Accessed online info to learn/train/educate in past three months, men (% age 15+)
+con30g	Accessed government services/info online in past three months  (% age 15+)
+con30g.1	Accessed government services/info online in past three months, women (% age 15+)
+con30g.2	Accessed government services/info online in past three months, men (% age 15+)
+con31a	Does not own a smartphone due to cost  (% age 15+)
+con31a.1	Does not own a smartphone due to cost, women (% age 15+)
+con31a.2	Does not own a smartphone due to cost, men (% age 15+)
+con9a	Main mobile phone is a smartphone  (% age 15+)
+con9a.1	Main mobile phone is a smartphone, women (% age 15+)
+con9a.2	Main mobile phone is a smartphone, men (% age 15+)
+con9b	Main mobile phone is a basic text phone  (% age 15+)
+con9b.1	Main mobile phone is a basic text phone, women (% age 15+)
+con9b.2	Main mobile phone is a basic text phone, men (% age 15+)
+dig.acc	Digitally enabled account  (% age 15+)
+dig.acc.1	Digitally enabled account, women (% age 15+)
+dig.acc.2	Digitally enabled account, men (% age 15+)
+fh1	Sent domestic remittances  (% age 15+)
+fh1.1	Sent domestic remittances, women (% age 15+)
+fh1.2	Sent domestic remittances, men (% age 15+)
+fh1.fh2	Sent or received domestic remittances  (% age 15+)
+fh1.fh2.1	Sent or received domestic remittances, women (% age 15+)
+fh1.fh2.2	Sent or received domestic remittances, men (% age 15+)
+fh2	Received domestic remittances  (% age 15+)
+fh2.1	Received domestic remittances, women (% age 15+)
+fh2.2	Received domestic remittances, men (% age 15+)
+fh2a	Received international remittances   (% age 15+)
+fh2a.1	Received international remittances , women (% age 15+)
+fh2a.2	Received international remittances , men (% age 15+)
+fiaccount.t.d	Bank or similar financial institution account  (% age 15+)
+fiaccount.t.d.1	Bank or similar financial institution account, women (% age 15+)
+fiaccount.t.d.2	Bank or similar financial institution account, men (% age 15+)
+fin10	Owns a credit card  (% age 15+)
+fin10.1	Owns a credit card, women (% age 15+)
+fin10.2	Owns a credit card, men (% age 15+)
+fin11e	No account because of religious reasons (% age 15+)
+fin11e.1	No account because someone in the family has one, women (% age 15+)
+fin11e.2	No account because someone in the family has one, men (% age 15+)
+fin17a	Saved at a bank or similar financial institution  (% age 15+)
+fin17a.1	Saved at a bank or similar financial institution, women (% age 15+)
+fin17a.17a1.d	Saved at a financial institution or using a mobile money account (% age 15+)
+fin17a.17a1.d.1	Saved at a financial institution or using a mobile money account, female (% age 15+)
+fin17a.17a1.d.2	Saved at a financial institution or using a mobile money account, male (% age 15+)
+fin17a.2	Saved at a bank or similar financial institution, men (% age 15+)
+fin17b	Saved money using a mobile money account  (% age 15+)
+fin17b.1	Saved money using a mobile money account, women (% age 15+)
+fin17b.2	Saved money using a mobile money account, men (% age 15+)
+fin17c	Saved using a savings club or a person outside the family  (% age 15+)
+fin17c.1	Saved using a savings club or a person outside the family, women (% age 15+)
+fin17c.2	Saved using a savings club or a person outside the family, men (% age 15+)
+fin17dm	Saved or set aside money into an account, monthly  (% age 15+)
+fin17dm.1	Saved or set aside money into an account, monthly, women (% age 15+)
+fin17dm.2	Saved or set aside money into an account, monthly, men (% age 15+)
+fin19	Made regular payments to insurance agent or company   (% age 15+)
+fin19.1	Made regular payments to insurance agent or company , women (% age 15+)
+fin19.2	Made regular payments to insurance agent or company , men (% age 15+)
+fin2.t.d	Owns a debit card (% age 15+)
+fin2.t.d.1	Owns a debit card, female (% age 15+)
+fin2.t.d.2	Owns a debit card, male (% age 15+)
+fin22a	Borrowed from a formal bank or similar financial institution  (% age 15+)
+fin22a.1	Borrowed from a formal bank or similar financial institution, women (% age 15+)
+fin22a.2	Borrowed from a formal bank or similar financial institution, men (% age 15+)
+fin22a.22a1.22g.d	Borrowed any money from a formal bank or similar financial institution or using a mobile money account  (% age 15+)
+fin22a.22a1.22g.d.1	Borrowed any money from a formal bank or similar financial institution or using a mobile money account, women (% age 15+)
+fin22a.22a1.22g.d.2	Borrowed any money from a formal bank or similar financial institution or using a mobile money account, men (% age 15+)
+fin22b	Borrowed from family or friends  (% age 15+)
+fin22b.1	Borrowed from family or friends, women (% age 15+)
+fin22b.2	Borrowed from family or friends, men (% age 15+)
+fin22c	Borrowed from a savings club  (% age 15+)
+fin22c.1	Borrowed from a savings club, women (% age 15+)
+fin22c.2	Borrowed from a savings club, men (% age 15+)
+fin22d	Borrowed for health or medical purposes  (% age 15+)
+fin22d.1	Borrowed for health or medical purposes, women (% age 15+)
+fin22d.2	Borrowed for health or medical purposes, men (% age 15+)
+fin22e	Borrowed to start or operate a business  (% age 15+)
+fin22e.1	Borrowed to start or operate a business, women (% age 15+)
+fin22e.2	Borrowed to start or operate a business, men (% age 15+)
+fin22f	Purchased food on credit  (% age 15+)
+fin22f.1	Purchased food on credit, women (% age 15+)
+fin22f.2	Purchased food on credit, men (% age 15+)
+fin22g	Used a credit card  (% age 15+)
+fin22g.1	Used a credit card, women (% age 15+)
+fin22g.2	Used a credit card, men (% age 15+)
+fin22h	Paid off all credit card balances in full by their due date  (% age 15+)
+fin22h.1	Paid off all credit card balances in full by their due date, women (% age 15+)
+fin22h.2	Paid off all credit card balances in full by their due date, men (% age 15+)
+fin24aN	Coming up with emergency funds in 30 days: not possible  (% age 15+)
+fin24aN.1	Coming up with emergency funds in 30 days: not possible, women (% age 15+)
+fin24aN.2	Coming up with emergency funds in 30 days: not possible, men (% age 15+)
+fin24aND	Coming up with emergency funds in 30 days: possible and not difficult at all  (% age 15+)
+fin24aND.1	Coming up with emergency funds in 30 days: possible and not difficult at all, women (% age 15+)
+fin24aND.2	Coming up with emergency funds in 30 days: possible and not difficult at all, men (% age 15+)
+fin24aP	Coming up with emergency funds in 30 days: possible  (% age 15+)
+fin24aP.1	Coming up with emergency funds in 30 days: possible, women (% age 15+)
+fin24aP.2	Coming up with emergency funds in 30 days: possible, men (% age 15+)
+fin24aSD	Coming up with emergency funds in 30 days: possible and somewhat difficult  (% age 15+)
+fin24aSD.1	Coming up with emergency funds in 30 days: possible and somewhat difficult, women (% age 15+)
+fin24aSD.2	Coming up with emergency funds in 30 days: possible and somewhat difficult, men (% age 15+)
+fin24aSD_ND	Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult  (% age 15+)
+fin24aSD_ND.1	Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult, women (% age 15+)
+fin24aSD_ND.2	Coming up with emergency funds in 30 days: possible and not difficult or somewhat difficult, men (% age 15+)
+fin24aVD	Coming up with emergency funds in 30 days: possible and very difficult  (% age 15+)
+fin24aVD.1	Coming up with emergency funds in 30 days: possible and very difficult, women (% age 15+)
+fin24aVD.2	Coming up with emergency funds in 30 days: possible and very difficult, men (% age 15+)
+fin24ba	Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)
+fin24ba.1	Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)
+fin24ba.2	Less than two weeks can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)
+fin24bb	About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)
+fin24bb.1	About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)
+fin24bb.2	About one month can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)
+fin24bc	About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)
+fin24bc.1	About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)
+fin24bc.2	About two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)
+fin24bd	More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income  (% age 15+)
+fin24bd.1	More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, women (% age 15+)
+fin24bd.2	More than two months can be covered using savings, borrowing, selling something, seeking help from friends and family, or other ways, in case household loses its main source of income, men (% age 15+)
+fin24bor	Main source of emergency funds in 30 days: loan from a bank, employer, or private lender  (% age 15+)
+fin24bor.1	Main source of emergency funds in 30 days: loan from a bank, employer, or private lender, women (% age 15+)
+fin24bor.2	Main source of emergency funds in 30 days: loan from a bank, employer, or private lender, men (% age 15+)
+fin24c	Experienced a natural disaster or severe weather event  (% age 15+)
+fin24c.1	Experienced a natural disaster or severe weather event, women (% age 15+)
+fin24c.2	Experienced a natural disaster or severe weather event, men (% age 15+)
+fin24d1	Natural disaster in the past three years: Income lost or unable to work, by self or household member  (% age 15+)
+fin24d1.1	Natural disaster in the past three years: Income lost or unable to work, by self or household member, women (% age 15+)
+fin24d1.2	Natural disaster in the past three years: Income lost or unable to work, by self or household member, men (% age 15+)
+fin24d2	Natural disaster in the past three years: Damage to home or livestock  (% age 15+)
+fin24d2.1	Natural disaster in the past three years: Damage to home or livestock, women (% age 15+)
+fin24d2.2	Natural disaster in the past three years: Damage to home or livestock, men (% age 15+)
+fin24fam	Main source of emergency funds in 30 days: family or friends  (% age 15+)
+fin24fam.1	Main source of emergency funds in 30 days: family or friends, women (% age 15+)
+fin24fam.2	Main source of emergency funds in 30 days: family or friends, men (% age 15+)
+fin24fam_SD_ND	Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult  (% age 15+)
+fin24fam_SD_ND.1	Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult, women (% age 15+)
+fin24fam_SD_ND.2	Main source of emergency funds in 30 days: family or friends, possible and not difficult or somewhat difficult, men (% age 15+)
+fin24fam_VD	Main source of emergency funds in 30 days: family or friends, possible and very difficult  (% age 15+)
+fin24fam_VD.1	Main source of emergency funds in 30 days: family or friends, possible and very difficult, women (% age 15+)
+fin24fam_VD.2	Main source of emergency funds in 30 days: family or friends, possible and very difficult, men (% age 15+)
+fin24sav	Main source of emergency funds in 30 days: savings  (% age 15+)
+fin24sav.1	Main source of emergency funds in 30 days: savings, women (% age 15+)
+fin24sav.2	Main source of emergency funds in 30 days: savings, men (% age 15+)
+fin24sav_SD_ND	Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult  (% age 15+)
+fin24sav_SD_ND.1	Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult, women (% age 15+)
+fin24sav_SD_ND.2	Main source of emergency funds in 30 days: savings, possible and not difficult or somewhat difficult, men (% age 15+)
+fin24sell	Main source of emergency funds in 30 days: sale of assets  (% age 15+)
+fin24sell.1	Main source of emergency funds in 30 days: sale of assets, women (% age 15+)
+fin24sell.2	Main source of emergency funds in 30 days: sale of assets, men (% age 15+)
+fin24work	Main source of emergency funds in 30 days: work  (% age 15+)
+fin24work.1	Main source of emergency funds in 30 days: work, women (% age 15+)
+fin24work.2	Main source of emergency funds in 30 days: work, men (% age 15+)
+fin24work_SD_ND	Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult  (% age 15+)
+fin24work_SD_ND.1	Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult, women (% age 15+)
+fin24work_SD_ND.2	Main source of emergency funds in 30 days: work, possible and not difficult or somewhat difficult, men (% age 15+)
+fin25e1	Used mobile phone or card to pay for household food or cleaning supplies  (% age 15+)
+fin25e1.1	Used mobile phone or card to pay for household food or cleaning supplies, women (% age 15+)
+fin25e1.2	Used mobile phone or card to pay for household food or cleaning supplies, men (% age 15+)
+fin25e2	Used mobile phone or card to pay for in-store purchase  (% age 15+)
+fin25e2.1	Used mobile phone or card to pay for in-store purchase, women (% age 15+)
+fin25e2.2	Used mobile phone or card to pay for in-store purchase, men (% age 15+)
+fin25e2b	Did NOT use mobile phone or card to pay for in-store purchase   (% age 15+)
+fin25e2b.1	Did NOT use mobile phone or card to pay for in-store purchase , women (% age 15+)
+fin25e2b.2	Did NOT use mobile phone or card to pay for in-store purchase , men (% age 15+)
+fin25e4d	Reason for cash payment for in-store purchases: used to paying it with cash  (% age 15+)
+fin25e4d.1	Reason for cash payment for in-store purchases: used to paying it with cash, women (% age 15+)
+fin25e4d.2	Reason for cash payment for in-store purchases: used to paying it with cash, men (% age 15+)
+fin26a	Used a mobile phone or the internet to pay bills  (% age 15+)
+fin26a.1	Used a mobile phone or the internet to pay bills, women (% age 15+)
+fin26a.2	Used a mobile phone or the internet to pay bills, men (% age 15+)
+fin26b	Used a mobile phone or the internet to buy something online  (% age 15+)
+fin26b.1	Used a mobile phone or the internet to buy something online, women (% age 15+)
+fin26b.2	Used a mobile phone or the internet to buy something online, men (% age 15+)
+fin27a	Made a digital online merchant payment for an online purchase  (% age 15+)
+fin27a.1	Made a digital online merchant payment for an online purchase, women (% age 15+)
+fin27a.2	Made a digital online merchant payment for an online purchase, men (% age 15+)
+fin28	Sent domestic remittances: using an account  (% age 15+)
+fin28.1	Sent domestic remittances: using an account, women (% age 15+)
+fin28.2	Sent domestic remittances: using an account, men (% age 15+)
+fin28.29	Sent or received domestic remittances: using an account  (% age 15+)
+fin28.29.1	Sent or received domestic remittances: using an account, women (% age 15+)
+fin28.29.2	Sent or received domestic remittances: using an account, men (% age 15+)
+fin29	Received domestic remittances: into an account  (% age 15+)
+fin29.1	Received domestic remittances: into an account, women (% age 15+)
+fin29.2	Received domestic remittances: into an account, men (% age 15+)
+fin3	Used a card or mobile phone to make payments  (% age 15+)
+fin3.1	Used a card or mobile phone to make payments, women (% age 15+)
+fin3.2	Used a card or mobile phone to make payments, men (% age 15+)
+fin30	Made a utility payment  (% age 15+)
+fin30.1	Made a utility payment, women (% age 15+)
+fin30.2	Made a utility payment, men (% age 15+)
+fin31a	Made a utility payment: using a bank or similar financial institution account  (% age 15+)
+fin31a.1	Made a utility payment: using a bank or similar financial institution account, women (% age 15+)
+fin31a.2	Made a utility payment: using a bank or similar financial institution account, men (% age 15+)
+fin31a.31b	Made a utility payment: using an account  (% age 15+)
+fin31a.31b.1	Made a utility payment: using an account, women (% age 15+)
+fin31a.31b.2	Made a utility payment: using an account, men (% age 15+)
+fin31b	Made a utility payment: using a mobile phone  (% age 15+)
+fin31b.1	Made a utility payment: using a mobile phone, women (% age 15+)
+fin31b.2	Made a utility payment: using a mobile phone, men (% age 15+)
+fin31d	Made a utility payment: using cash only  (% age 15+)
+fin31d.1	Made a utility payment: using cash only, women (% age 15+)
+fin31d.2	Made a utility payment: using cash only, men (% age 15+)
+fin32	Received wages  (% age 15+)
+fin32.1	Received wages, women (% age 15+)
+fin32.2	Received wages, men (% age 15+)
+fin32.33	Received public sector wages  (% age 15+)
+fin32.33.1	Received public sector wages, women (% age 15+)
+fin32.33.2	Received public sector wages, men (% age 15+)
+fin32.33.34a	Received public sector wages: into a bank or similar financial institution account  (% age 15+)
+fin32.33.34a.1	Received public sector wages: into a bank or similar financial institution account, women (% age 15+)
+fin32.33.34a.2	Received public sector wages: into a bank or similar financial institution account, men (% age 15+)
+fin32.33.acc	Received public sector wages: into an account  (% age 15+)
+fin32.33.acc.1	Received public sector wages: into an account, women (% age 15+)
+fin32.33.acc.2	Received public sector wages: into an account, men (% age 15+)
+fin32.acc	Received wages: into an account  (% age 15+)
+fin32.acc.1	Received wages: into an account, women (% age 15+)
+fin32.acc.2	Received wages: into an account, men (% age 15+)
+fin32.n33	Received private sector wages  (% age 15+)
+fin32.n33.1	Received private sector wages, women (% age 15+)
+fin32.n33.2	Received private sector wages, men (% age 15+)
+fin32.n33.34a	Received private sector wages: into a bank or similar financial institution account  (% age 15+)
+fin32.n33.34a.1	Received private sector wages: into a bank or similar financial institution account, women (% age 15+)
+fin32.n33.34a.2	Received private sector wages: into a bank or similar financial institution account, men (% age 15+)
+fin32.n33.34c	Received private sector wages: in cash only  (% age 15+)
+fin32.n33.34c.1	Received private sector wages: in cash only, women (% age 15+)
+fin32.n33.34c.2	Received private sector wages: in cash only, men (% age 15+)
+fin32.n33.acc	Received private sector wages: into an account  (% age 15+)
+fin32.n33.acc.1	Received private sector wages: into an account, women (% age 15+)
+fin32.n33.acc.2	Received private sector wages: into an account, men (% age 15+)
+fin34a	Received wages: into a bank or similar financial institution account  (% age 15+)
+fin34a.1	Received wages: into a bank or similar financial institution account, women (% age 15+)
+fin34a.2	Received wages: into a bank or similar financial institution account, men (% age 15+)
+fin34c	Received wages: in cash only  (% age 15+)
+fin34c.1	Received wages: in cash only, women (% age 15+)
+fin34c.2	Received wages: in cash only, men (% age 15+)
+fin36b	Wage payments: leave some money in the account  (% age 15+)
+fin36b.1	Wage payments: leave some money in the account, women (% age 15+)
+fin36b.2	Wage payments: leave some money in the account, men (% age 15+)
+fin37	Received government transfer  (% age 15+)
+fin37.1	Received government transfer, women (% age 15+)
+fin37.2	Received government transfer, men (% age 15+)
+fin37.38	Received government transfer or pension  (% age 15+)
+fin37.38.1	Received government transfer or pension, women (% age 15+)
+fin37.38.2	Received government transfer or pension, men (% age 15+)
+fin37.38.39.acc	Received government transfer or pension: into an account  (% age 15+)
+fin37.38.39.acc.1	Received government transfer or pension: into an account, women (% age 15+)
+fin37.38.39.acc.2	Received government transfer or pension: into an account, men (% age 15+)
+fin37.38.39a	Received government transfer or pension: into bank or similar financial institution account  (% age 15+)
+fin37.38.39a.1	Received government transfer or pension: into bank or similar financial institution account, women (% age 15+)
+fin37.38.39a.2	Received government transfer or pension: into bank or similar financial institution account, men (% age 15+)
+fin37.39.acc	Received government transfer: into an account  (% age 15+)
+fin37.39.acc.1	Received government transfer: into an account, women (% age 15+)
+fin37.39.acc.2	Received government transfer: into an account, men (% age 15+)
+fin37.39a	Received government transfer: into a bank or similar financial institution account  (% age 15+)
+fin37.39a.1	Received government transfer: into a bank or similar financial institution account, women (% age 15+)
+fin37.39a.2	Received government transfer: into a bank or similar financial institution account, men (% age 15+)
+fin38	Received a public sector pension  (% age 15+)
+fin38.1	Received a public sector pension, women (% age 15+)
+fin38.2	Received a public sector pension, men (% age 15+)
+fin38.39.acc	Received a public sector pension: into an account  (% age 15+)
+fin38.39.acc.1	Received a public sector pension: into an account, women (% age 15+)
+fin38.39.acc.2	Received a public sector pension: into an account, men (% age 15+)
+fin38.39a	Received a public sector pension: into a bank or similar financial institution account  (% age 15+)
+fin38.39a.1	Received a public sector pension: into a bank or similar financial institution account, women (% age 15+)
+fin38.39a.2	Received a public sector pension: into a bank or similar financial institution account, men (% age 15+)
+fin4.d	First bank or similar financial institution account ever was opened to receive a wage payment or money from the government  (% age 15+)
+fin4.d.1	First bank or similar financial institution account ever was opened to receive a wage payment or money from the government, women (% age 15+)
+fin4.d.2	First bank or similar financial institution account ever was opened to receive a wage payment or money from the government, men (% age 15+)
+fin42	Received payments for the sale of agricultural products, livestock, or crops  (% age 15+)
+fin42.1	Received payments for the sale of agricultural products, livestock, or crops, women (% age 15+)
+fin42.2	Received payments for the sale of agricultural products, livestock, or crops, men (% age 15+)
+fin43c	Received payments for agricultural products: in cash only  (% age 15+)
+fin43c.1	Received payments for agricultural products: in cash only, women (% age 15+)
+fin43c.2	Received payments for agricultural products: in cash only, men (% age 15+)
+fin45a	Most worrying financial issue: money for old age  (% age 15+)
+fin45a.1	Most worrying financial issue: money for old age, women (% age 15+)
+fin45a.2	Most worrying financial issue: money for old age, men (% age 15+)
+fin45c	Most worrying financial issue: paying for medical costs in case of a serious illness or accident  (% age 15+)
+fin45c.1	Most worrying financial issue: paying for medical costs in case of a serious illness or accident, women (% age 15+)
+fin45c.2	Most worrying financial issue: paying for medical costs in case of a serious illness or accident, men (% age 15+)
+fin45d	Most worrying financial issue: money to pay for monthly expenses or bills  (% age 15+)
+fin45d.1	Most worrying financial issue: money to pay for monthly expenses or bills, women (% age 15+)
+fin45d.2	Most worrying financial issue: money to pay for monthly expenses or bills, men (% age 15+)
+fin45e	Most worrying financial issue: paying school or education fees  (% age 15+)
+fin45e.1	Most worrying financial issue: paying school or education fees, women (% age 15+)
+fin45e.2	Most worrying financial issue: paying school or education fees, men (% age 15+)
+fin8	Store money in account  (% age 15+)
+fin8.1	Store money in account, women (% age 15+)
+fin8.2	Store money in account, men (% age 15+)
+fin9a	Deposited money into a financial institution account 2 or more times a month (% age 15+)
+fin9a.1	Received information about account balance from bank through email, SMS, or text message on mobile in the past 12 months, women (% age 15+)
+fin9a.2	Received information about account balance from bank through email, SMS, or text message on mobile in the past 12 months, men (% age 15+)
+fin9b	Used a mobile phone or the internet to check account balance (% age 15+)
+fin9b.1	Used a mobile phone or the internet to check account balance, women (% age 15+)
+fin9b.2	Used a mobile phone or the internet to check account balance, men (% age 15+)
+fing2p	Received government payments  (% age 15+)
+fing2p.1	Received government payments, women (% age 15+)
+fing2p.2	Received government payments, men (% age 15+)
+fing2p.acc	Received government payments: into an account  (% age 15+)
+fing2p.acc.1	Received government payments: into an account, women (% age 15+)
+fing2p.acc.2	Received government payments: into an account, men (% age 15+)
+fing2p.fin	Received government payments: into a bank or similar financial institution account  (% age 15+)
+fing2p.fin.1	Received government payments: into a bank or similar financial institution account, women (% age 15+)
+fing2p.fin.2	Received government payments: into a bank or similar financial institution account, men (% age 15+)
+FP.CPI.TOTL.ZG	Inflation, consumer prices (annual %)
+g20.any	Made or received a digital payment  (% age 15+)
+g20.any.1	Made or received a digital payment, women (% age 15+)
+g20.any.2	Made or received a digital payment, men (% age 15+)
+g20.made	Made a digital payment  (% age 15+)
+g20.made.1	Made a digital payment, women (% age 15+)
+g20.made.2	Made a digital payment, men (% age 15+)
+g20.received	Received digital payments  (% age 15+)
+g20.received.1	Received digital payments, women (% age 15+)
+g20.received.2	Received digital payments, men (% age 15+)
+GD_WBL_AST_ENF_INHERCHLD_E	WBL: Enforcement Perceptions, Assets, Public authorities enforce existing legislation granting equal inheritance rights to sons and daughters
+GD_WBL_AST_ENF_INHERSPSE_E	WBL: Enforcement Perceptions, Assets, Public authorities enforce existing legislation granting equal inheritance rights to male and female surviving spouses
+GD_WBL_AST_ENF_NONMONCON_E	WBL: Enforcement Perceptions, Assets, Public authorities enforce existing legislation that provides for the valuation of nonmonetary contributions in the case of the dissolution of marriage
+GD_WBL_AST_ENF_OWNERSHIP_E	WBL: Enforcement Perceptions, Assets, Public authorities enforce equal rights over immovable property
+GD_WBL_AST_ENF_T	WBL: Enforcement Perceptions, Assets, Score (scale 0-100)
+GD_WBL_AST_LAW_INHERCHLD	WBL: Legal Framework, Assets, The law grants equal inheritance rights to sons and daughters
+GD_WBL_AST_LAW_INHERSPSE	WBL: Legal Framework, Assets, The law grants equal inheritance rights to male and female surviving spouses
+GD_WBL_AST_LAW_NONMONCON	WBL: Legal Framework, Assets, The law provides for the valuation of nonmonetary contributions in case of the dissolution of marriage
+GD_WBL_AST_LAW_OWNERSHIP	WBL: Legal Framework, Assets, The law grants women equal rights over immovable property
+GD_WBL_AST_LAW_T	WBL: Legal Framework, Assets, Score (scale 0-100)
+GD_WBL_AST_SFR_ACCSTOINFO	WBL: Supportive Framework, Assets, Awareness measures are in place to improve women's access to information about property and inheritance rights
+GD_WBL_AST_SFR_JOINTTITLING	WBL: Supportive Framework, Assets, The law enables the joint titling of matrimonial property (land, residential or commercial building) for both spouses
+GD_WBL_AST_SFR_PROPSDD	WBL: Supportive Framework, Assets, The government publishes anonymized sex-disaggregated data on property ownership
+GD_WBL_AST_SFR_T	WBL: Supportive Framework, Assets, Score (scale 0-100)
+GD_WBL_AST_SFR_WOMREGPROP	WBL: Supportive Framework, Assets, There are mechanisms or incentives to encourage women to register immovable property
+GD_WBL_CHC_ENF_CTRCHC_E	WBL: Enforcement Perceptions, Childcare, Public authorities enforce existing legislation establishing the provision of center-based childcare services
+GD_WBL_CHC_ENF_QUALSTD_E	WBL: Enforcement Perceptions, Childcare, Public authorities enforce existing legislation establishing quality standards for the provision of center-based childcare services
+GD_WBL_CHC_ENF_SUPPFAM_E	WBL: Enforcement Perceptions, Childcare, Public authorities enforce existing legislation establishing support for families for childcare services
+GD_WBL_CHC_ENF_SUPPNS_E	WBL: Enforcement Perceptions, Childcare, Public authorities enforce existing legislation establishing support for nonstate childcare providers
+GD_WBL_CHC_ENF_T	WBL: Enforcement Perceptions, Childcare, Score (scale 0-100)
+GD_WBL_CHC_LAW_CTRCHC	WBL: Legal Framework, Childcare, The law establishes the provision of center-based childcare services
+GD_WBL_CHC_LAW_QUALSTD	WBL: Legal Framework, Childcare, The law establishes quality standards for the provision of center-based childcare services
+GD_WBL_CHC_LAW_SUPPFAM	WBL: Legal Framework, Childcare, The law establishes any form of support for families for childcare services
+GD_WBL_CHC_LAW_SUPPNS	WBL: Legal Framework, Childcare, The law establishes any form of support for nonstate childcare providers
+GD_WBL_CHC_LAW_T	WBL: Legal Framework, Childcare, Score (scale 0-100)
+GD_WBL_CHC_SFR_GOVQREP	WBL: Supportive Framework, Childcare, The government publishes reports on the quality of childcare services
+GD_WBL_CHC_SFR_NS	WBL: Supportive Framework, Childcare, There is a clearly outlined application procedure to request financial support from the government for childcare services by nonstate childcare providers
+GD_WBL_CHC_SFR_PARNONTAX	WBL: Supportive Framework, Childcare, There is a clearly outlined application procedure to request financial support from the government for childcare services by parents
+GD_WBL_CHC_SFR_REG	WBL: Supportive Framework, Childcare, There is a publicly available registry or database of childcare providers
+GD_WBL_CHC_SFR_T	WBL: Supportive Framework, Childcare, Score (scale 0-100)
+GD_WBL_ENT_ENF_CREDISC_E	WBL: Enforcement Perceptions, Entrepreneurship, Public authorities enforce existing legislation that prohibits gender-based discrimination in access to credit
+GD_WBL_ENT_ENF_ENTACTV_E	WBL: Enforcement Perceptions, Entrepreneurship, Public authorities enforce a woman's right to undertake entrepreneurial activities in the same way as a man
+GD_WBL_ENT_ENF_GNDRPROC_E	WBL: Enforcement Perceptions, Entrepreneurship, Public authorities enforce existing legislation including gender-responsive procurement provisions for public procurement processes
+GD_WBL_ENT_ENF_QUOTA_E	WBL: Enforcement Perceptions, Entrepreneurship, Public authorities enforce existing legislation prescribing gender quotas for corporate boards
+GD_WBL_ENT_ENF_T	WBL: Enforcement Perceptions, Entrepreneurship, Score (scale 0-100)
+GD_WBL_ENT_LAW_CREDISC	WBL: Legal Framework, Entrepreneurship, The law prohibits discrimination in access to credit based on gender
+GD_WBL_ENT_LAW_ENTACTV	WBL: Legal Framework, Entrepreneurship, The law allows a woman to undertake entrepreneurial activities in the same way as a man
+GD_WBL_ENT_LAW_GNDRPROC	WBL: Legal Framework, Entrepreneurship, The law includes gender-responsive procurement provisions for public procurement processes
+GD_WBL_ENT_LAW_QUOTA	WBL: Legal Framework, Entrepreneurship, The law prescribes a gender quota for corporate boards
+GD_WBL_ENT_LAW_T	WBL: Legal Framework, Entrepreneurship, Score (scale 0-100)
+GD_WBL_ENT_SFR_ACCESSTOFIN	WBL: Supportive Framework, Entrepreneurship, There are government-led services on increasing access to financial services or resources available for women and female entrepreneurs
+GD_WBL_ENT_SFR_ENTSDD	WBL: Supportive Framework, Entrepreneurship, The government publishes anonymized sex-disaggregated data on women-owned or women-led businesses and on women in leadership positions
+GD_WBL_ENT_SFR_GOVLEDSUPP	WBL: Supportive Framework, Entrepreneurship, There are government-led programs supporting female entrepreneurs with training or business development
+GD_WBL_ENT_SFR_T	WBL: Supportive Framework, Entrepreneurship, Score (scale 0-100)
+GD_WBL_ENT_SFR_WOMNBZSUPP	WBL: Supportive Framework, Entrepreneurship, There is a comprehensive framework to support women entrepreneurs, women-owned or women-led businesses
+GD_WBL_MAR_ENF_DIVORCE_E	WBL: Enforcement Perceptions, Marriage, Public authorities enforce a woman's right to obtain a judgment of divorce in the same way as a man
+GD_WBL_MAR_ENF_HOH_E	WBL: Enforcement Perceptions, Marriage, Public authorities enforce a woman's right to be the head of household or head of family in the same way as a man
+GD_WBL_MAR_ENF_OBEDIENCE_E	WBL: Enforcement Perceptions, Marriage, Public authorities enforce a married woman's right to not be required to obey her husband
+GD_WBL_MAR_ENF_REMARRY_E	WBL: Enforcement Perceptions, Marriage, Public authorities enforce equal rights between women and men to remarry
+GD_WBL_MAR_ENF_T	WBL: Enforcement Perceptions, Marriage, Score (scale 0-100)
+GD_WBL_MAR_LAW_DIVORCE	WBL: Legal Framework, Marriage, The law allows a woman to obtain a judgment of divorce in the same way as a man
+GD_WBL_MAR_LAW_HOH	WBL: Legal Framework, Marriage, The law allows a woman to be head of household or head of family in the same way as a man
+GD_WBL_MAR_LAW_OBEDIENCE	WBL: Legal Framework, Marriage, The law is free of legal provisions that require a married woman to obey her husband
+GD_WBL_MAR_LAW_REMARRY	WBL: Legal Framework, Marriage, The law grants a woman the same rights to remarry as a man
+GD_WBL_MAR_LAW_T	WBL: Legal Framework, Marriage, Score (scale 0-100)
+GD_WBL_MAR_SFR_FAMCOURT	WBL: Supportive Framework, Marriage, There are specialized family courts
+GD_WBL_MAR_SFR_FASTTRACK	WBL: Supportive Framework, Marriage, There is a fast-track process or procedure for family law disputes
+GD_WBL_MAR_SFR_LEGALAID	WBL: Supportive Framework, Marriage, Legal aid, provided through a government institution or government-funded institution, is available for family disputes
+GD_WBL_MAR_SFR_NOFAULTDIV	WBL: Supportive Framework, Marriage, A woman can obtain a judgment of divorce without having to prove fault
+GD_WBL_MAR_SFR_T	WBL: Supportive Framework, Marriage, Score (scale 0-100)
+GD_WBL_MOB_ENF_CHOOSELIVE_E	WBL: Enforcement Perceptions, Mobility, Public authorities enforce a woman's right to choose where to live in the same way as a man
+GD_WBL_MOB_ENF_CITIZEN_E	WBL: Enforcement Perceptions, Mobility, Public authorities enforce equal rights between women and men to confer citizenship on their spouse and children
+GD_WBL_MOB_ENF_LEAVEHOME_E	WBL: Enforcement Perceptions, Mobility, Public authorities enforce a woman's right to leave the marital home and travel domestically in the same way as a man
+GD_WBL_MOB_ENF_T	WBL: Enforcement Perceptions, Mobility, Score (scale 0-100)
+GD_WBL_MOB_ENF_TRAVELINTL_E	WBL: Enforcement Perceptions, Mobility, Public authorities enforce a woman's right to travel internationally in the same way as a man
+GD_WBL_MOB_LAW_CHOOSELIVE	WBL: Legal Framework, Mobility, The law allows a woman to choose where to live in the same way as a man
+GD_WBL_MOB_LAW_CITIZEN	WBL: Legal Framework, Mobility, A woman and a man have equal rights to confer citizenship on their spouse and children
+GD_WBL_MOB_LAW_LEAVEHOME	WBL: Legal Framework, Mobility, The law allows a woman to leave the marital home and travel domestically in the same way as a man
+GD_WBL_MOB_LAW_T	WBL: Legal Framework, Mobility, Score (scale 0-100)
+GD_WBL_MOB_LAW_TRAVELINTL	WBL: Legal Framework, Mobility, The law allows a woman to travel internationally in the same way as a man
+GD_WBL_MOB_SFR_IDPROCESS	WBL: Supportive Framework, Mobility, The application processes for official identity documents are the same for a woman and a man
+GD_WBL_MOB_SFR_MOBCONSTR	WBL: Supportive Framework, Mobility, Women are free from government-imposed mobility constraints, including when traveling with their children
+GD_WBL_MOB_SFR_PASSPORT	WBL: Supportive Framework, Mobility, Passport application processes are the same for a woman and a man
+GD_WBL_MOB_SFR_T	WBL: Supportive Framework, Mobility, Score (scale 0-100)
+GD_WBL_MOB_SFR_TRANSPNEED	WBL: Supportive Framework, Mobility, A policy or plan considers women’s mobility needs in public transportation systems
+GD_WBL_OVL_ENF	WBL: Enforcement Perceptions Index (scale 0-100)
+GD_WBL_OVL_LAW	WBL: Legal Framework Index (scale 0-100)
+GD_WBL_OVL_SFR	WBL: Supportive Framework Index (scale 0-100)
+GD_WBL_PAR_ENF_MATBENE_E	WBL: Enforcement Perceptions, Parenthood, Public authorities enforce existing legislation on leave benefits for mothers paid by the government
+GD_WBL_PAR_ENF_MATLEAVE_E	WBL: Enforcement Perceptions, Parenthood, Public authorities enforce existing legislation on paid leave for mothers
+GD_WBL_PAR_ENF_NONDISMPREG_E	WBL: Enforcement Perceptions, Parenthood, Public authorities enforce existing legislation prohibiting dismissal of pregnant workers
+GD_WBL_PAR_ENF_PATLEAVE_E	WBL: Enforcement Perceptions, Parenthood, Public authorities enforce existing legislation on paid leave for fathers
+GD_WBL_PAR_ENF_T	WBL: Enforcement Perceptions, Parenthood, Score (scale 0-100)
+GD_WBL_PAR_LAW_MATBENE	WBL: Legal Framework, Parenthood, Leave benefits for mothers are paid by the government
+GD_WBL_PAR_LAW_MATLEAVE	WBL: Legal Framework, Parenthood, There is paid leave available to mothers
+GD_WBL_PAR_LAW_NONDISMPREG	WBL: Legal Framework, Parenthood, Dismissal of pregnant workers is prohibited
+GD_WBL_PAR_LAW_PATLEAVE	WBL: Legal Framework, Parenthood, There is paid leave available to fathers
+GD_WBL_PAR_LAW_T	WBL: Legal Framework, Parenthood, Score (scale 0-100)
+GD_WBL_PAR_SFR_APPLYMATBEN	WBL: Supportive Framework, Parenthood, It is possible to apply for maternity benefits using a single government application process
+GD_WBL_PAR_SFR_INCENTFATHERS	WBL: Supportive Framework, Parenthood, Incentives are in place to encourage fathers to take paternity leave upon the birth of a child
+GD_WBL_PAR_SFR_T	WBL: Supportive Framework, Parenthood, Score (scale 0-100)
+GD_WBL_PAR_SFR_UNPAIDCARE	WBL: Supportive Framework, Parenthood, The government publishes anonymized sex-disaggregated data on unpaid care work
+GD_WBL_PAR_SFR_UNPAIDDOMCARE	WBL: Supportive Framework, Parenthood, There are government-led initiatives aimed at promoting equal sharing of unpaid domestic and care work responsibilities between men and women
+GD_WBL_PAY_ENF_DANGEROUS_E	WBL: Enforcement Perceptions, Pay, Public authorities enforce a woman's right to work in a job deemed dangerous in the same way as a man
+GD_WBL_PAY_ENF_ECONSECT_E	WBL: Enforcement Perceptions, Pay, Public authorities enforce a woman's right to work in different economic sectors in the same way as a man
+GD_WBL_PAY_ENF_EQREMEQVAL_E	WBL: Enforcement Perceptions, Pay, Public authorities enforce existing legislation mandating equal remuneration for work of equal value
+GD_WBL_PAY_ENF_NIGHTWRK_E	WBL: Enforcement Perceptions, Pay, Public authorities enforce a woman's right to work at night in the same way as a man
+GD_WBL_PAY_ENF_T	WBL: Enforcement Perceptions, Pay, Score (scale 0-100)
+GD_WBL_PAY_LAW_DANGEROUS	WBL: Legal Framework, Pay, A woman can work in a job deemed dangerous in the same way as a man
+GD_WBL_PAY_LAW_ECONSECT	WBL: Legal Framework, Pay, A woman can work in different economic sectors in the same way as a man
+GD_WBL_PAY_LAW_EQREMEQVAL	WBL: Legal Framework, Pay, The law mandates equal remuneration for work of equal value
+GD_WBL_PAY_LAW_NIGHTWRK	WBL: Legal Framework, Pay, A woman can work at night in the same way as a man
+GD_WBL_PAY_LAW_T	WBL: Legal Framework, Pay, Score (scale 0-100)
+GD_WBL_PAY_SFR_ECSEC	WBL: Supportive Framework, Pay, The government provides anonymized sex-disaggregated data on employment and salaries in different economic sectors
+GD_WBL_PAY_SFR_OSH	WBL: Supportive Framework, Pay, There are gender-sensitive occupational safety and health (OSH) public policies applicable to the private sector
+GD_WBL_PAY_SFR_PAYGAP	WBL: Supportive Framework, Pay, There are pay transparency measures to address the pay gap or mechanisms to enforce equal pay legislation
+GD_WBL_PAY_SFR_STEM	WBL: Supportive Framework, Pay, There are government-led initiatives aimed at incentivizing women to work in science, technology, engineering and mathematics (STEM) fields
+GD_WBL_PAY_SFR_T	WBL: Supportive Framework, Pay, Score (scale 0-100)
+GD_WBL_PEN_ENF_CARECRED_E	WBL: Enforcement Perceptions, Pension, Public authorities enforce existing legislation accounting for periods of absence due to childcare in pension benefits
+GD_WBL_PEN_ENF_MANDAGEEQ_E	WBL: Enforcement Perceptions, Pension, Public authorities enforce existing legislation on mandatory retirement ages
+GD_WBL_PEN_ENF_PENSAGEEQ_E	WBL: Enforcement Perceptions, Pension, Public authorities enforce existing legislation on retirement ages and benefits
+GD_WBL_PEN_ENF_SURVBENE_E	WBL: Enforcement Perceptions, Pension, Public authorities enforce existing legislation mandating equal survivor benefits for spouses
+GD_WBL_PEN_ENF_T	WBL: Enforcement Perceptions, Pension, Score (scale 0-100)
+GD_WBL_PEN_LAW_CARECRED	WBL: Legal Framework, Pension, Periods of absence due to childcare are accounted for in the calculation of pension benefits
+GD_WBL_PEN_LAW_MANDAGEEQ	WBL: Legal Framework, Pension, The mandatory retirement age for a woman and a man is the same
+GD_WBL_PEN_LAW_PENSAGEEQ	WBL: Legal Framework, Pension, The ages at which a woman and a man can retire are the same
+GD_WBL_PEN_LAW_SURVBENE	WBL: Legal Framework, Pension, The law mandates equal survivor benefits for spouses
+GD_WBL_PEN_LAW_T	WBL: Legal Framework, Pension, Score (scale 0-100)
+GD_WBL_PEN_SFR_BENEFITS	WBL: Supportive Framework, Pension, The government publishes anonymized sex-disaggregated data on actual retirement ages and actual amounts of pension benefits
+GD_WBL_PEN_SFR_INCRBENE	WBL: Supportive Framework, Pension, Incentives are in place to increase women’s pension benefits
+GD_WBL_PEN_SFR_INFOPENBENE	WBL: Supportive Framework, Pension, Awareness measures are in place to improve access to information about pensions
+GD_WBL_PEN_SFR_PROCEDURE	WBL: Supportive Framework, Pension, A procedure is in place for pension beneficiaries to challenge the decisions of the competent authority regarding their benefits
+GD_WBL_PEN_SFR_T	WBL: Supportive Framework, Pension, Score (scale 0-100)
+GD_WBL_SAF_ENF_CHILDMARR_E	WBL: Enforcement Perceptions, Safety, Public authorities enforce existing legislation addressing child marriage
+GD_WBL_SAF_ENF_DOMVIOL_E	WBL: Enforcement Perceptions, Safety, Public authorities enforce existing legislation addressing domestic violence
+GD_WBL_SAF_ENF_FEMICIDE_E	WBL: Enforcement Perceptions, Safety, Public authorities enforce existing legislation addressing femicide
+GD_WBL_SAF_ENF_SEXHARASS_E	WBL: Enforcement Perceptions, Safety, Public authorities enforce existing legislation addressing sexual harassment
+GD_WBL_SAF_ENF_T	WBL: Enforcement Perceptions, Safety, Score (scale 0-100)
+GD_WBL_SAF_LAW_CHILDMARR	WBL: Legal Framework, Safety, The law addresses child marriage
+GD_WBL_SAF_LAW_DOMVIOL	WBL: Legal Framework, Safety, The law addresses domestic violence
+GD_WBL_SAF_LAW_FEMICIDE	WBL: Legal Framework, Safety, The law addresses femicide
+GD_WBL_SAF_LAW_SEXHARASS	WBL: Legal Framework, Safety, The law addresses sexual harassment
+GD_WBL_SAF_LAW_T	WBL: Legal Framework, Safety, Score (scale 0-100)
+GD_WBL_SAF_SFR_ACTPLN	WBL: Supportive Framework, Safety, There is an action plan or strategy on violence against women
+GD_WBL_SAF_SFR_AJUSTICE	WBL: Supportive Framework, Safety, There are mechanisms to facilitate access to justice for cases of violence against women
+GD_WBL_SAF_SFR_MONITOR	WBL: Supportive Framework, Safety, There is an institutional mechanism to monitor the implementation of legislation, national plans, and/or programs on violence against women
+GD_WBL_SAF_SFR_SERVICES	WBL: Supportive Framework, Safety, The government provides or funds services for women affected by violence
+GD_WBL_SAF_SFR_T	WBL: Supportive Framework, Safety, Score (scale 0-100)
+GD_WBL_WRK_ENF_GETJOB_E	WBL: Enforcement Perceptions, Work, Public authorities enforce existing legislation allowing employees to request flexible work
+GD_WBL_WRK_ENF_NONDISCEMP_E	WBL: Enforcement Perceptions, Work, Public authorities enforce existing legislation prohibiting discrimination in recruitment based on marital status, parental status, or age
+GD_WBL_WRK_ENF_NONDISCREC_E	WBL: Enforcement Perceptions, Work, Public authorities enforce a woman's right to get a job in the same way as a man
+GD_WBL_WRK_ENF_REQFLEX_E	WBL: Enforcement Perceptions, Work, Public authorities enforce existing legislation prohibiting discrimination in employment based on gender
+GD_WBL_WRK_ENF_T	WBL: Enforcement Perceptions, Work, Score (scale 0-100)
+GD_WBL_WRK_LAW_GETJOB	WBL: Legal Framework, Work, The law allows women to get a job in the same way as a man
+GD_WBL_WRK_LAW_NONDISCEMP	WBL: Legal Framework, Work, The law prohibits discrimination in employment based on gender
+GD_WBL_WRK_LAW_NONDISCREC	WBL: Legal Framework, Work, The law prohibits discrimination in recruitment based on marital status, parental status, or age
+GD_WBL_WRK_LAW_REQFLEX	WBL: Legal Framework, Work, The law allows employees to request flexible work
+GD_WBL_WRK_LAW_T	WBL: Legal Framework, Work, Score (scale 0-100)
+GD_WBL_WRK_SFR_COMPLAINTS	WBL: Supportive Framework, Work, A specialized body receives complaints about gender discrimination in employment
+GD_WBL_WRK_SFR_FLEXGUIDE	WBL: Supportive Framework, Work, The government provides instructional resources for the private sector to adopt flexible work arrangements
+GD_WBL_WRK_SFR_LBRMKT_SCORED	WBL: Supportive Framework, Work, A national government plan or strategy focuses on women's access to the labor market
+GD_WBL_WRK_SFR_RECRUIT	WBL: Supportive Framework, Work, The government provides awareness-raising measures on fair recruitment policies free from discrimination based on gender
+GD_WBL_WRK_SFR_T	WBL: Supportive Framework, Work, Score (scale 0-100)
+HD_HCIP_EDUC_FE	Human capital index plus (HCI+): education pillar score, female (scale 0–188)
+HD_HCIP_EDUC_MA	Human capital index plus (HCI+): education pillar score, male (scale 0–188)
+HD_HCIP_EDUC_TO	Human capital index plus (HCI+): education pillar score, total (scale 0–188)
+HD_HCIP_HLTH_FE	Human capital index plus (HCI+): health pillar score, female (scale 0–50)
+HD_HCIP_HLTH_MA	Human capital index plus (HCI+): health pillar score, male (scale 0–50)
+HD_HCIP_HLTH_TO	Human capital index plus (HCI+): health pillar score, total (scale 0–50)
+HD_HCIP_OTJL_FE	Human capital index plus (HCI+): on-the-job learning pillar score, female (scale -30–87)
+HD_HCIP_OTJL_MA	Human capital index plus (HCI+): on-the-job learning pillar score, male (scale -30–87)
+HD_HCIP_OTJL_TO	Human capital index plus (HCI+): on-the-job learning pillar score, total (scale -30–87)
+HD_HCIP_OVRL_FE	Human capital index plus (HCI+): overall score, female (scale 0–325)
+HD_HCIP_OVRL_MA	Human capital index plus (HCI+): overall score, male (scale 0–325)
+HD_HCIP_OVRL_TO	Human capital index plus (HCI+): overall score, total (scale 0–325)
+IC.FRM.FEMM.ZS	Firms with female top manager (% of firms)
+IC.FRM.FEMO.ZS	Firms with female participation in ownership (% of firms)
+IC.REG.COST.PC.FE.ZS	Cost of business start-up procedures, female (% of GNI per capita)
+IC.REG.COST.PC.MA.ZS	Cost of business start-up procedures, male (% of GNI per capita)
+IC.REG.COST.PC.ZS	Cost of business start-up procedures (% of GNI per capita)
+IC.REG.DURS	Time required to start a business (days)
+IC.REG.DURS.FE	Time required to start a business, female (days)
+IC.REG.DURS.MA	Time required to start a business, male (days)
+IC.REG.PROC	Start-up procedures to register a business (number)
+IC.REG.PROC.FE	Start-up procedures to register a business, female (number)
+IC.REG.PROC.MA	Start-up procedures to register a business, male (number)
+IC.WEF.LLCD.FE	Number of female directors
+IC.WEF.LLCD.FE.ZS	Share of female directors (% of total directors)
+IC.WEF.LLCD.MA	Number of male directors
+IC.WEF.LLCD.MA.ZS	Share of male directors (% of total directors)
+IC.WEF.LLCO.FE	Number of female business owners
+IC.WEF.LLCO.FE.ZS	Share of female business owners (% of total business owners)
+IC.WEF.LLCO.MA	Number of male business owners
+IC.WEF.LLCO.MA.ZS	Share of male business owners  (% of total business owners)
+IC.WEF.SOLO.FE	Number of female sole proprietors
+IC.WEF.SOLO.FE.ZS	Share of female sole proprietors  (% of sole proprietors)
+IC.WEF.SOLO.MA	Number of male sole proprietors
+IC.WEF.SOLO.MA.ZS	Share of male sole proprietors  (% of sole proprietors)
+ID.OWN.TOTL.FE.ZS	ID ownership, female (% of female population ages 15+)
+ID.OWN.TOTL.MA.ZS	ID ownership, male (% of male population ages 15+)
+Internet	Has access to the Internet (% age 15+)
+internet.1	Used the internet in the past three months, women (% age 15+)
+internet.2	Used the internet in the past three months, men (% age 15+)
+IT.NET.USER.FE.ZS	Individuals using the Internet, female (% of female population)
+IT.NET.USER.MA.ZS	Individuals using the Internet, male (% of male population)
+IT.NET.USER.ZS	Individuals using the Internet (% of population)
+merchant.pay	Made a digital merchant payment (% age 15+)
+merchant.pay.1	Made a digital merchant payment, female (% age 15+)
+merchant.pay.2	Made a digital merchant payment, male (% age 15+)
+mobileaccount.t.d	Mobile money account (% age 15+)
+mobileaccount.t.d.1	Mobile money account, female (% age 15+)
+mobileaccount.t.d.2	Mobile money account, male (% age 15+)
+NY.GDP.MKTP.CD	GDP (current US$)
+NY.GDP.MKTP.KD.ZG	GDP growth (annual %)
+NY.GDP.PCAP.CD	GDP per capita (current US$)
+NY.GDP.PCAP.KD	GDP per capita (constant 2015 US$)
+NY.GNP.ATLS.CD	GNI, Atlas method (current US$)
+NY.GNP.PCAP.CD	GNI per capita, Atlas method (current US$)
+NY.GNP.PCAP.PP.CD	GNI per capita, PPP (current international $)
+save.any.t.d	Saved any money  (% age 15+)
+save.any.t.d.1	Saved any money, women (% age 15+)
+save.any.t.d.2	Saved any money, men (% age 15+)
+SE.ADT.1524.LT.FE.ZS	Literacy rate, youth female (% of females ages 15-24)
+SE.ADT.1524.LT.FM.ZS	Literacy rate, youth (ages 15-24), gender parity index (GPI)
+SE.ADT.1524.LT.MA.ZS	Literacy rate, youth male (% of males ages 15-24)
+SE.ADT.1524.LT.ZS	Literacy rate, youth total (% of people ages 15-24)
+SE.ADT.LITR.FE.ZS	Literacy rate, adult female (% of females ages 15 and above)
+SE.ADT.LITR.MA.ZS	Literacy rate, adult male (% of males ages 15 and above)
+SE.ADT.LITR.ZS	Literacy rate, adult total (% of people ages 15 and above)
+SE.ENR.PRIM.FM.ZS	School enrollment, primary (gross), gender parity index (GPI)
+SE.ENR.PRSC.FM.ZS	School enrollment, primary and secondary (gross), gender parity index (GPI)
+SE.ENR.SECO.FM.ZS	School enrollment, secondary (gross), gender parity index (GPI)
+SE.ENR.TERT.FM.ZS	School enrollment, tertiary (gross), gender parity index (GPI)
+SE.LPV.PRIM	Learning poverty: Share of Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)
+SE.LPV.PRIM.BMP	Pupils below minimum reading proficiency at end of primary (%). Low GAML threshold
+SE.LPV.PRIM.BMP.FE	Female pupils below minimum reading proficiency at end of primary (%). Low GAML threshold
+SE.LPV.PRIM.BMP.MA	Male pupils below minimum reading proficiency at end of primary (%). Low GAML threshold
+SE.LPV.PRIM.FE	Learning poverty: Share of Female Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)
+SE.LPV.PRIM.MA	Learning poverty: Share of Male Children at the End-of-Primary age below minimum reading proficiency adjusted by Out-of-School Children (%)
+SE.LPV.PRIM.OOS.FE	Female primary school age children out-of-school (%)
+SE.LPV.PRIM.OOS.MA	Male primary school age children out-of-school (%)
+SE.PRE.ENRR	School enrollment, preprimary (% gross)
+SE.PRE.ENRR.FE	School enrollment, preprimary, female (% gross)
+SE.PRE.ENRR.MA	School enrollment, preprimary, male (% gross)
+SE.PRM.CMPL.FE.ZS	Gross graduation ratio, primary, female (%)
+SE.PRM.CMPL.MA.ZS	Gross graduation ratio, primary, male (%)
+SE.PRM.CMPL.ZS	Gross graduation ratio, primary, total (%)
+SE.PRM.CMPT.FE.ZS	Primary completion rate, female (% of relevant age group)
+SE.PRM.CMPT.MA.ZS	Primary completion rate, male (% of relevant age group)
+SE.PRM.CMPT.ZS	Primary completion rate, total (% of relevant age group)
+SE.PRM.CUAT.FE.ZS	Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)
+SE.PRM.CUAT.MA.ZS	Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)
+SE.PRM.CUAT.ZS	Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)
+SE.PRM.ENRL.FE.ZS	Primary education, pupils (% female)
+SE.PRM.ENRR	School enrollment, primary (% gross)
+SE.PRM.ENRR.FE	School enrollment, primary, female (% gross)
+SE.PRM.ENRR.MA	School enrollment, primary, male (% gross)
+SE.PRM.GINT.ZS	Gross intake ratio in first grade of primary education, total (% of relevant age group)
+SE.PRM.NENR	School enrollment, primary (% net)
+SE.PRM.NENR.FE	School enrollment, primary, female (% net)
+SE.PRM.NENR.MA	School enrollment, primary, male (% net)
+SE.PRM.NINT.FE.ZS	Net intake rate in grade 1, female (% of official school-age population)
+SE.PRM.NINT.MA.ZS	Net intake rate in grade 1, male (% of official school-age population)
+SE.PRM.NINT.ZS	Net intake rate in grade 1 (% of official school-age population)
+SE.PRM.PRS5.FE.ZS	Persistence to grade 5, female (% of cohort)
+SE.PRM.PRS5.MA.ZS	Persistence to grade 5, male (% of cohort)
+SE.PRM.TCHR.FE.ZS	Primary education, teachers (% female)
+SE.PRM.TENR	Adjusted net enrollment rate, primary (% of primary school age children)
+SE.PRM.TENR.FE	Adjusted net enrollment rate, primary, female (% of primary school age children)
+SE.PRM.TENR.MA	Adjusted net enrollment rate, primary, male (% of primary school age children)
+SE.PRM.UNER	Children out of school, primary
+SE.PRM.UNER.FE	Children out of school, primary, female
+SE.PRM.UNER.MA	Children out of school, primary, male
+SE.PRM.UNER.ZS	Children out of school (% of primary school age)
+SE.SCH.LIFE	School life expectancy, primary to tertiary, both sexes (years)
+SE.SCH.LIFE.FE	School life expectancy, primary to tertiary, female (years)
+SE.SCH.LIFE.MA	School life expectancy, primary to tertiary, male (years)
+SE.SEC.CMPT.LO.FE.ZS	Lower secondary completion rate, female (% of relevant age group)
+SE.SEC.CMPT.LO.MA.ZS	Lower secondary completion rate, male (% of relevant age group)
+SE.SEC.CMPT.LO.ZS	Lower secondary completion rate, total (% of relevant age group)
+SE.SEC.CUAT.LO.FE.ZS	Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)
+SE.SEC.CUAT.LO.MA.ZS	Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative)
+SE.SEC.CUAT.LO.ZS	Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative)
+SE.SEC.CUAT.PO.FE.ZS	Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative)
+SE.SEC.CUAT.PO.MA.ZS	Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative)
+SE.SEC.CUAT.PO.ZS	Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative)
+SE.SEC.CUAT.UP.FE.ZS	Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative)
+SE.SEC.CUAT.UP.MA.ZS	Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative)
+SE.SEC.CUAT.UP.ZS	Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative)
+SE.SEC.ENRL.FE.VO.ZS	Vocational and Technical enrolment (% of total secondary enrolment), female
+SE.SEC.ENRL.FE.ZS	Secondary education, pupils (% female)
+SE.SEC.ENRL.MA.VO.ZS	Share of male students in secondary education enrolled in vocational programmes (%)
+SE.SEC.ENRL.VO	Secondary education, vocational pupils
+SE.SEC.ENRL.VO.FE.ZS	Secondary education, vocational pupils (% female)
+SE.SEC.ENRL.VO.ZS	Share of all students in secondary education enrolled in vocational programmes (%)
+SE.SEC.ENRR	School enrollment, secondary (% gross)
+SE.SEC.ENRR.FE	School enrollment, secondary, female (% gross)
+SE.SEC.ENRR.MA	School enrollment, secondary, male (% gross)
+SE.SEC.NENR	School enrollment, secondary (% net)
+SE.SEC.NENR.FE	School enrollment, secondary, female (% net)
+SE.SEC.NENR.MA	School enrollment, secondary, male (% net)
+SE.SEC.PROG.FE.ZS	Progression to secondary school, female (%)
+SE.SEC.PROG.MA.ZS	Progression to secondary school, male (%)
+SE.SEC.PROG.ZS	Progression to secondary school (%)
+SE.SEC.TCHR.FE.ZS	Secondary education, teachers (% female)
+SE.TER.CMPL.FE.ZS	Gross graduation ratio from first degree programmes (ISCED 6 and 7) in tertiary education, female (%)
+SE.TER.CMPL.MA.ZS	Gross graduation ratio from first degree programmes (ISCED 6 and 7) in tertiary education, male (%)
+SE.TER.CMPL.ZS	Gross graduation ratio from first degree programmes (ISCED 6 and 7) in tertiary education, both sexes (%)
+SE.TER.CUAT.BA.FE.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, female (%) (cumulative)
+SE.TER.CUAT.BA.MA.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, male (%) (cumulative)
+SE.TER.CUAT.BA.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)
+SE.TER.CUAT.DO.FE.ZS	Educational attainment, Doctoral or equivalent, population 25+, female (%) (cumulative)
+SE.TER.CUAT.DO.MA.ZS	Educational attainment, Doctoral or equivalent, population 25+, male (%) (cumulative)
+SE.TER.CUAT.DO.ZS	Educational attainment, Doctoral or equivalent, population 25+, total (%) (cumulative)
+SE.TER.CUAT.MS.FE.ZS	Educational attainment, at least Master's or equivalent, population 25+, female (%) (cumulative)
+SE.TER.CUAT.MS.MA.ZS	Educational attainment, at least Master's or equivalent, population 25+, male (%) (cumulative)
+SE.TER.CUAT.MS.ZS	Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative)
+SE.TER.CUAT.ST.FE.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)
+SE.TER.CUAT.ST.MA.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)
+SE.TER.CUAT.ST.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)
+SE.TER.ENRR	School enrollment, tertiary (% gross)
+SE.TER.ENRR.FE	School enrollment, tertiary, female (% gross)
+SE.TER.ENRR.MA	School enrollment, tertiary, male (% gross)
+SE.TER.GRAD.FE.AG.ZS	Female share of graduates in Agriculture, Forestry, Fisheries and Veterinary programmes, tertiary (%)
+SE.TER.GRAD.FE.ED.ZS	Female share of graduates in Education programmes, tertiary (%)
+SE.TER.GRAD.FE.EN.ZS	Female share of graduates in Engineering, Manufacturing and Construction programmes, tertiary (%)
+SE.TER.GRAD.FE.HL.ZS	Female share of graduates in Health and Welfare programmes, tertiary (%)
+SE.TER.GRAD.FE.HU.ZS	Female share of graduates in Arts and Humanities programmes, tertiary (%)
+SE.TER.GRAD.FE.OT.ZS	Female share of graduates in unknown or unspecified fields, tertiary (%)
+SE.TER.GRAD.FE.SC.ZS	Female share of graduates in Natural Sciences, Mathematics and Statistics programmes, tertiary (%)
+SE.TER.GRAD.FE.SI.ZS	Female share of graduates from Science, Technology, Engineering and Mathematics (STEM) programmes, tertiary (%)
+SE.TER.GRAD.FE.SS.ZS	Female share of graduates in Social Sciences, Journalism and Information programmes, tertiary (%)
+SE.TER.GRAD.FE.SV.ZS	Female share of graduates in Services programmes, tertiary (%)
+SE.TER.TCHR.FE.ZS	Tertiary education, academic staff (% female)
+SE.XPD.PRIM.PC.ZS	Government expenditure per student, primary (% of GDP per capita)
+SE.XPD.SECO.PC.ZS	Government expenditure per student, secondary (% of GDP per capita)
+SE.XPD.TOTL.GD.ZS	Government expenditure on education, total (% of GDP)
+SG.COK.CHCO.ZS	Main cooking fuel: charcoal (% of households)
+SG.COK.CROP.ZS	Main cooking fuel: agricultural crop (% of households)
+SG.COK.DUNG.ZS	Main cooking fuel: dung (% of households)
+SG.COK.ELEC.ZS	Main cooking fuel: electricity  (% of households)
+SG.COK.HOUS.ZS	Location of cooking: inside the house (% of households)
+SG.COK.LPGN.ZS	Main cooking fuel: LPG/natural gas/biogas (% of households)
+SG.COK.OTHR.ZS	Location of cooking: other places (% of households)
+SG.COK.OUTD.ZS	Location of cooking: outdoors (% of households)
+SG.COK.SBLD.ZS	Location of cooking: separate building (% of households)
+SG.COK.STRW.ZS	Main cooking fuel: straw/shrubs/grass (% of households)
+SG.COK.WOOD.ZS	Main cooking fuel: wood (% of households)
+SG.DMK.ALLD.FN.ZS	Women participating in the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)
+SG.DMK.DPCH.FN.ZS	Women participating in making daily purchase decisions (% of women age 15-49)
+SG.DMK.FOOD.FN.ZS	Women participating in decision of what food to cook daily (% of women age 15-49)
+SG.DMK.HLTH.FN.ZS	Women participating in own health care decisions (% of women age 15-49)
+SG.DMK.HLTH.HB.ZS	Decision maker about a woman's own health care: mainly husband (% of women age 15-49)
+SG.DMK.HLTH.OT.ZS	Decision maker about a woman's own health care: other (% of women age 15-49)
+SG.DMK.HLTH.SE.ZS	Decision maker about a woman's own health care: someone else (% of women age 15-49)
+SG.DMK.HLTH.WF.ZS	Decision maker about a woman's own health care: mainly wife (% of women age 15-49)
+SG.DMK.HLTH.WH.ZS	Decision maker about a woman's own health care: wife and husband jointly (% of women age 15-49)
+SG.DMK.NONE.FN.ZS	Women participating in none of the three decisions (own health care, major household purchases, and visiting family) (% of women age 15-49)
+SG.DMK.PRCH.FN.ZS	Women participating in making major household purchase decisions (% of women age 15-49)
+SG.DMK.PRCH.HB.ZS	Decision maker about major household purchases: mainly husband (% of women age 15-49)
+SG.DMK.PRCH.OT.ZS	Decision maker about major household purchases: other (% of women age 15-49)
+SG.DMK.PRCH.SE.ZS	Decision maker about major household purchases: someone else (% of women age 15-49)
+SG.DMK.PRCH.WF.ZS	Decision maker about major household purchases: mainly wife (% of women age 15-49)
+SG.DMK.PRCH.WH.ZS	Decision maker about major household purchases: wife and husband jointly (% of women age 15-49)
+SG.DMK.SRCR.FN.ZS	Women making their own informed decisions regarding sexual relations, contraceptive use and reproductive health care (% of women age 15-49)
+SG.DMK.VISI.FN.ZS	Women participating in decision of visits to family, relatives, friends (% of women age 15-49)
+SG.DMK.VISI.HB.ZS	Decision maker about a woman's visits to her family or relatives: mainly husband (% of women age 15-49)
+SG.DMK.VISI.OT.ZS	Decision maker about a woman's visits to her family or relatives: other (% of women age 15-49)
+SG.DMK.VISI.SE.ZS	Decision maker about a woman's visits to her family or relatives: someone else (% of women age 15-49)
+SG.DMK.VISI.WF.ZS	Decision maker about a woman's visits to her family or relatives: mainly wife (% of women age 15-49)
+SG.DMK.VISI.WH.ZS	Decision maker about Visits to her family or relatives: wife and husband jointly (% of women age 15-49)
+SG.GEN.MNST.ZS	Proportion of women in ministerial level positions (%)
+SG.GEN.PARL.ZS	Proportion of seats held by women in national parliaments (%)
+SG.GEN.TECH.ZS	Female professional and technical workers (% of total)
+SG.H2O.PRMS.HH.ZS	Households with water on the premises (%)
+SG.H2O.TL30.HH.ZS	Households with water less than 30 minutes away round trip (%)
+SG.H2O.TM30.HH.ZS	Households with water 30 minutes or longer away round trip (%)
+SG.MHG.PADP.RU.ZS	Women and girls who participate in activities during menstrual period, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)
+SG.MHG.PADP.UR.ZS	Women and girls who participate in activities during menstrual period, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)
+SG.MHG.PADP.ZS	Women and girls who participate in activities during menstrual period (% of women and girls ages 15-49 who had a menstrual period within the last year)
+SG.MHG.PPDP.RU.ZS	Women and girls who have private places to wash and change during menstrual period, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)
+SG.MHG.PPDP.UR.ZS	Women and girls who have private places to wash and change during menstrual period, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)
+SG.MHG.PPDP.ZS	Women and girls who have private places to wash and change during menstrual period (% of women and girls ages 15-49 who had a menstrual period within the last year)
+SG.MHG.UMDP.RU.ZS	Women and girls who use menstrual materials, rural (% of women and girls ages 15-49 living in rural areas who had a menstrual period within the last year)
+SG.MHG.UMDP.UR.ZS	Women and girls who use menstrual materials, urban (% of women and girls ages 15-49 living in urban areas who had a menstrual period within the last year)
+SG.MHG.UMDP.ZS	Women and girls who use menstrual materials (% of women and girls ages 15-49 who had a menstrual period within the last year)
+SG.OWN.HSAJ.FE.Q1.ZS	Women who own a house both alone and jointly (% of women age 15-49): Q1 (lowest)
+SG.OWN.HSAJ.FE.Q2.ZS	Women who own a house both alone and jointly (% of women age 15-49): Q2
+SG.OWN.HSAJ.FE.Q3.ZS	Women who own a house both alone and jointly (% of women age 15-49): Q3
+SG.OWN.HSAJ.FE.Q4.ZS	Women who own a house both alone and jointly (% of women age 15-49): Q4
+SG.OWN.HSAJ.FE.Q5.ZS	Women who own a house both alone and jointly (% of women age 15-49): Q5 (highest)
+SG.OWN.HSAJ.FE.ZS	Women who own a house both alone and jointly (% of women age 15-49)
+SG.OWN.HSAJ.MA.Q1.ZS	Men who own a house both alone and jointly (% of men): Q1 (lowest)
+SG.OWN.HSAJ.MA.Q2.ZS	Men who own a house both alone and jointly (% of men): Q2
+SG.OWN.HSAJ.MA.Q3.ZS	Men who own a house both alone and jointly (% of men): Q3
+SG.OWN.HSAJ.MA.Q4.ZS	Men who own a house both alone and jointly (% of men): Q4
+SG.OWN.HSAJ.MA.Q5.ZS	Men who own a house both alone and jointly (% of men): Q5 (highest)
+SG.OWN.HSAJ.MA.ZS	Men who own a house both alone and jointly (% of men)
+SG.OWN.HSAL.FE.Q1.ZS	Women who own a house alone (% of women age 15-49): Q1 (lowest)
+SG.OWN.HSAL.FE.Q2.ZS	Women who own a house alone (% of women age 15-49): Q2
+SG.OWN.HSAL.FE.Q3.ZS	Women who own a house alone (% of women age 15-49): Q3
+SG.OWN.HSAL.FE.Q4.ZS	Women who own a house alone (% of women age 15-49): Q4
+SG.OWN.HSAL.FE.Q5.ZS	Women who own a house alone (% of women age 15-49): Q5 (highest)
+SG.OWN.HSAL.FE.ZS	Women who own a house alone (% of women age 15-49)
+SG.OWN.HSAL.MA.Q1.ZS	Men who own a house alone (% of men): Q1 (lowest)
+SG.OWN.HSAL.MA.Q2.ZS	Men who own a house alone (% of men): Q2
+SG.OWN.HSAL.MA.Q3.ZS	Men who own a house alone (% of men): Q3
+SG.OWN.HSAL.MA.Q4.ZS	Men who own a house alone (% of men): Q4
+SG.OWN.HSAL.MA.Q5.ZS	Men who own a house alone (% of men): Q5 (highest)
+SG.OWN.HSAL.MA.ZS	Men who own a house alone (% of men)
+SG.OWN.HSJT.FE.Q1.ZS	Women who own a house jointly (% of women age 15-49): Q1 (lowest)
+SG.OWN.HSJT.FE.Q2.ZS	Women who own a house jointly (% of women age 15-49): Q2
+SG.OWN.HSJT.FE.Q3.ZS	Women who own a house jointly (% of women age 15-49): Q3
+SG.OWN.HSJT.FE.Q4.ZS	Women who own a house jointly (% of women age 15-49): Q4
+SG.OWN.HSJT.FE.Q5.ZS	Women who own a house jointly (% of women age 15-49): Q5 (highest)
+SG.OWN.HSJT.FE.ZS	Women who own a house jointly (% of women age 15-49)
+SG.OWN.HSJT.MA.Q1.ZS	Men who own a house jointly (% of men): Q1 (lowest)
+SG.OWN.HSJT.MA.Q2.ZS	Men who own a house jointly (% of men): Q2
+SG.OWN.HSJT.MA.Q3.ZS	Men who own a house jointly (% of men): Q3
+SG.OWN.HSJT.MA.Q4.ZS	Men who own a house jointly (% of men): Q4
+SG.OWN.HSJT.MA.Q5.ZS	Men who own a house jointly (% of men): Q5 (highest)
+SG.OWN.HSJT.MA.ZS	Men who own a house jointly (% of men)
+SG.OWN.HSNO.FE.Q1.ZS	Women who do not own a house (% of women age 15-49): Q1 (lowest)
+SG.OWN.HSNO.FE.Q2.ZS	Women who do not own a house (% of women age 15-49): Q2
+SG.OWN.HSNO.FE.Q3.ZS	Women who do not own a house (% of women age 15-49): Q3
+SG.OWN.HSNO.FE.Q4.ZS	Women who do not own a house (% of women age 15-49): Q4
+SG.OWN.HSNO.FE.Q5.ZS	Women who do not own a house (% of women age 15-49): Q5 (highest)
+SG.OWN.HSNO.FE.ZS	Women who do not own a house (% of women age 15-49)
+SG.OWN.HSNO.MA.Q1.ZS	Men who do not own a house (% of men): Q1 (lowest)
+SG.OWN.HSNO.MA.Q2.ZS	Men who do not own a house (% of men): Q2
+SG.OWN.HSNO.MA.Q3.ZS	Men who do not own a house (% of men): Q3
+SG.OWN.HSNO.MA.Q4.ZS	Men who do not own a house (% of men): Q4
+SG.OWN.HSNO.MA.Q5.ZS	Men who do not own a house (% of men): Q5 (highest)
+SG.OWN.HSNO.MA.ZS	Men who do not own a house (% of men)
+SG.OWN.LDAJ.FE.Q1.ZS	Women who own land both alone and jointly (% of women age 15-49): Q1 (lowest)
+SG.OWN.LDAJ.FE.Q2.ZS	Women who own land both alone and jointly (% of women age 15-49): Q2
+SG.OWN.LDAJ.FE.Q3.ZS	Women who own land both alone and jointly (% of women age 15-49): Q3
+SG.OWN.LDAJ.FE.Q4.ZS	Women who own land both alone and jointly (% of women age 15-49): Q4
+SG.OWN.LDAJ.FE.Q5.ZS	Women who own land both alone and jointly (% of women age 15-49): Q5 (highest)
+SG.OWN.LDAJ.FE.ZS	Women who own land both alone and jointly (% of women age 15-49)
+SG.OWN.LDAJ.MA.Q1.ZS	Men who own land both alone and jointly (% of men): Q1 (lowest)
+SG.OWN.LDAJ.MA.Q2.ZS	Men who own land both alone and jointly (% of men): Q2
+SG.OWN.LDAJ.MA.Q3.ZS	Men who own land both alone and jointly (% of men): Q3
+SG.OWN.LDAJ.MA.Q4.ZS	Men who own land both alone and jointly (% of men): Q4
+SG.OWN.LDAJ.MA.Q5.ZS	Men who own land both alone and jointly (% of men): Q5 (highest)
+SG.OWN.LDAJ.MA.ZS	Men who own land both alone and jointly (% of men)
+SG.OWN.LDAL.FE.Q1.ZS	Women who own land alone (% of women age 15-49): Q1 (lowest)
+SG.OWN.LDAL.FE.Q2.ZS	Women who own land alone (% of women age 15-49): Q2
+SG.OWN.LDAL.FE.Q3.ZS	Women who own land alone (% of women age 15-49): Q3
+SG.OWN.LDAL.FE.Q4.ZS	Women who own land alone (% of women age 15-49): Q4
+SG.OWN.LDAL.FE.Q5.ZS	Women who own land alone (% of women age 15-49): Q5 (highest)
+SG.OWN.LDAL.FE.ZS	Women who own land alone (% of women age 15-49)
+SG.OWN.LDAL.MA.Q1.ZS	Men who own land alone (% of men): Q1 (lowest)
+SG.OWN.LDAL.MA.Q2.ZS	Men who own land alone (% of men): Q2
+SG.OWN.LDAL.MA.Q3.ZS	Men who own land alone (% of men): Q3
+SG.OWN.LDAL.MA.Q4.ZS	Men who own land alone (% of men): Q4
+SG.OWN.LDAL.MA.Q5.ZS	Men who own land alone (% of men): Q5 (highest)
+SG.OWN.LDAL.MA.ZS	Men who own land alone (% of men)
+SG.OWN.LDJT.FE.Q1.ZS	Women who own land jointly (% of women age 15-49): Q1 (lowest)
+SG.OWN.LDJT.FE.Q2.ZS	Women who own land jointly (% of women age 15-49): Q2
+SG.OWN.LDJT.FE.Q3.ZS	Women who own land jointly (% of women age 15-49): Q3
+SG.OWN.LDJT.FE.Q4.ZS	Women who own land jointly (% of women age 15-49): Q4
+SG.OWN.LDJT.FE.Q5.ZS	Women who own land jointly (% of women age 15-49): Q5 (highest)
+SG.OWN.LDJT.FE.ZS	Women who own land jointly (% of women age 15-49)
+SG.OWN.LDJT.MA.Q1.ZS	Men who own land jointly (% of men): Q1 (lowest)
+SG.OWN.LDJT.MA.Q2.ZS	Men who own land jointly (% of men): Q2
+SG.OWN.LDJT.MA.Q3.ZS	Men who own land jointly (% of men): Q3
+SG.OWN.LDJT.MA.Q4.ZS	Men who own land jointly (% of men): Q4
+SG.OWN.LDJT.MA.Q5.ZS	Men who own land jointly (% of men): Q5 (highest)
+SG.OWN.LDJT.MA.ZS	Men who own land jointly (% of men)
+SG.OWN.LDNO.FE.Q1.ZS	Women who do not own land (% of women age 15-49): Q1 (lowest)
+SG.OWN.LDNO.FE.Q2.ZS	Women who do not own land (% of women age 15-49): Q2
+SG.OWN.LDNO.FE.Q3.ZS	Women who do not own land (% of women age 15-49): Q3
+SG.OWN.LDNO.FE.Q4.ZS	Women who do not own land (% of women age 15-49): Q4
+SG.OWN.LDNO.FE.Q5.ZS	Women who do not own land (% of women age 15-49): Q5 (highest)
+SG.OWN.LDNO.FE.ZS	Women who do not own land (% of women age 15-49)
+SG.OWN.LDNO.MA.Q1.ZS	Men who do not own land (% of men): Q1 (lowest)
+SG.OWN.LDNO.MA.Q2.ZS	Men who do not own land (% of men): Q2
+SG.OWN.LDNO.MA.Q3.ZS	Men who do not own land (% of men): Q3
+SG.OWN.LDNO.MA.Q4.ZS	Men who do not own land (% of men): Q4
+SG.OWN.LDNO.MA.Q5.ZS	Men who do not own land (% of men): Q5 (highest)
+SG.OWN.LDNO.MA.ZS	Men who do not own land (% of men)
+SG.POP.MIGR.FE.ZS	Female migrants (% of international migrant stock)
+SG.RSX.BRTH.Q1.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q1 (lowest)
+SG.RSX.BRTH.Q2.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q2
+SG.RSX.BRTH.Q3.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q3
+SG.RSX.BRTH.Q4.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q4
+SG.RSX.BRTH.Q5.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%): Q5 (highest)
+SG.RSX.BRTH.ZS	Women who believe a wife is justified refusing sex with her husband if she has recently given birth (%)
+SG.RSX.NORS.Q1.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q1 (lowest)
+SG.RSX.NORS.Q2.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q2
+SG.RSX.NORS.Q3.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q3
+SG.RSX.NORS.Q4.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q4
+SG.RSX.NORS.Q5.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%): Q5 (highest)
+SG.RSX.NORS.ZS	Women who believe a wife is justified refusing sex with her husband for none of the reasons (%)
+SG.RSX.REAS.Q1.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q1 (lowest)
+SG.RSX.REAS.Q2.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q2
+SG.RSX.REAS.Q3.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q3
+SG.RSX.REAS.Q4.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q4
+SG.RSX.REAS.Q5.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%): Q5 (highest)
+SG.RSX.REAS.ZS	Women who believe a wife is justified refusing sex with her husband for all of the reasons (%)
+SG.RSX.SXOT.Q1.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q1 (lowest)
+SG.RSX.SXOT.Q2.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q2
+SG.RSX.SXOT.Q3.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q3
+SG.RSX.SXOT.Q4.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q4
+SG.RSX.SXOT.Q5.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%): Q5 (highest)
+SG.RSX.SXOT.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sex with other women (%)
+SG.RSX.TIRD.Q1.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q1 (lowest)
+SG.RSX.TIRD.Q2.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q2
+SG.RSX.TIRD.Q3.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q3
+SG.RSX.TIRD.Q4.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q4
+SG.RSX.TIRD.Q5.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%): Q5 (highest)
+SG.RSX.TIRD.ZS	Women who believe a wife is justified refusing sex with her husband if she is tired or not in the mood (%)
+SG.RSX.TMDS.Q1.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q1 (lowest)
+SG.RSX.TMDS.Q2.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q2
+SG.RSX.TMDS.Q3.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q3
+SG.RSX.TMDS.Q4.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q4
+SG.RSX.TMDS.Q5.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%): Q5 (highest)
+SG.RSX.TMDS.ZS	Women who believe a wife is justified refusing sex with her husband if she knows he has sexually transmitted disease (%)
+SG.SXL.SX15.OL.FE.ZS	Women who initiated sexual intercourse by age 15 (% of women ages 20-24)
+SG.SXL.SX15.OL.MA.ZS	Men who initiated sexual intercourse by age 15 (% of men ages 20-24)
+SG.SXL.SX15.YG.FE.ZS	Women who initiated sexual intercourse before age 15 (% of women ages 15-19)
+SG.SXL.SX15.YG.MA.ZS	Men who initiated sexual intercourse before age 15 (% of men ages 15-19)
+SG.TIM.UWRK.FE	Proportion of time spent on unpaid domestic and care work, female (% of 24 hour day)
+SG.TIM.UWRK.MA	Proportion of time spent on unpaid domestic and care work, male (% of 24 hour day) 
+SG.VAW.1519.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15-19)
+SG.VAW.1519.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15-19)
+SG.VAW.1549.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15-49)
+SG.VAW.1549.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15-49)
+SG.VAW.1549.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (% of ever-partnered women ages 15-49)
+SG.VAW.15PL.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 15+)
+SG.VAW.15PL.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 15+)
+SG.VAW.2024.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 20-24)
+SG.VAW.2024.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 20-24)
+SG.VAW.2529.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 25-29)
+SG.VAW.2529.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 25-29)
+SG.VAW.3034.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 30-34)
+SG.VAW.3034.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 30-34)
+SG.VAW.3539.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 35-39)
+SG.VAW.3539.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 35-39)
+SG.VAW.4044.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 40-44)
+SG.VAW.4044.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 40-44)
+SG.VAW.4549.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 45-49)
+SG.VAW.4549.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 45-49)
+SG.VAW.5054.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 50-54)
+SG.VAW.5054.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 50-54)
+SG.VAW.5559.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 55-59)
+SG.VAW.5559.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 55-59)
+SG.VAW.6064.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 60-64)
+SG.VAW.6064.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 60-64)
+SG.VAW.65PL.LT.ME.ZS	Proportion of women who have ever experienced intimate partner violence (modeled estimate, % of ever partnered women ages 65+)
+SG.VAW.65PL.ME.ZS	Proportion of women subjected to physical and/or sexual violence in the last 12 months (modeled estimate, % of ever partnered women ages 65+)
+SG.VAW.AFSX.ZS	Proportion of women who have ever experienced any form of sexual violence (% of women ages 15-49)
+SG.VAW.ARGU.Q1.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%): Q1 (lowest)
+SG.VAW.ARGU.Q2.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%): Q2
+SG.VAW.ARGU.Q3.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%): Q3
+SG.VAW.ARGU.Q4.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%): Q4
+SG.VAW.ARGU.Q5.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%): Q5 (highest)
+SG.VAW.ARGU.ZS	Women who believe a husband is justified in beating his wife when she argues with him (%)
+SG.VAW.BURN.Q1.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%): Q1 (lowest)
+SG.VAW.BURN.Q2.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%): Q2
+SG.VAW.BURN.Q3.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%): Q3
+SG.VAW.BURN.Q4.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%): Q4
+SG.VAW.BURN.Q5.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%): Q5 (highest)
+SG.VAW.BURN.ZS	Women who believe a husband is justified in beating his wife when she burns the food (%)
+SG.VAW.GOES.Q1.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q1 (lowest)
+SG.VAW.GOES.Q2.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q2
+SG.VAW.GOES.Q3.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q3
+SG.VAW.GOES.Q4.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q4
+SG.VAW.GOES.Q5.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%): Q5 (highest)
+SG.VAW.GOES.ZS	Women who believe a husband is justified in beating his wife when she goes out without telling him (%)
+SG.VAW.HLPV.NV.ZS	Women who never sought help to stop violence, and never told anyone  (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence)
+SG.VAW.HLPV.TD.ZS	Women who never sought help to stop violence, but told someone (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence)
+SG.VAW.HLPV.ZS	Proportion of women who have sought help to stop physical or sexual violence (% of ever-married women ages 15-49)
+SG.VAW.INJR.ZS	Women who have experienced injuries resulting from spousal violence (% of ever-married women ages 15-49 who have ever experienced any physical or sexual violence)
+SG.VAW.IPCB.NV.ZS	Women whose husband or partner has never demonstrated controlling behaviors (% of ever-married women ages 15-49)
+SG.VAW.IPCB.ZS	Women whose husband or partner has ever demonstrated controlling behaviors (% of ever-married women ages 15-49)
+SG.VAW.IPEV.LT.ZS	Women who have ever experienced emotional violence committed by their husband/partner  (% of ever-married women ages 15-49)
+SG.VAW.IPEV.LY.ZS	Women who have experienced emotional violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49)
+SG.VAW.IPPV.LT.ZS	Women who have ever experienced physical violence committed by their husband/partner (% of ever-married women ages 15-49)
+SG.VAW.IPPV.LY.ZS	Women who have experienced physical violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49)
+SG.VAW.IPSV.LT.ZS	Women who have ever experienced  sexual violence committed by their husband/partner  (% of ever-married women ages 15-49)
+SG.VAW.IPSV.LY.ZS	Women who have experienced sexual violence committed by their husband/partner in the 12 months (% of ever-married women ages 15-49)
+SG.VAW.IPVE.BM.ZS	Women whose first experience of spousal physical or sexual violence was before marriage  (% of currently married women age 15-49 who have been married only once)
+SG.VAW.IPVE.M10.ZS	Women whose first experience of spousal physical or sexual violence was within ten years of marriage  (% of currently married women age 15-49 who have been married only once)
+SG.VAW.IPVE.M2.ZS	Women whose first experience of spousal physical or sexual violence was within two years of marriage  (% of currently married women age 15-49 who have been married only once)
+SG.VAW.IPVE.M5.ZS	Women whose first experience of spousal physical or sexual violence was within five years of marriage  (% of currently married women age 15-49 who have been married only once)
+SG.VAW.IPVE.NV.ZS	Women who have not experienced spousal physical or sexual violence (% of currently married women age 15-49 who have been married only once)
+SG.VAW.IPVE.ZS	Proportion of women who have ever experienced intimate partner violence (% of ever-married women ages 15-49)
+SG.VAW.NEGL.Q1.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%): Q1 (lowest)
+SG.VAW.NEGL.Q2.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%): Q2
+SG.VAW.NEGL.Q3.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%): Q3
+SG.VAW.NEGL.Q4.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%): Q4
+SG.VAW.NEGL.Q5.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%): Q5 (highest)
+SG.VAW.NEGL.ZS	Women who believe a husband is justified in beating his wife when she neglects the children (%)
+SG.VAW.NPSV.1519.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 15-19)
+SG.VAW.NPSV.1519.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 15-19)
+SG.VAW.NPSV.1549.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 15-49)
+SG.VAW.NPSV.1549.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 15-49)
+SG.VAW.NPSV.15PL.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 15+)
+SG.VAW.NPSV.15PL.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 15+)
+SG.VAW.NPSV.2024.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 20-24)
+SG.VAW.NPSV.2024.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 20-24)
+SG.VAW.NPSV.2529.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 25-29)
+SG.VAW.NPSV.2529.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 25-29)
+SG.VAW.NPSV.3034.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 30-34)
+SG.VAW.NPSV.3034.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 30-34)
+SG.VAW.NPSV.3539.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 35-39)
+SG.VAW.NPSV.3539.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 35-39)
+SG.VAW.NPSV.4044.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 40-44)
+SG.VAW.NPSV.4044.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 40-44)
+SG.VAW.NPSV.4549.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 45-49)
+SG.VAW.NPSV.4549.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 45-49)
+SG.VAW.NPSV.5054.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 50-54)
+SG.VAW.NPSV.5054.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 50-54)
+SG.VAW.NPSV.5559.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 55-59)
+SG.VAW.NPSV.5559.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 55-59)
+SG.VAW.NPSV.6064.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 60-64)
+SG.VAW.NPSV.6064.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 60-64)
+SG.VAW.NPSV.65PL.LT.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in their lifetime (modeled estimate, % of women ages 65+)
+SG.VAW.NPSV.65PL.ME.ZS	Proportion of women subjected to sexual violence by persons other than an intimate partner in the last 12 months (modeled estimate, % of women ages 65+)
+SG.VAW.REAS.Q1.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q1 (lowest)
+SG.VAW.REAS.Q2.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q2
+SG.VAW.REAS.Q3.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q3
+SG.VAW.REAS.Q4.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q4
+SG.VAW.REAS.Q5.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%): Q5 (highest)
+SG.VAW.REAS.ZS	Women who believe a husband is justified in beating his wife (any of five reasons) (%)
+SG.VAW.REFU.Q1.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q1 (lowest)
+SG.VAW.REFU.Q2.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q2
+SG.VAW.REFU.Q3.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q3
+SG.VAW.REFU.Q4.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q4
+SG.VAW.REFU.Q5.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%): Q5 (highest)
+SG.VAW.REFU.ZS	Women who believe a husband is justified in beating his wife when she refuses sex with him (%)
+SG.VAW.SX15.ZS	Women who experienced first sexual violence before age 15 (% of women ages 15-49)
+SG.VAW.SX18.ZS	Women who experienced first sexual violence before age 18 (% of women ages 15-49)
+SG.VAW.SX22.ZS	Women who experienced first sexual violence before age 22 (% of women ages 15-49)
+SH.ALC.PCAP.FE.LI	Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)
+SH.ALC.PCAP.LI	Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)
+SH.ALC.PCAP.MA.LI	Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)
+SH.ANM.ALLW.ZS	Prevalence of anemia among women of reproductive age (% of women ages 15-49)
+SH.ANM.NPRG.ZS	Prevalence of anemia among non-pregnant women (% of women ages 15-49)
+SH.CON.AIDS.FE.ZS	Condom use at last high-risk sex, adult female (% ages 15-49)
+SH.CON.AIDS.MA.ZS	Condom use at last high-risk sex, adult male (% ages 15-49)
+SH.DTH.COMM.0004.FE.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4, female (% of total female deaths ages 0-4)
+SH.DTH.COMM.0004.MA.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4, male (% of total male deaths ages 0-4)
+SH.DTH.COMM.0004.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 0-4 (% of total deaths ages 0-4)
+SH.DTH.COMM.0514.FE.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14, female (% of total female deaths ages 5-14)
+SH.DTH.COMM.0514.MA.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14, male (% of total male deaths ages 5-14)
+SH.DTH.COMM.0514.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 5-14 (% of total deaths ages 5-14)
+SH.DTH.COMM.1559.FE.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59, female (% of total female deaths ages 15-59)
+SH.DTH.COMM.1559.MA.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59, male (% of total male deaths ages 15-59)
+SH.DTH.COMM.1559.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 15-59 (% of total deaths ages 15-59)
+SH.DTH.COMM.60UP.FE.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+, female (% of total female deaths ages 60+)
+SH.DTH.COMM.60UP.MA.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+, male (% of total male deaths ages 60+)
+SH.DTH.COMM.60UP.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, ages 60+ (% of total deaths ages 60+)
+SH.DTH.COMM.FE.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, female (% of total female deaths)
+SH.DTH.COMM.MA.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions, male (% of total male deaths)
+SH.DTH.COMM.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total)
+SH.DTH.IMRT	Number of infant deaths
+SH.DTH.IMRT.FE	Number of infant deaths, female
+SH.DTH.IMRT.MA	Number of infant deaths, male
+SH.DTH.INJR.0004.FE.ZS	Cause of death, by injury, ages 0-4, female (% of total female deaths ages 0-4)
+SH.DTH.INJR.0004.MA.ZS	Cause of death, by injury, ages 0-4, male (% of total male deaths ages 0-4)
+SH.DTH.INJR.0004.ZS	Cause of death, by injury, ages 0-4 (% of total deaths ages 0-4)
+SH.DTH.INJR.0514.FE.ZS	Cause of death, by injury, ages 5-14, female (% of total female deaths ages 5-14)
+SH.DTH.INJR.0514.MA.ZS	Cause of death, by injury, ages 5-14, male (% of total male deaths ages 5-14)
+SH.DTH.INJR.0514.ZS	Cause of death, by injury, ages 5-14 (% of total deaths ages 5-14)
+SH.DTH.INJR.1559.FE.ZS	Cause of death, by injury, ages 15-59, female (% of total female deaths ages 15-59)
+SH.DTH.INJR.1559.MA.ZS	Cause of death, by injury, ages 15-59, male (% of total male deaths ages 15-59)
+SH.DTH.INJR.1559.ZS	Cause of death, by injury, ages 15-59 (% of total deaths ages 15-59)
+SH.DTH.INJR.60UP.FE.ZS	Cause of death, by injury, ages 60+, female (% of total female deaths ages 60+)
+SH.DTH.INJR.60UP.MA.ZS	Cause of death, by injury, ages 60+, male (% of total male deaths ages 60+)
+SH.DTH.INJR.60UP.ZS	Cause of death, by injury, ages 60+ (% of total deaths ages 60+)
+SH.DTH.INJR.FE.ZS	Cause of death, by injury, female (% of total female deaths)
+SH.DTH.INJR.MA.ZS	Cause of death, by injury, male (% of total male deaths)
+SH.DTH.INJR.ZS	Cause of death, by injury (% of total)
+SH.DTH.MORT.FE	Number of under-five deaths, female
+SH.DTH.MORT.MA	Number of under-five deaths, male
+SH.DTH.NCOM.0004.FE.ZS	Cause of death, by non-communicable diseases, ages 0-4, female (% of total female deaths ages 0-4)
+SH.DTH.NCOM.0004.MA.ZS	Cause of death, by non-communicable diseases, ages 0-4, male (% of total male deaths ages 0-4)
+SH.DTH.NCOM.0004.ZS	Cause of death, by non-communicable diseases, ages 0-4 (% of total deaths ages 0-4)
+SH.DTH.NCOM.0514.FE.ZS	Cause of death, by non-communicable diseases, ages 5-14, female (% of total female deaths ages 5-14)
+SH.DTH.NCOM.0514.MA.ZS	Cause of death, by non-communicable diseases, ages 5-14, male (% of total male deaths ages 5-14)
+SH.DTH.NCOM.0514.ZS	Cause of death, by non-communicable diseases, ages 5-14 (% of total deaths ages 5-14)
+SH.DTH.NCOM.1559.FE.ZS	Cause of death, by non-communicable diseases, ages 15-59, female (% of total female deaths ages 15-59)
+SH.DTH.NCOM.1559.MA.ZS	Cause of death, by non-communicable diseases, ages 15-59, male (% of total male deaths ages 15-59)
+SH.DTH.NCOM.1559.ZS	Cause of death, by non-communicable diseases, ages 15-59 (% of total deaths ages 15-59)
+SH.DTH.NCOM.60UP.FE.ZS	Cause of death, by non-communicable diseases, ages 60+, female (% of total female deaths ages 60+)
+SH.DTH.NCOM.60UP.MA.ZS	Cause of death, by non-communicable diseases, ages 60+, male (% of total male deaths ages 60+)
+SH.DTH.NCOM.60UP.ZS	Cause of death, by non-communicable diseases, ages 60+ (% of total deaths ages 60+)
+SH.DTH.NCOM.FE.ZS	Cause of death, by non-communicable diseases, female (% of total female deaths)
+SH.DTH.NCOM.MA.ZS	Cause of death, by non-communicable diseases, male (% of total male deaths)
+SH.DTH.NCOM.ZS	Cause of death, by non-communicable diseases (% of total)
+SH.DTH.OCVD.0004.FE.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 0-4, female (% of total female deaths ages 0-4)
+SH.DTH.OCVD.0004.MA.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 0-4, male (% of total male deaths ages 0-4)
+SH.DTH.OCVD.0004.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 0-4 (% of total deaths ages 0-4)
+SH.DTH.OCVD.0514.FE.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 5-14, female (% of total female deaths ages 5-14)
+SH.DTH.OCVD.0514.MA.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 5-14, male (% of total male deaths ages 5-14)
+SH.DTH.OCVD.0514.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 5-14 (% of total deaths ages 5-14)
+SH.DTH.OCVD.1559.FE.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 15-59, female (% of total female deaths ages 15-59)
+SH.DTH.OCVD.1559.MA.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 15-59, male (% of total male deaths ages 15-59)
+SH.DTH.OCVD.1559.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 15-59 (% of total deaths ages 15-59)
+SH.DTH.OCVD.60UP.FE.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 60+, female (% of total female deaths ages 60+)
+SH.DTH.OCVD.60UP.MA.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 60+, male (% of total male deaths ages 60+)
+SH.DTH.OCVD.60UP.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, ages 60+ (% of total deaths ages 60+)
+SH.DTH.OCVD.FE.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, female (% of total female deaths)
+SH.DTH.OCVD.MA.ZS	Cause of death, by other COVID-19 pandemic-related outcomes, male (% of total male deaths)
+SH.DTH.OCVD.ZS	Cause of death, by other COVID-19 pandemic-related outcomes (% of total)
+SH.DTH.STLB	Number of stillbirths
+SH.DYN.AIDS.FE.ZS	Women's share of population ages 15+ living with HIV (%)
+SH.DYN.MORT	Mortality rate, under-5 (per 1,000 live births)
+SH.DYN.MORT.FE	Mortality rate, under-5, female (per 1,000 live births)
+SH.DYN.MORT.MA	Mortality rate, under-5, male (per 1,000 live births)
+SH.DYN.NCOM.FE.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)
+SH.DYN.NCOM.MA.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)
+SH.DYN.NCOM.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)
+SH.DYN.STLB	Stillbirth rate (per 1,000 total births)
+SH.FPL.KNMD.AL.FE.ZS	Knowledge of any modern method of contraception (% of all women ages 15-49)
+SH.FPL.KNMD.AL.MA.ZS	Knowledge of any modern method of contraception  (% of all men)
+SH.FPL.KNMD.FE.ZS	Knowledge of any modern method of contraception (% of married women ages 15-49)
+SH.FPL.KNMD.MA.ZS	Knowledge of any modern method of contraception  (% of married men)
+SH.FPL.KNOW.AL.FE.ZS	Knowledge of any method of contraception (% of all women ages 15-49)
+SH.FPL.KNOW.AL.MA.ZS	Knowledge of any method of contraception (% of all men)
+SH.FPL.KNOW.FE.ZS	Knowledge of any method of contraception (% of married women ages 15-49)
+SH.FPL.KNOW.MA.ZS	Knowledge of any method of contraception (% of married men)
+SH.FPL.MSTM.ZS	Fertility planning status: mistimed pregnancy (% of births)
+SH.FPL.SATI.ZS	Demand for family planning satisfied by any methods (% of married women with demand for family planning)
+SH.FPL.SATM.ZS	Demand for family planning satisfied by modern methods (% of married women with demand for family planning)
+SH.FPL.UWTD.ZS	Fertility planning status: unwanted pregnancy (% of births)
+SH.FPL.WNTD.ZS	Fertility planning status: planned pregnancy (% of births)
+SH.HIV.1524.FE.ZS	Prevalence of HIV, female (% ages 15-24)
+SH.HIV.1524.KW.FE.ZS	Comprehensive correct knowledge of HIV/AIDS, ages 15-24, female (2 prevent ways and reject 3 misconceptions)
+SH.HIV.1524.KW.MA.ZS	Comprehensive correct knowledge of HIV/AIDS, ages 15-24, male (2 prevent ways and reject 3 misconceptions)
+SH.HIV.1524.MA.ZS	Prevalence of HIV, male (% ages 15-24)
+SH.HIV.ARTC.FE.ZS	Access to anti-retroviral drugs, female (%)
+SH.HIV.ARTC.MA.ZS	Access to anti-retroviral drugs, male (%)
+SH.HIV.INCD.FE.P3	Incidence of HIV, ages 15-49, female (per 1,000 uninfected female population ages 15-49)
+SH.HIV.INCD.MA.P3	Incidence of HIV, ages 15-49, male (per 1,000 uninfected male population ages 15-49)
+SH.HIV.INCD.YG.FE.P3	Incidence of HIV, ages 15-24, female (per 1,000 uninfected female population ages 15-24)
+SH.HIV.INCD.YG.MA.P3	Incidence of HIV, ages 15-24, male (per 1,000 uninfected male population ages 15-24)
+SH.HIV.INCD.YG.P3	Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)
+SH.HIV.INCD.ZS	Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)
+SH.HIV.KNOW.FE.ZS	Comprehensive correct knowledge of HIV/AIDS, ages 15-49, female (2 prevent ways and reject 3 misconceptions)
+SH.HIV.KNOW.MA.ZS	Comprehensive correct knowledge of HIV/AIDS, ages 15-49, male (2 prevent ways and reject 3 misconceptions)
+SH.HIV.PMTC.ZS	Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV)
+SH.IMM.IDPT	Immunization, DPT (% of children ages 12-23 months)
+SH.IMM.MEAS	Immunization, measles (% of children ages 12-23 months)
+SH.MLR.IPTP.ZS	Intermittent preventive treatment (IPT) of malaria in pregnancy (% of pregnant women)
+SH.MMR.DTHS	Number of maternal deaths
+SH.MMR.RISK	Lifetime risk of maternal death (1 in: rate varies by country)
+SH.MMR.RISK.ZS	Lifetime risk of maternal death (%)
+SH.PRG.ANEM	Prevalence of anemia among pregnant women (%)
+SH.PRG.SYPH.ZS	Prevalence of syphilis (% of women attending antenatal care)
+SH.PRV.SMOK	Prevalence of current tobacco use (% of adults)
+SH.PRV.SMOK.FE	Prevalence of current tobacco use, females (% of female adults)
+SH.PRV.SMOK.MA	Prevalence of current tobacco use, males (% of male adults)
+SH.STA.AIRP.FE.P5	Mortality rate attributed to household and ambient air pollution, age-standardized, female (per 100,000 female population)
+SH.STA.AIRP.MA.P5	Mortality rate attributed to household and ambient air pollution, age-standardized, male (per 100,000 male population)
+SH.STA.AIRP.P5	Mortality rate attributed to household and ambient air pollution, age-standardized (per 100,000 population)
+SH.STA.ANV4.ZS	Pregnant women receiving prenatal care of at least four visits (% of pregnant women)
+SH.STA.ANVC.ZS	Pregnant women receiving prenatal care (%)
+SH.STA.BRTC.ZS	Births attended by skilled health staff (% of total)
+SH.STA.FGMO.NO.FE.ZS	Women who believe that female genital mutilation should not be continued (% of women ages 15-49 who have heard about FGM)
+SH.STA.FGMO.NO.MA.ZS	Men who believe that female genital mutilation should not be continued (% of men who have heard about FGM)
+SH.STA.FGMO.RE.FE.ZS	Women who believe religion requires female genital mutilation (% of women ages 15-49 who have heard about FGM)
+SH.STA.FGMO.RE.MA.ZS	Men who believe religion requires female genital mutilation  (% of men who have heard about FGM)
+SH.STA.FGMS.Q1.ZS	Female genital mutilation prevalence (%): Q1 (lowest)
+SH.STA.FGMS.Q2.ZS	Female genital mutilation prevalence (%): Q2
+SH.STA.FGMS.Q3.ZS	Female genital mutilation prevalence (%): Q3
+SH.STA.FGMS.Q4.ZS	Female genital mutilation prevalence (%): Q4
+SH.STA.FGMS.Q5.ZS	Female genital mutilation prevalence (%): Q5 (highest)
+SH.STA.FGMS.ZS	Female genital mutilation prevalence (%)
+SH.STA.MALN.FE.ZS	Prevalence of underweight, weight for age, female (% of children under 5)
+SH.STA.MALN.MA.ZS	Prevalence of underweight, weight for age, male (% of children under 5)
+SH.STA.MALN.ZS	Prevalence of underweight, weight for age (% of children under 5)
+SH.STA.MMRT	Maternal mortality ratio (modeled estimate, per 100,000 live births)
+SH.STA.MMRT.NE	Maternal mortality ratio (national estimate, per 100,000 live births)
+SH.STA.OB18.FE.ZS	Prevalence of obesity, female (% of female population ages 18+)
+SH.STA.OB18.MA.ZS	Prevalence of obesity, male (% of male population ages 18+)
+SH.STA.ODFC.RU.ZS	People practicing open defecation, rural (% of rural population)
+SH.STA.ODFC.UR.ZS	People practicing open defecation, urban (% of urban population)
+SH.STA.ODFC.ZS	People practicing open defecation (% of population)
+SH.STA.OWAD.FE.ZS	Prevalence of overweight, female (% of female adults)
+SH.STA.OWAD.MA.ZS	Prevalence of overweight, male (% of male adults)
+SH.STA.OWAD.ZS	Prevalence of overweight (% of adults)
+SH.STA.OWGH.FE.ZS	Prevalence of overweight, weight for height, female (% of children under 5)
+SH.STA.OWGH.MA.ZS	Prevalence of overweight, weight for height, male (% of children under 5)
+SH.STA.OWGH.ME.FE.ZS	Prevalence of overweight, weight for height, female (modeled estimate, % of children under 5)
+SH.STA.OWGH.ME.MA.ZS	Prevalence of overweight, weight for height, male (modeled estimate, % of children under 5)
+SH.STA.OWGH.ME.ZS	Prevalence of overweight, weight for height (modeled estimate, % of children under 5)
+SH.STA.OWGH.ZS	Prevalence of overweight, weight for height (% of children under 5)
+SH.STA.POIS.P5	Mortality rate attributed to unintentional poisoning (per 100,000 population)
+SH.STA.POIS.P5.FE	Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)
+SH.STA.POIS.P5.MA	Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)
+SH.STA.STNT.FE.ZS	Prevalence of stunting, height for age, female (% of children under 5)
+SH.STA.STNT.MA.ZS	Prevalence of stunting, height for age, male (% of children under 5)
+SH.STA.STNT.ME.FE.ZS	Prevalence of stunting, height for age, female (modeled estimate, % of children under 5)
+SH.STA.STNT.ME.MA.ZS	Prevalence of stunting, height for age, male (modeled estimate, % of children under 5)
+SH.STA.STNT.ME.ZS	Prevalence of stunting, height for age (modeled estimate, % of children under 5)
+SH.STA.STNT.ZS	Prevalence of stunting, height for age (% of children under 5)
+SH.STA.SUIC.FE.P5	Suicide mortality rate, female (per 100,000 female population)
+SH.STA.SUIC.MA.P5	Suicide mortality rate, male (per 100,000 male population)
+SH.STA.SUIC.P5	Suicide mortality rate (per 100,000 population)
+SH.STA.TRAF.FE.P5	Mortality caused by road traffic injury, female (per 100,000 female population)
+SH.STA.TRAF.MA.P5	Mortality caused by road traffic injury, male (per 100,000 male population)
+SH.STA.TRAF.P5	Mortality caused by road traffic injury (per 100,000 population)
+SH.STA.WASH.FE.P5	Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene, female (per 100,000 female population)
+SH.STA.WASH.MA.P5	Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene, male (per 100,000 male population)
+SH.STA.WASH.P5	Mortality rate attributed to unsafe water, unsafe sanitation and lack of hygiene (per 100,000 population)
+SH.STA.WAST.FE.ZS	Prevalence of wasting, weight for height, female (% of children under 5)
+SH.STA.WAST.MA.ZS	Prevalence of wasting, weight for height, male (% of children under 5)
+SH.STA.WAST.ZS	Prevalence of wasting, weight for height (% of children under 5)
+SH.SVR.WAST.FE.ZS	Prevalence of severe wasting, weight for height, female (% of children under 5)
+SH.SVR.WAST.MA.ZS	Prevalence of severe wasting, weight for height, male (% of children under 5)
+SH.SVR.WAST.ZS	Prevalence of severe wasting, weight for height (% of children under 5)
+SI.POV.DDAY	Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)
+SI.POV.GINI	Gini index
+SI.POV.NAHC	Poverty headcount ratio at national poverty lines (% of population)
+SL.AGR.EMPL.FE.ZS	Employment in agriculture, female (% of female employment) (modeled ILO estimate)
+SL.AGR.EMPL.MA.ZS	Employment in agriculture, male (% of male employment) (modeled ILO estimate)
+SL.AGR.EMPL.ZS	Employment in agriculture (% of total employment) (modeled ILO estimate)
+SL.EMP.1524.SP.FE.NE.ZS	Employment to population ratio, ages 15-24, female (%) (national estimate)
+SL.EMP.1524.SP.FE.ZS	Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)
+SL.EMP.1524.SP.MA.NE.ZS	Employment to population ratio, ages 15-24, male (%) (national estimate)
+SL.EMP.1524.SP.MA.ZS	Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)
+SL.EMP.1524.SP.NE.ZS	Employment to population ratio, ages 15-24, total (%) (national estimate)
+SL.EMP.1524.SP.ZS	Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)
+SL.EMP.MPYR.FE.ZS	Employers, female (% of female employment) (modeled ILO estimate)
+SL.EMP.MPYR.MA.ZS	Employers, male (% of male employment) (modeled ILO estimate)
+SL.EMP.MPYR.ZS	Employers, total (% of total employment) (modeled ILO estimate)
+SL.EMP.SELF.FE.ZS	Self-employed, female (% of female employment) (modeled ILO estimate)
+SL.EMP.SELF.MA.ZS	Self-employed, male (% of male employment) (modeled ILO estimate)
+SL.EMP.SELF.ZS	Self-employed, total (% of total employment) (modeled ILO estimate)
+SL.EMP.SMGT.FE.ZS	Female share of employment in senior and middle management (%) 
+SL.EMP.TOTL.SP.FE.NE.ZS	Employment to population ratio, 15+, female (%) (national estimate)
+SL.EMP.TOTL.SP.FE.ZS	Employment to population ratio, 15+, female (%) (modeled ILO estimate)
+SL.EMP.TOTL.SP.MA.NE.ZS	Employment to population ratio, 15+, male (%) (national estimate)
+SL.EMP.TOTL.SP.MA.ZS	Employment to population ratio, 15+, male (%) (modeled ILO estimate)
+SL.EMP.TOTL.SP.NE.ZS	Employment to population ratio, 15+, total (%) (national estimate)
+SL.EMP.TOTL.SP.ZS	Employment to population ratio, 15+, total (%) (modeled ILO estimate)
+SL.EMP.UNDR.FE.ZS	Time-related underemployment, female (% of employment)
+SL.EMP.UNDR.MA.ZS	Time-related underemployment, male (% of employment)
+SL.EMP.VULN.FE.ZS	Vulnerable employment, female (% of female employment) (modeled ILO estimate)
+SL.EMP.VULN.MA.ZS	Vulnerable employment, male (% of male employment) (modeled ILO estimate)
+SL.EMP.VULN.ZS	Vulnerable employment, total (% of total employment) (modeled ILO estimate)
+SL.EMP.WORK.FE.ZS	Wage and salaried workers, female (% of female employment) (modeled ILO estimate)
+SL.EMP.WORK.MA.ZS	Wage and salaried workers, male (% of male employment) (modeled ILO estimate)
+SL.EMP.WORK.ZS	Wage and salaried workers, total (% of total employment) (modeled ILO estimate)
+SL.IND.EMPL.FE.ZS	Employment in industry, female (% of female employment) (modeled ILO estimate)
+SL.IND.EMPL.MA.ZS	Employment in industry, male (% of male employment) (modeled ILO estimate)
+SL.IND.EMPL.ZS	Employment in industry (% of total employment) (modeled ILO estimate)
+SL.ISV.IFRM.AG.FE.ZS	Informal employment, female (% of total female agricultural employment)
+SL.ISV.IFRM.AG.MA.ZS	Informal employment, male (% of total male agricultural employment)
+SL.ISV.IFRM.AG.ZS	Informal employment (% of total agricultural employment)
+SL.ISV.IFRM.NA.FE.ZS	Informal employment, female (% of total female non-agricultural employment)
+SL.ISV.IFRM.NA.MA.ZS	Informal employment, male (% of total male non-agricultural employment)
+SL.ISV.IFRM.NA.ZS	Informal employment (% of total non-agricultural employment)
+SL.SRV.EMPL.FE.ZS	Employment in services, female (% of female employment) (modeled ILO estimate)
+SL.SRV.EMPL.MA.ZS	Employment in services, male (% of male employment) (modeled ILO estimate)
+SL.SRV.EMPL.ZS	Employment in services (% of total employment) (modeled ILO estimate)
+SL.TLF.0714.FE.ZS	Children in employment, female (% of female children ages 7-14)
+SL.TLF.0714.MA.ZS	Children in employment, male (% of male children ages 7-14)
+SL.TLF.0714.ZS	Children in employment, total (% of children ages 7-14)
+SL.TLF.ACTI.1524.FE.NE.ZS	Labor force participation rate for ages 15-24, female (%) (national estimate)
+SL.TLF.ACTI.1524.FE.ZS	Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)
+SL.TLF.ACTI.1524.MA.NE.ZS	Labor force participation rate for ages 15-24, male (%) (national estimate)
+SL.TLF.ACTI.1524.MA.ZS	Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)
+SL.TLF.ACTI.1524.NE.ZS	Labor force participation rate for ages 15-24, total (%) (national estimate)
+SL.TLF.ACTI.1524.ZS	Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)
+SL.TLF.ACTI.FE.ZS	Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)
+SL.TLF.ACTI.MA.ZS	Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)
+SL.TLF.ACTI.ZS	Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)
+SL.TLF.ADVN.FE.ZS	Labor force with advanced education, female (% of female working-age population with advanced education)
+SL.TLF.ADVN.MA.ZS	Labor force with advanced education, male (% of male working-age population with advanced education)
+SL.TLF.ADVN.ZS	Labor force with advanced education (% of total working-age population with advanced education)
+SL.TLF.BASC.FE.ZS	Labor force with basic education, female (% of female working-age population with basic education)
+SL.TLF.BASC.MA.ZS	Labor force with basic education, male (% of male working-age population with basic education)
+SL.TLF.BASC.ZS	Labor force with basic education (% of total working-age population with basic education)
+SL.TLF.CACT.FE.NE.ZS	Labor force participation rate, female (% of female population ages 15+) (national estimate)
+SL.TLF.CACT.FE.ZS	Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)
+SL.TLF.CACT.FM.NE.ZS	Ratio of female to male labor force participation rate (%) (national estimate)
+SL.TLF.CACT.FM.ZS	Ratio of female to male labor force participation rate (%) (modeled ILO estimate)
+SL.TLF.CACT.MA.NE.ZS	Labor force participation rate, male (% of male population ages 15+) (national estimate)
+SL.TLF.CACT.MA.ZS	Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)
+SL.TLF.CACT.NE.ZS	Labor force participation rate, total (% of total population ages 15+) (national estimate)
+SL.TLF.CACT.ZS	Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)
+SL.TLF.INTM.FE.ZS	Labor force with intermediate education, female (% of female working-age population with intermediate education)
+SL.TLF.INTM.MA.ZS	Labor force with intermediate education, male (% of male working-age population with intermediate education)
+SL.TLF.INTM.ZS	Labor force with intermediate education (% of total working-age population with intermediate education)
+SL.TLF.PART.FE.ZS	Part time employment, female (% of total female employment)
+SL.TLF.PART.MA.ZS	Part time employment, male (% of total male employment)
+SL.TLF.PART.ZS	Part time employment, total (% of total employment)
+SL.TLF.TOTL.FE.IN	Labor force, female
+SL.TLF.TOTL.FE.ZS	Labor force, female (% of total labor force)
+SL.TLF.TOTL.IN	Labor force, total
+SL.TLF.TOTL.MA.IN	Labor force, male
+SL.UEM.1524.FE.NE.ZS	Unemployment, youth female (% of female labor force ages 15-24) (national estimate)
+SL.UEM.1524.FE.ZS	Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)
+SL.UEM.1524.FM.NE.ZS	Ratio of female to male youth unemployment rate (%) (national estimate)
+SL.UEM.1524.FM.ZS	Ratio of female to male youth unemployment rate (% ages 15-24) (modeled ILO estimate)
+SL.UEM.1524.MA.NE.ZS	Unemployment, youth male (% of male labor force ages 15-24) (national estimate)
+SL.UEM.1524.MA.ZS	Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)
+SL.UEM.1524.NE.ZS	Unemployment, youth total (% of total labor force ages 15-24) (national estimate)
+SL.UEM.1524.ZS	Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)
+SL.UEM.ADVN.FE.ZS	Unemployment with advanced education, female (% of female labor force with advanced education)
+SL.UEM.ADVN.MA.ZS	Unemployment with advanced education, male (% of male labor force with advanced education)
+SL.UEM.ADVN.ZS	Unemployment with advanced education (% of total labor force with advanced education)
+SL.UEM.BASC.FE.ZS	Unemployment with basic education, female (% of female labor force with basic education)
+SL.UEM.BASC.MA.ZS	Unemployment with basic education, male (% of male labor force with basic education)
+SL.UEM.BASC.ZS	Unemployment with basic education (% of total labor force with basic education)
+SL.UEM.INTM.FE.ZS	Unemployment with intermediate education, female (% of female labor force with intermediate education)
+SL.UEM.INTM.MA.ZS	Unemployment with intermediate education, male (% of male labor force with intermediate education)
+SL.UEM.INTM.ZS	Unemployment with intermediate education (% of total labor force with intermediate education)
+SL.UEM.NEET.FE.ME.ZS	Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)
+SL.UEM.NEET.FE.ZS	Share of youth not in education, employment or training, female (% of female youth population)
+SL.UEM.NEET.MA.ME.ZS	Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate)
+SL.UEM.NEET.MA.ZS	Share of youth not in education, employment or training, male (% of male youth population)
+SL.UEM.NEET.ME.ZS	Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)
+SL.UEM.NEET.ZS	Share of youth not in education, employment or training, total (% of youth population)
+SL.UEM.TOTL.FE.NE.ZS	Unemployment, female (% of female labor force) (national estimate)
+SL.UEM.TOTL.FE.ZS	Unemployment, female (% of female labor force) (modeled ILO estimate)
+SL.UEM.TOTL.MA.NE.ZS	Unemployment, male (% of male labor force) (national estimate)
+SL.UEM.TOTL.MA.ZS	Unemployment, male (% of male labor force) (modeled ILO estimate)
+SL.UEM.TOTL.NE.ZS	Unemployment, total (% of total labor force) (national estimate)
+SL.UEM.TOTL.ZS	Unemployment, total (% of total labor force) (modeled ILO estimate)
+SP.ADO.TFRT	Adolescent fertility rate (births per 1,000 women ages 15-19)
+SP.DYN.AMRT.FE	Mortality rate, adult, female (per 1,000 female adults)
+SP.DYN.AMRT.MA	Mortality rate, adult, male (per 1,000 male adults)
+SP.DYN.CBRT.IN	Birth rate, crude (per 1,000 people)
+SP.DYN.CDRT.IN	Death rate, crude (per 1,000 people)
+SP.DYN.CONM.ZS	Contraceptive prevalence, any modern method (% of married women ages 15-49)
+SP.DYN.CONU.ZS	Contraceptive prevalence, any method (% of married women ages 15-49)
+SP.DYN.IMRT.FE.IN	Mortality rate, infant, female (per 1,000 live births)
+SP.DYN.IMRT.IN	Mortality rate, infant (per 1,000 live births)
+SP.DYN.IMRT.MA.IN	Mortality rate, infant, male (per 1,000 live births)
+SP.DYN.LE00.FE.IN	Life expectancy at birth, female (years)
+SP.DYN.LE00.IN	Life expectancy at birth, total (years)
+SP.DYN.LE00.MA.IN	Life expectancy at birth, male (years)
+SP.DYN.LE60.FE.IN	Life expectancy at age 60, female (years)
+SP.DYN.LE60.MA.IN	Life expectancy at age 60, male (years)
+SP.DYN.SMAM.FE	Age at first marriage, female
+SP.DYN.SMAM.MA	Age at first marriage, male
+SP.DYN.TFRT.IN	Fertility rate, total (births per woman)
+SP.DYN.TO65.FE.ZS	Survival to age 65, female (% of cohort)
+SP.DYN.TO65.MA.ZS	Survival to age 65, male (% of cohort)
+SP.DYN.WFRT	Wanted fertility rate (births per woman)
+SP.HOU.FEMA.ZS	Female headed households (% of households with a female head)
+SP.M15.2024.FE.ZS	Women who were first married by age 15 (% of women ages 20-24)
+SP.M18.2024.FE.ZS	Women who were first married by age 18 (% of women ages 20-24)
+SP.MTR.1519.ZS	Teenage mothers (% of women ages 15-19 who have had children or are currently pregnant)
+SP.POP.0004.FE	Population ages 00-04, female
+SP.POP.0004.MA	Population ages 00-04, male
+SP.POP.0014.FE.IN	Population ages 0-14, female
+SP.POP.0014.MA.IN	Population ages 0-14, male
+SP.POP.0014.TO	Population ages 0-14, total
+SP.POP.0014.TO.ZS	Population ages 0-14 (% of total population)
+SP.POP.0509.FE	Population ages 05-09, female
+SP.POP.0509.MA	Population ages 05-09, male
+SP.POP.1014.FE	Population ages 10-14, female
+SP.POP.1014.MA	Population ages 10-14, male
+SP.POP.1519.FE	Population ages 15-19, female
+SP.POP.1519.MA	Population ages 15-19, male
+SP.POP.1564.FE.IN	Population ages 15-64, female
+SP.POP.1564.MA.IN	Population ages 15-64, male
+SP.POP.1564.TO	Population ages 15-64, total
+SP.POP.1564.TO.ZS	Population ages 15-64 (% of total population)
+SP.POP.2024.FE	Population ages 20-24, female
+SP.POP.2024.MA	Population ages 20-24, male
+SP.POP.2529.FE	Population ages 25-29, female
+SP.POP.2529.MA	Population ages 25-29, male
+SP.POP.3034.FE	Population ages 30-34, female
+SP.POP.3034.MA	Population ages 30-34, male
+SP.POP.3539.FE	Population ages 35-39, female
+SP.POP.3539.MA	Population ages 35-39, male
+SP.POP.4044.FE	Population ages 40-44, female
+SP.POP.4044.MA	Population ages 40-44, male
+SP.POP.4549.FE	Population ages 45-49, female
+SP.POP.4549.MA	Population ages 45-49, male
+SP.POP.5054.FE	Population ages 50-54, female
+SP.POP.5054.MA	Population ages 50-54, male
+SP.POP.5559.FE	Population ages 55-59, female
+SP.POP.5559.MA	Population ages 55-59, male
+SP.POP.6064.FE	Population ages 60-64, female
+SP.POP.6064.MA	Population ages 60-64, male
+SP.POP.6569.FE	Population ages 65-69, female
+SP.POP.6569.MA	Population ages 65-69, male
+SP.POP.65UP.FE.IN	Population ages 65 and above, female
+SP.POP.65UP.MA.IN	Population ages 65 and above, male
+SP.POP.65UP.TO	Population ages 65 and above, total
+SP.POP.65UP.TO.ZS	Population ages 65 and above (% of total population)
+SP.POP.7074.FE	Population ages 70-74, female
+SP.POP.7074.MA	Population ages 70-74, male
+SP.POP.7579.FE	Population ages 75-79, female
+SP.POP.7579.MA	Population ages 75-79, male
+SP.POP.80UP.FE	Population ages 80 and above, female
+SP.POP.80UP.MA	Population ages 80 and above, male
+SP.POP.AG00.FE.IN	Age population, age 00, female, interpolated
+SP.POP.AG00.MA.IN	Age population, age 00, male, interpolated
+SP.POP.AG01.FE.IN	Age population, age 01, female, interpolated
+SP.POP.AG01.MA.IN	Age population, age 01, male, interpolated
+SP.POP.AG02.FE.IN	Age population, age 02, female, interpolated
+SP.POP.AG02.MA.IN	Age population, age 02, male, interpolated
+SP.POP.AG03.FE.IN	Age population, age 03, female, interpolated
+SP.POP.AG03.MA.IN	Age population, age 03, male, interpolated
+SP.POP.AG04.FE.IN	Age population, age 04, female, interpolated
+SP.POP.AG04.MA.IN	Age population, age 04, male, interpolated
+SP.POP.AG05.FE.IN	Age population, age 05, female, interpolated
+SP.POP.AG05.MA.IN	Age population, age 05, male, interpolated
+SP.POP.BRTH.MF	Sex ratio at birth (male births per female births)
+SP.POP.DPND	Age dependency ratio (% of working-age population)
+SP.POP.TOTL	Population, total
+SP.POP.TOTL.FE.IN	Population, female
+SP.POP.TOTL.FE.ZS	Population, female (% of total population)
+SP.POP.TOTL.MA.IN	Population, male
+SP.REG.BRTH.FE.ZS	Completeness of birth registration, female (%)
+SP.REG.BRTH.MA.ZS	Completeness of birth registration, male (%)
+SP.REG.BRTH.ZS	Completeness of birth registration (%)
+SP.RUR.TOTL.FE.ZS	Rural population, female (% of total)
+SP.RUR.TOTL.MA.ZS	Rural population, male (% of total)
+SP.RUR.TOTL.ZS	Rural population (% of total population)
+SP.URB.TOTL.FE.ZS	Urban population, female (% of total)
+SP.URB.TOTL.IN.ZS	Urban population (% of total population)
+SP.URB.TOTL.MA.ZS	Urban population, male (% of total)
+SP.UWT.TFRT	Unmet need for contraception (% of married women ages 15-49)
+UIS.FEP.2.V	Percentage of students in lower secondary vocational education who are female (%)
+UIS.FEP.3.V	Percentage of students in upper secondary vocational education who are female (%)
+UIS.FEP.4.V	Percentage of students in post-secondary non-tertiary vocational education who are female (%)
+UIS.FGP.5T8.F400	Female share of graduates in Business, Administration and Law programmes, tertiary (%)
+UIS.FGP.5T8.F600	Female share of graduates in Information and Communication Technologies programmes, tertiary (%)
+UIS.FGP.5T8.FNON500600700	Female share of graduates in other fields than Science, Technology, Engineering and Mathematics programmes, tertiary (%)
+UIS.GTVP.2.V	Share of all students in lower secondary education enrolled in vocational programmes (%)
+UIS.GTVP.2.V.F	Share of female students in lower secondary education enrolled in vocational programmes (%)
+UIS.GTVP.2.V.M	Share of male students in lower secondary education enrolled in vocational programmes (%)
+UIS.GTVP.3.V	Share of all students in upper secondary education enrolled in vocational programmes (%)
+UIS.GTVP.3.V.F	Share of female students in upper secondary education enrolled in vocational programmes (%)
+UIS.GTVP.3.V.M	Share of male students in upper secondary education enrolled in vocational programmes (%)
+UIS.GTVP.4.V	Share of all students in post-secondary non-tertiary education enrolled in vocational programmes (%)
+UIS.GTVP.4.V.F	Share of female students in post-secondary non-tertiary education enrolled in vocational programmes (%)
+UIS.GTVP.4.V.M	Share of male students in post-secondary non-tertiary education enrolled in vocational programmes (%)
+UIS.LP.AG15T24	Youth illiterate population, 15-24 years, both sexes (number)
+UIS.LP.AG15T24.F	Youth illiterate population, 15-24 years, female (number)
+UIS.LP.AG15T24.M	Youth illiterate population, 15-24 years, male (number)
+UIS.LPP.AG15T24	Youth illiterate population, 15-24 years, % female
+UIS.ROFST.3.F.CP	Out-of-school rate for youth of upper secondary school age, female (%)
+UIS.ROFST.3.M.CP	Out-of-school rate for youth of upper secondary school age, male (%)
+VC.IHR.PSRC.FE.P5	Intentional homicides, female (per 100,000 female)
+VC.IHR.PSRC.MA.P5	Intentional homicides, male (per 100,000 male)
+VC.IHR.PSRC.P5	Intentional homicides (per 100,000 people)
