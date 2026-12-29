@@ -1,0 +1,9 @@
+---
+import Base from '@/layouts/Base.astro'; import DomainHead from '@/components/DomainHead.astro'; import DomainBody from '@/components/DomainBody.astro'; import Pyramid from '@/components/Pyramid.astro'; import { url } from '@/server/site';
+---
+<Base title="Population" path="population/" description="Interactive population pyramids for more than 200 places, 1960 to 2050, with growth, fertility, dependency and migration indicators." crumbs={[['Population', 'population/']]}>
+<DomainHead id="population" />
+<section><h2 style="margin-bottom:10px">Watch a population change shape</h2><p class="muted" style="max-width:66ch;margin-bottom:22px">Each bar is a five-year age group. A wide base means many children. A bulge that climbs is one generation getting older. Move the year or press play.</p><Pyramid start="IND" /><p style="margin-top:16px"><a href={url('aging/')}>What aging means for dependency and care</a></p></section>
+<div class="gap"></div><DomainBody id="population" />
+</Base>
+<script>import '@/scripts/page';</script>

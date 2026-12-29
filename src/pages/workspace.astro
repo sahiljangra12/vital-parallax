@@ -1,0 +1,10 @@
+---
+import Base from '@/layouts/Base.astro';
+---
+<Base title="Saved items" path="workspace/" description="Your saved charts, comparisons, bookmarks and reading list, stored only in this browser." crumbs={[['Saved items', 'workspace/']]} noindex>
+<div class="title"><h1>Saved items</h1><p class="lead">Everything here stays in this browser. Nothing is uploaded, and other devices cannot see it. Clearing your browser data removes it.</p></div>
+<div class="two" style="gap:44px clamp(24px,5vw,72px)"><section><h2 style="font-size:1.35rem;margin-bottom:12px">Saved charts and comparisons</h2><div id="ws-saved"></div></section><section><h2 style="font-size:1.35rem;margin-bottom:12px">Bookmarks</h2><div id="ws-marks"></div></section><section><h2 style="font-size:1.35rem;margin-bottom:12px">Reading list</h2><div id="ws-reading"></div></section><section><h2 style="font-size:1.35rem;margin-bottom:12px">Recent</h2><div id="ws-recent"></div></section></div>
+<div class="row" style="margin-top:48px"><button class="btn" id="ws-export">Download file</button><label class="btn" style="cursor:pointer">Restore from file<input class="sr" type="file" id="ws-import" accept=".json,application/json" /></label><button class="btn" id="ws-clear">Clear saved items</button></div>
+<dialog id="ws-dlg" aria-labelledby="ws-h"><div style="padding:26px" class="stack"><h2 id="ws-h" style="font-size:1.35rem">Clear saved items?</h2><p class="muted">This removes all saved charts, bookmarks and history from this browser. It cannot be undone.</p><div class="row" style="margin-top:20px"><button class="btn primary" id="ws-yes">Clear saved items</button><button class="btn" id="ws-no">Keep it</button></div></div></dialog>
+</Base>
+<script>import '@/scripts/workspace';</script>

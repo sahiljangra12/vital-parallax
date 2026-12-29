@@ -1,0 +1,998 @@
+[
+ {
+  "pmid": "39060259",
+  "doi": "10.1038/s41467-024-50601-9",
+  "title": "Evaluation of FluSight influenza forecasting in the 2021-22 and 2022-23 seasons with a new target laboratory-confirmed influenza hospitalizations",
+  "authors": [
+   "Mathis SM",
+   "Webber AE",
+   "León TM",
+   "et al."
+  ],
+  "journal": "Nat Commun",
+  "year": 2024,
+  "volume": "15",
+  "pmc": "PMC11282251",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, U.S. Gov't, Non-P.H.S."
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "forecast"
+  ],
+  "design": "Forecast evaluation",
+  "category": "Descriptive study",
+  "question": "How well did FluSight forecasts do in 2021–22 and 2022–23?",
+  "population": "Weekly hospital admissions with confirmed influenza",
+  "places": "United States",
+  "exposure": "Forecast model and horizon",
+  "outcome": "Weighted interval score and coverage",
+  "finding": "6 of 23 models beat the baseline in the first season and 12 of 18 in the second. Accuracy fell as forecasts looked further ahead.",
+  "limits": "Two seasons only.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "39549716",
+  "doi": "10.1016/S0140-6736(24)02317-1",
+  "title": "Worldwide trends in diabetes prevalence and treatment from 1990 to 2022: a pooled analysis of 1108 population-representative studies with 141 million participants",
+  "authors": [
+   "NCD Risk Factor Collaboration (NCD-RisC)"
+  ],
+  "journal": "Lancet",
+  "year": 2024,
+  "volume": "404",
+  "pmc": "PMC7616842",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "corrections": [
+   "Lancet. 2025 Apr 5;405(10485):1146. doi: 10.1016/S0140-6736(25)00620-8."
+  ],
+  "retracted": false,
+  "domains": [
+   "chronic"
+  ],
+  "design": "Pooled analysis of population studies",
+  "category": "Evidence synthesis",
+  "question": "How have diabetes and its treatment changed since 1990?",
+  "population": "141 million adults",
+  "places": "200 countries and territories",
+  "exposure": "Time and place",
+  "outcome": "Diabetes prevalence and treatment",
+  "finding": "An estimated 828 million adults had diabetes in 2022. Of those aged 30 and over, 59% were not on treatment.",
+  "limits": "Definitions and tests differ between the source studies.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "38432237",
+  "doi": "10.1016/S0140-6736(23)02750-2",
+  "title": "Worldwide trends in underweight and obesity from 1990 to 2022: a pooled analysis of 3663 population-representative studies with 222 million children, adolescents, and adults",
+  "authors": [
+   "NCD Risk Factor Collaboration (NCD-RisC)"
+  ],
+  "journal": "Lancet",
+  "year": 2024,
+  "volume": "403",
+  "pmc": "PMC7615769",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "chronic",
+   "nutrition"
+  ],
+  "design": "Pooled analysis of population studies",
+  "category": "Evidence synthesis",
+  "question": "How have underweight and obesity changed since 1990?",
+  "population": "222 million participants",
+  "places": "200 countries and territories",
+  "exposure": "Time and place",
+  "outcome": "Underweight and obesity by body mass index",
+  "finding": "Underweight and obesity taken together became more common in most countries between 1990 and 2022, for adults and for school-age children.",
+  "limits": "Body mass index is a rough measure of body fat and differs between populations.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "37643178",
+  "doi": "10.1371/journal.pcbi.1011393",
+  "title": "Scoring epidemiological forecasts on transformed scales",
+  "authors": [
+   "Bosse NI",
+   "Abbott S",
+   "Cori A",
+   "et al."
+  ],
+  "journal": "PLoS Comput Biol",
+  "year": 2023,
+  "volume": "19",
+  "pmc": "PMC10495027",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "forecast"
+  ],
+  "design": "Methods paper",
+  "category": "Method",
+  "question": "Should forecasts be scored on raw counts?",
+  "population": "Not applicable",
+  "places": "Europe, as an example",
+  "exposure": "Not applicable",
+  "outcome": "Forecast accuracy",
+  "finding": "Argues for scoring log-transformed counts, so that errors are relative and large places do not dominate.",
+  "limits": "Rankings can change with the scale, so both are worth reporting.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "35026139",
+  "doi": "10.1016/S2215-0366(21)00395-3",
+  "title": "Global, regional, and national burden of 12 mental disorders in 204 countries and territories, 1990-2019: a systematic analysis for the Global Burden of Disease Study 2019",
+  "authors": [
+   "GBD 2019 Mental Disorders Collaborators"
+  ],
+  "journal": "Lancet Psychiatry",
+  "year": 2022,
+  "volume": "9",
+  "pmc": "PMC8776563",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "mental"
+  ],
+  "design": "Systematic analysis",
+  "category": "Evidence synthesis",
+  "question": "How large is the burden of mental disorders?",
+  "population": "All ages",
+  "places": "204 countries and territories",
+  "exposure": "Time and place",
+  "outcome": "Prevalence and disability-adjusted life years",
+  "finding": "The burden rose from 80.8 to 125.3 million healthy life years lost between 1990 and 2019, while the age-standardized rate barely changed.",
+  "limits": "Many countries have no survey data, so models fill the gaps.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "35709356",
+  "doi": "10.5888/pcd19.210459",
+  "title": "PLACES: Local Data for Better Health",
+  "authors": [
+   "Greenlund KJ",
+   "Lu H",
+   "Wang Y",
+   "et al."
+  ],
+  "journal": "Prev Chronic Dis",
+  "year": 2022,
+  "volume": "19",
+  "pmc": "PMC9258452",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "performance",
+   "equity"
+  ],
+  "design": "Programme description",
+  "category": "Data source description",
+  "question": "What does CDC PLACES offer?",
+  "population": "US adults",
+  "places": "United States, down to census tracts",
+  "exposure": "Not applicable",
+  "outcome": "Model-based local estimates",
+  "finding": "Describes local estimates of health measures for counties, places, tracts and ZIP areas across the US.",
+  "limits": "Estimates come from a model and are not direct local surveys.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "33577550",
+  "doi": "10.1371/journal.pcbi.1008618",
+  "title": "Evaluating epidemic forecasts in an interval format",
+  "authors": [
+   "Bracher J",
+   "Ray EL",
+   "Gneiting T",
+   "et al."
+  ],
+  "journal": "PLoS Comput Biol",
+  "year": 2021,
+  "volume": "17",
+  "pmc": "PMC7880475",
+  "types": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [
+   "PLoS Comput Biol. 2022 Oct 5;18(10):e1010592. doi: 10.1371/journal.pcbi.1010592."
+  ],
+  "retracted": false,
+  "domains": [
+   "forecast"
+  ],
+  "design": "Methods paper",
+  "category": "Method",
+  "question": "How should forecasts given as intervals be scored?",
+  "population": "Not applicable",
+  "places": "Not applicable",
+  "exposure": "Not applicable",
+  "outcome": "Forecast accuracy",
+  "finding": "Explains the weighted interval score, which generalises absolute error and splits into sharpness, over- and underprediction.",
+  "limits": "Scores compare forecasts only when targets are the same.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "34450083",
+  "doi": "10.1016/S0140-6736(21)01330-1",
+  "title": "Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants",
+  "authors": [
+   "NCD Risk Factor Collaboration (NCD-RisC)"
+  ],
+  "journal": "Lancet",
+  "year": 2021,
+  "volume": "398",
+  "pmc": "PMC8446938",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [
+   "Lancet. 2022 Feb 5;399(10324):520. doi: 10.1016/S0140-6736(22)00061-7."
+  ],
+  "retracted": false,
+  "domains": [
+   "chronic"
+  ],
+  "design": "Pooled analysis of population studies",
+  "category": "Evidence synthesis",
+  "question": "How have high blood pressure and its treatment changed since 1990?",
+  "population": "104 million participants ages 30 to 79",
+  "places": "200 countries and territories",
+  "exposure": "Time and place",
+  "outcome": "Prevalence, treatment and control",
+  "finding": "The number of adults with high blood pressure doubled between 1990 and 2019, while the age-standardized share stayed stable. About one in five had it under control.",
+  "limits": "Many countries have few surveys, so models fill gaps.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "32679112",
+  "doi": "10.1016/S0140-6736(20)30677-2",
+  "title": "Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study",
+  "authors": [
+   "Vollset SE",
+   "Goren E",
+   "Yuan CW",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2020,
+  "volume": "396",
+  "pmc": "PMC7561721",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "population"
+  ],
+  "design": "Forecasting study",
+  "category": "Projection",
+  "question": "How might population change to 2100?",
+  "population": "All ages",
+  "places": "195 countries and territories",
+  "exposure": "Education and access to contraception",
+  "outcome": "Fertility and population",
+  "finding": "In the reference scenario, 23 countries lose more than half their population between 2017 and 2100. Other scenarios differ widely.",
+  "limits": "A scenario exercise. UN projections use other assumptions and give other results.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "31390630",
+  "doi": "10.1159/000500955",
+  "title": "Life Expectancy: Frequently Used, but Hardly Understood",
+  "authors": [
+   "Luy M",
+   "Di Giulio P",
+   "Di Lego V",
+   "et al."
+  ],
+  "journal": "Gerontology",
+  "year": 2020,
+  "volume": "66",
+  "pmc": "PMC7026938",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "life"
+  ],
+  "design": "Review",
+  "category": "Method",
+  "question": "What can period life expectancy hide?",
+  "population": "European populations, as an example",
+  "places": "Europe",
+  "exposure": "Not applicable",
+  "outcome": "Life expectancy",
+  "finding": "Shows that cohort, heterogeneity and tempo effects can move life expectancy even when current conditions do not change as it suggests.",
+  "limits": "Illustrated with one episode, the fall of 2015.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "30181279",
+  "doi": "10.1073/pnas.1803222115",
+  "title": "Global estimates of mortality associated with long-term exposure to outdoor fine particulate matter",
+  "authors": [
+   "Burnett R",
+   "Chen H",
+   "Szyszkowicz M",
+   "et al."
+  ],
+  "journal": "Proc Natl Acad Sci U S A",
+  "year": 2018,
+  "volume": "115",
+  "pmc": "PMC6156628",
+  "types": [
+   "Journal Article"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "environment"
+  ],
+  "design": "Pooled cohort modelling",
+  "category": "Evidence synthesis",
+  "question": "How many deaths are linked to outdoor fine particles?",
+  "population": "41 cohorts",
+  "places": "16 countries, applied worldwide",
+  "exposure": "Long-term outdoor PM2.5",
+  "outcome": "Nonaccidental deaths",
+  "finding": "Estimates 8.9 million deaths in 2015 (7.5 to 10.3 million), about twice the figure from the Global Burden of Disease method.",
+  "limits": "The large gap between methods shows how much the answer depends on the model.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "29536101",
+  "doi": "10.1001/jama.2018.1150",
+  "title": "Health Care Spending in the United States and Other High-Income Countries",
+  "authors": [
+   "Papanicolas I",
+   "Woskie LR",
+   "Jha AK"
+  ],
+  "journal": "JAMA",
+  "year": 2018,
+  "volume": "319",
+  "pmc": null,
+  "types": [
+   "Journal Article"
+  ],
+  "corrections": [
+   "JAMA. 2018 May 1;319(17):1824. doi: 10.1001/jama.2018.4940."
+  ],
+  "retracted": false,
+  "domains": [
+   "expenditure",
+   "infrastructure"
+  ],
+  "design": "Cross-country comparison",
+  "category": "Descriptive study",
+  "question": "What sets US health spending apart from ten other high-income countries?",
+  "population": "National populations, mostly 2013 to 2016",
+  "places": "11 high-income countries",
+  "exposure": "Structure, prices and use of care",
+  "outcome": "Spending and health outcomes",
+  "finding": "The US spent 17.8% of GDP on health in 2016, against 9.6% to 12.4% elsewhere, with similar numbers of doctors, nurses and beds.",
+  "limits": "Country averages cannot isolate what causes the difference.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "30196093",
+  "doi": "10.1016/S2214-109X(18)30386-3",
+  "title": "High-quality health systems in the Sustainable Development Goals era: time for a revolution",
+  "authors": [
+   "Kruk ME",
+   "Gage AD",
+   "Arsenault C",
+   "et al."
+  ],
+  "journal": "Lancet Glob Health",
+  "year": 2018,
+  "volume": "6",
+  "pmc": "PMC7734391",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "corrections": [
+   "Lancet Glob Health. 2018 Nov;6(11):e1162. doi: 10.1016/S2214-109X(18)30438-8.",
+   "Lancet Glob Health. 2018 Nov;6(11):e1162. doi: 10.1016/S2214-109X(18)30456-X.",
+   "Lancet Glob Health. 2021 Aug;9(8):e1067. doi: 10.1016/S2214-109X(21)00250-3."
+  ],
+  "retracted": false,
+  "domains": [
+   "performance",
+   "infrastructure"
+  ],
+  "design": "Commission report",
+  "category": "Expert report",
+  "question": "What would it take for health systems to give high-quality care?",
+  "population": "People in low- and middle-income countries",
+  "places": "Global",
+  "exposure": "Quality of care",
+  "outcome": "Health and trust in care",
+  "finding": "A commission report on measuring and improving the quality of health systems.",
+  "limits": "No abstract is available in PubMed, so no result is summarised here.",
+  "basis": "citation",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "30195398",
+  "doi": "10.1016/S0140-6736(18)31668-4",
+  "title": "Mortality due to low-quality health systems in the universal health coverage era: a systematic analysis of amenable deaths in 137 countries",
+  "authors": [
+   "Kruk ME",
+   "Gage AD",
+   "Joseph NT",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2018,
+  "volume": "392",
+  "pmc": "PMC6238021",
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Systematic Review"
+  ],
+  "corrections": [
+   "Lancet. 2018 Nov 17;392(10160):2170. doi: 10.1016/S0140-6736(18)32337-7."
+  ],
+  "retracted": false,
+  "domains": [
+   "performance",
+   "mortality"
+  ],
+  "design": "Modelling study",
+  "category": "Evidence synthesis",
+  "question": "How many deaths come from poor-quality care, compared with no care?",
+  "population": "People in low- and middle-income countries",
+  "places": "137 countries",
+  "exposure": "Use and quality of care",
+  "outcome": "Deaths amenable to health care",
+  "finding": "Of 8.6 million deaths in 2016 that care could have prevented, the authors attribute 5.0 million to poor-quality care and 3.6 million to not using care.",
+  "limits": "The split depends on comparisons with high-income countries.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "29248367",
+  "doi": "10.1016/S2214-109X(17)30429-1",
+  "title": "Progress on catastrophic health spending in 133 countries: a retrospective observational study",
+  "authors": [
+   "Wagstaff A",
+   "Flores G",
+   "Hsu J",
+   "et al."
+  ],
+  "journal": "Lancet Glob Health",
+  "year": 2018,
+  "volume": "6",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Observational Study",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "expenditure",
+   "performance"
+  ],
+  "design": "Retrospective analysis of household surveys",
+  "category": "Descriptive study",
+  "question": "How many people face very high health costs?",
+  "population": "Households in 553 surveys",
+  "places": "133 countries",
+  "exposure": "Financing mix and income",
+  "outcome": "Health costs above 10% or 25% of household spending",
+  "finding": "About 11.7% of people lived in households with health costs above 10% of consumption in 2010.",
+  "limits": "Surveys differ in how they ask about spending. Values between surveys are modelled.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "26584737",
+  "doi": "10.1016/S0140-6736(15)00838-7",
+  "title": "Global, regional, and national levels and trends in maternal mortality between 1990 and 2015, with scenario-based projections to 2030: a systematic analysis by the UN Maternal Mortality Estimation Inter-Agency Group",
+  "authors": [
+   "Alkema L",
+   "Chou D",
+   "Hogan D",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2016,
+  "volume": "387",
+  "pmc": "PMC5515236",
+  "types": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural",
+   "Research Support, Non-U.S. Gov't",
+   "Research Support, U.S. Gov't, Non-P.H.S."
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "maternal"
+  ],
+  "design": "Bayesian modelling study",
+  "category": "Evidence synthesis",
+  "question": "How did maternal mortality change between 1990 and 2015?",
+  "population": "Women of reproductive age",
+  "places": "183 countries",
+  "exposure": "Time and place",
+  "outcome": "Maternal mortality ratio",
+  "finding": "The global ratio fell by about 44%, from 385 to 216 deaths per 100,000 live births.",
+  "limits": "Rests on models where deaths are not registered. Newer UN estimates exist.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "27371184",
+  "doi": "10.1016/S0140-6736(16)30388-9",
+  "title": "Guidelines for Accurate and Transparent Health Estimates Reporting: the GATHER statement",
+  "authors": [
+   "Stevens GA",
+   "Alkema L",
+   "Black RE",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2016,
+  "volume": "388",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "methods"
+  ],
+  "design": "Reporting guideline",
+  "category": "Guideline",
+  "question": "What should a study of health estimates report?",
+  "population": "Not applicable",
+  "places": "Global",
+  "exposure": "Not applicable",
+  "outcome": "Transparent reporting",
+  "finding": "The GATHER checklist lists 18 items that studies of global health estimates should report.",
+  "limits": "A checklist supports transparency and does not prove quality.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "24598867",
+  "doi": "10.1093/aje/kwu018",
+  "title": "Multilevel regression and poststratification for small-area estimation of population health outcomes: a case study of chronic obstructive pulmonary disease prevalence using the behavioral risk factor surveillance system",
+  "authors": [
+   "Zhang X",
+   "Holt JB",
+   "Lu H",
+   "et al."
+  ],
+  "journal": "Am J Epidemiol",
+  "year": 2014,
+  "volume": "179",
+  "pmc": null,
+  "types": [
+   "Journal Article"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "performance",
+   "equity"
+  ],
+  "design": "Methods paper",
+  "category": "Method",
+  "question": "Can a national survey give estimates for small areas?",
+  "population": "US adults in the 2011 BRFSS survey",
+  "places": "United States",
+  "exposure": "Not applicable",
+  "outcome": "Lung disease (COPD) prevalence",
+  "finding": "Modelled estimates agreed closely with direct survey values: correlation 0.99 for states and 0.88 to 0.95 for counties.",
+  "limits": "Agreement was tested for counties and states, not for tracts.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "23746772",
+  "doi": "10.1016/S0140-6736(13)60937-X",
+  "title": "Maternal and child undernutrition and overweight in low-income and middle-income countries",
+  "authors": [
+   "Black RE",
+   "Victora CG",
+   "Walker SP",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2013,
+  "volume": "382",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "corrections": [
+   "Lancet. 2013. 2013 Aug 3;382(9890):396"
+  ],
+  "retracted": false,
+  "domains": [
+   "nutrition",
+   "child"
+  ],
+  "design": "Review and modelling",
+  "category": "Evidence synthesis",
+  "question": "How common is malnutrition, and what does it cause?",
+  "population": "Women and children",
+  "places": "Low- and middle-income countries",
+  "exposure": "Undernutrition and overweight",
+  "outcome": "Child deaths and growth",
+  "finding": "Estimates that undernutrition in all its forms was behind 45% of child deaths in 2011, and that 165 million children were stunted.",
+  "limits": "Estimates are for 2011.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "23496984",
+  "doi": "10.1186/1475-9276-12-18",
+  "title": "Patient-centred access to health care: conceptualising access at the interface of health systems and populations",
+  "authors": [
+   "Levesque JF",
+   "Harris MF",
+   "Russell G"
+  ],
+  "journal": "Int J Equity Health",
+  "year": 2013,
+  "volume": "12",
+  "pmc": "PMC3610159",
+  "types": [
+   "Journal Article",
+   "Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "performance"
+  ],
+  "design": "Conceptual review",
+  "category": "Framework",
+  "question": "What does access to health care mean?",
+  "population": "Not applicable",
+  "places": "Global",
+  "exposure": "Not applicable",
+  "outcome": "Access",
+  "finding": "Describes access through five dimensions of services and five matching abilities of people, from perceiving a need to engaging in care.",
+  "limits": "A framework, not a measurement.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "19179346",
+  "doi": "10.1093/ije/dyn357",
+  "title": "Ecological correlations and the behavior of individuals",
+  "authors": [
+   "Robinson WS"
+  ],
+  "journal": "Int J Epidemiol",
+  "year": 2009,
+  "volume": "38",
+  "pmc": null,
+  "types": [
+   "Journal Article"
+  ],
+  "corrections": [
+   "Int J Epidemiol. 2011 Aug;40(4):1134"
+  ],
+  "retracted": false,
+  "domains": [
+   "methods",
+   "equity"
+  ],
+  "design": "Methods paper",
+  "category": "Foundational paper",
+  "question": "Do correlations between places describe people?",
+  "population": "Not applicable",
+  "places": "United States",
+  "exposure": "Not applicable",
+  "outcome": "Correlation at two levels",
+  "finding": "A reprint of the classic paper on ecological correlation.",
+  "limits": "No abstract is available in PubMed, so no result is summarised here.",
+  "basis": "citation",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "18752852",
+  "doi": "10.1016/j.jad.2008.06.026",
+  "title": "The PHQ-8 as a measure of current depression in the general population",
+  "authors": [
+   "Kroenke K",
+   "Strine TW",
+   "Spitzer RL",
+   "et al."
+  ],
+  "journal": "J Affect Disord",
+  "year": 2009,
+  "volume": "114",
+  "pmc": null,
+  "types": [
+   "Comparative Study",
+   "Journal Article"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "mental"
+  ],
+  "design": "Population survey",
+  "category": "Validation study",
+  "question": "Is the PHQ-8 questionnaire useful in population surveys?",
+  "population": "198,678 adults",
+  "places": "United States",
+  "exposure": "Not applicable",
+  "outcome": "Current depressive symptoms",
+  "finding": "Two ways of scoring the questionnaire gave similar prevalence, 9.1% and 8.6%.",
+  "limits": "The comparison was with the questionnaire's own algorithm, not with a clinical interview.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "18180480",
+  "doi": "10.1377/hlthaff.27.1.58",
+  "title": "Measuring the health of nations: updating an earlier analysis",
+  "authors": [
+   "Nolte E",
+   "McKee CM"
+  ],
+  "journal": "Health Aff (Millwood)",
+  "year": 2008,
+  "volume": "27",
+  "pmc": null,
+  "types": [
+   "Comparative Study",
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "corrections": [
+   "Health Aff (Millwood). 2008 Mar-Apr;27(2):593"
+  ],
+  "retracted": false,
+  "domains": [
+   "mortality",
+   "performance"
+  ],
+  "design": "Trend comparison",
+  "category": "Descriptive study",
+  "question": "How did deaths that care can prevent change in rich countries?",
+  "population": "People under 75",
+  "places": "19 industrialized countries",
+  "exposure": "Time and place",
+  "outcome": "Amenable mortality",
+  "finding": "Deaths amenable to care fell by 16% on average between 1997–98 and 2002–03, but by only 4% in the United States.",
+  "limits": "Depends on which causes are counted as amenable.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "18064739",
+  "doi": "10.1016/S0140-6736(07)61602-X",
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "authors": [
+   "von Elm E",
+   "Altman DG",
+   "Egger M",
+   "et al."
+  ],
+  "journal": "Lancet",
+  "year": 2007,
+  "volume": "370",
+  "pmc": null,
+  "types": [
+   "Journal Article"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "methods"
+  ],
+  "design": "Reporting guideline",
+  "category": "Guideline",
+  "question": "What should an observational study report?",
+  "population": "Not applicable",
+  "places": "Global",
+  "exposure": "Not applicable",
+  "outcome": "Transparent reporting",
+  "finding": "The STROBE statement sets out what cohort, case-control and cross-sectional studies should report.",
+  "limits": "It guides reporting, not study design.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "17550952",
+  "doi": "10.1093/ije/dym075",
+  "title": "The changing relation between mortality and level of economic development. Population Studies, Vol. 29, No. 2, July 1975",
+  "authors": [
+   "Preston SH"
+  ],
+  "journal": "Int J Epidemiol",
+  "year": 2007,
+  "volume": "36",
+  "pmc": null,
+  "types": [
+   "Biography",
+   "Seminal Article",
+   "Historical Article",
+   "Journal Article"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "life",
+   "expenditure"
+  ],
+  "design": "Ecological analysis",
+  "category": "Foundational paper",
+  "question": "How does mortality relate to national income across the twentieth century?",
+  "population": "National populations",
+  "places": "Many countries",
+  "exposure": "National income per person",
+  "outcome": "Life expectancy",
+  "finding": "The paper behind the Preston curve: the link between income and life expectancy, and how it shifted over time.",
+  "limits": "No abstract is available in PubMed, so no result is summarised here.",
+  "basis": "citation",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "9080560",
+  "doi": "10.1016/s0277-9536(96)00073-1",
+  "title": "Measuring the magnitude of socio-economic inequalities in health: an overview of available measures illustrated with two examples from Europe",
+  "authors": [
+   "Mackenbach JP",
+   "Kunst AE"
+  ],
+  "journal": "Soc Sci Med",
+  "year": 1997,
+  "volume": "44",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "equity"
+  ],
+  "design": "Review",
+  "category": "Method",
+  "question": "How can the size of health inequalities be summarised?",
+  "population": "Finland and the Netherlands, as examples",
+  "places": "Europe",
+  "exposure": "Occupation and education",
+  "outcome": "Inequality measures",
+  "finding": "Sorts summary measures into 12 types and advises comparing several, because absolute and relative gaps can disagree.",
+  "limits": "Examples come from two countries.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "1962226",
+  "doi": "10.1016/0277-9536(91)90212-u",
+  "title": "On the measurement of inequalities in health",
+  "authors": [
+   "Wagstaff A",
+   "Paci P",
+   "van Doorslaer E"
+  ],
+  "journal": "Soc Sci Med",
+  "year": 1991,
+  "volume": "33",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "equity"
+  ],
+  "design": "Critical review",
+  "category": "Method",
+  "question": "Which measures of health inequality can be trusted?",
+  "population": "Not applicable",
+  "places": "Not applicable",
+  "exposure": "Socioeconomic position",
+  "outcome": "Inequality measures",
+  "finding": "Finds that only the slope index and the concentration index are likely to give an accurate picture among the measures reviewed.",
+  "limits": "A judgement about methods from 1991.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ },
+ {
+  "pmid": "7206846",
+  "doi": "10.1097/00005650-198102000-00001",
+  "title": "The concept of access: definition and relationship to consumer satisfaction",
+  "authors": [
+   "Penchansky R",
+   "Thomas JW"
+  ],
+  "journal": "Med Care",
+  "year": 1981,
+  "volume": "19",
+  "pmc": null,
+  "types": [
+   "Journal Article",
+   "Research Support, U.S. Gov't, P.H.S."
+  ],
+  "corrections": [],
+  "retracted": false,
+  "domains": [
+   "performance"
+  ],
+  "design": "Survey analysis",
+  "category": "Foundational paper",
+  "question": "What are the parts of access?",
+  "population": "Patients surveyed about satisfaction",
+  "places": "United States",
+  "exposure": "Not applicable",
+  "outcome": "Access",
+  "finding": "Defines access as the fit between patient and system in five parts: availability, accessibility, accommodation, affordability and acceptability.",
+  "limits": "Tested on satisfaction data from 1981 or earlier.",
+  "basis": "abstract",
+  "checked": "2026-12-29"
+ }
+]

@@ -1,0 +1,14 @@
+---
+import Base from '@/layouts/Base.astro';
+---
+<Base title="Compare countries and regions" path="compare/" description="Compare countries, regions and income groups on levels, growth and indexed trends, with checks for units, years and definitions." crumbs={[['Compare', 'compare/']]}>
+<div class="title"><h1>Compare</h1><p class="lead">Put countries, regions or income groups side by side. Weak comparisons are flagged.</p></div>
+<div class="row" id="cp-presets" style="margin-bottom:30px;min-height:36px" aria-label="Examples"></div>
+<div class="work" id="compare"><div class="side"><div id="cp-places"></div><div class="row" id="cp-lines"><span class="small muted">Add</span><button class="btn sm" data-b="world">World</button><button class="btn sm" data-b="region">Region</button><button class="btn sm" data-b="income">Income group</button></div><div id="cp-inds" style="display:grid;gap:12px"></div><button class="btn sm" id="cp-add" style="justify-self:start">Add an indicator to the tables</button>
+  <fieldset><legend>Period</legend><div class="two" style="gap:12px;grid-template-columns:1fr 1fr"><label class="f">From<select id="cp-from"></select></label><label class="f">To<select id="cp-to"></select></label></div></fieldset>
+  <fieldset><legend>Chart</legend><label class="f">Measure<select id="cp-t"><option value="level">Level</option><option value="index">Index, with one base year</option><option value="growth">Yearly change in percent</option><option value="person">Per person</option></select></label><label class="f" id="cp-basew" hidden>Base year<select id="cp-base"></select></label><label class="f">Chart type<select id="cp-k"><option value="line">Lines</option><option value="small">Small multiples</option><option value="slope">Slope, two years</option><option value="grouped">Grouped bars, two years</option><option value="bar">Bars, one year</option><option value="heatmap">Heatmap</option></select></label><label class="check"><input type="checkbox" id="cp-log" />Logarithmic axis</label></fieldset></div>
+  <div id="cp-out" style="min-width:0"><div id="cp-warn" class="stack" style="--s:8px;margin-bottom:18px" hidden></div><figure class="chart" id="cp-chart" style="margin:0;min-height:560px"></figure>
+    <div class="row" style="margin:18px 0 34px"><button class="btn sm" id="cp-share">Copy link</button><button class="btn sm" id="cp-save">Save</button><button class="btn sm" id="cp-csv">Download tables (CSV)</button></div>
+    <div class="head" style="margin-bottom:14px"><h2 style="font-size:1.4rem">Values</h2><label class="check"><input type="checkbox" id="cp-same" checked />Use the latest year they all share</label></div><div id="cp-clash" aria-live="polite"></div><div id="cp-tables" class="stack" style="--s:30px"></div></div></div>
+</Base>
+<script>import '@/scripts/sheet'; import '@/scripts/compare';</script>

@@ -1,0 +1,9 @@
+---
+import Base from '@/layouts/Base.astro'; import TractMap from '@/components/TractMap.astro'; import { url } from '@/server/site'; import { special } from '@/server/db'; const b = special<any>('baltimore')!;
+---
+<Base title="Cities and counties" path="cities/" description="Local health access data. Baltimore by census tract, and all Maryland counties, from the US Census Bureau, CDC, HRSA and CMS." crumbs={[['Cities', 'cities/']]}>
+<div class="title"><h1>Cities and counties</h1><p class="lead">National averages hide local gaps. This part of the platform starts in Maryland.</p></div>
+<ul class="opts" style="max-width:none"><li><a href={url('city/baltimore/')}><b>Baltimore</b><span>{b.tracts.features.length} census tracts, {b.hospitals.filter((h: any) => h.county === 'BALTIMORE CITY').length} hospitals and other registered facilities, insurance, transport, modelled health measures and shortage areas</span></a></li></ul>
+<section class="gap"><h2 style="margin-bottom:10px">Maryland counties</h2><p class="muted" style="margin-bottom:22px;max-width:66ch">23 counties and Baltimore City, which counts as a county of its own. County health measures are age-adjusted, so counties with older residents can be compared.</p><TractMap area="counties" w={960} h={520} start="p:access2" /></section>
+<section class="gap"><h2 class="h3">Why only one state?</h2><p class="muted" style="max-width:70ch">Local data needs local checks: boundaries, margins of error and suppression rules differ from place to place. More cities will be added when the same checks pass for them. The India district pages wait for an official machine-readable source.</p></section>
+</Base>

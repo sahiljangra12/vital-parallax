@@ -1,0 +1,15 @@
+{
+ "snapshot": "2026.12.29.1920",
+ "rows": 127,
+ "indicators": [],
+ "datasets": [
+  {
+   "id": "forecasts",
+   "title": "FluSight forecasts and outcomes",
+   "publisher": "CDC FluSight Forecast Hub",
+   "release": "2026-12-23",
+   "retrieved": "2026-12-29T19:21:48Z",
+   "license": "MIT licence (hub); forecasts CC BY 4.0 unless a team says otherwise"
+  }
+ ]
+}

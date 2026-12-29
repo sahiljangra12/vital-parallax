@@ -1,0 +1,14 @@
+---
+import { renderChart, idealHeight, type ChartModel } from '@/lib/chart';
+interface Props { model: ChartModel; spec?: string; height?: number; heading?: 'h2' | 'h3' }
+const { model, spec, height, heading: H = 'h3' } = Astro.props;
+const w = 760, h = height ?? idealHeight(model, w), { title, subtitle, source, ...bare } = model;
+const { svg } = renderChart(bare as ChartModel, { width: w, height: h });
+---
+<figure class="chart" data-chart data-h={height} data-spec={spec}>
+  {title && <H style="font-size:1.22rem">{title}</H>}{subtitle && <p class="sub">{subtitle}</p>}
+  <div class="plot" style={`aspect-ratio:${w}/${h}`} set:html={svg} />
+  {source && <p class="src">{source}</p>}
+  <script is:inline type="application/json" set:html={JSON.stringify(model).replace(/</g, '\\u003c')} />
+</figure>
+<script>import { mountAll } from '@/scripts/mount'; mountAll();</script>

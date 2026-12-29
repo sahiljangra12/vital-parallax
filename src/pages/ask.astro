@@ -1,0 +1,11 @@
+---
+import Base from '@/layouts/Base.astro'; import { url } from '@/server/site';
+const ex = ['Life expectancy in Japan since 1990', 'Compare maternal deaths in India, Nigeria and Brazil', 'Which countries have the fewest doctors?', 'Health spending in the United States', 'Mortality in Kenya', 'Compare out-of-pocket spending and life expectancy', 'Lowest child mortality in South Asia', 'Download measles vaccination data for Sub-Saharan Africa'];
+---
+<Base title="Ask a question" path="ask/" description="Ask about any country or indicator in plain words. Answers come straight from public health data, with the year, unit, source and limits." crumbs={[['Ask', 'ask/']]}>
+<div id="ask"><div class="title" style="margin-bottom:26px"><h1>Ask the data</h1></div>
+<form class="search" id="ask-form" role="search" style="max-width:820px"><label class="sr" for="ask-q">Your question</label><input id="ask-q" name="q" type="search" autocomplete="off" placeholder="For example: life expectancy in Japan since 1990" data-suggest="#ask-hits" /><button class="btn primary icon go" aria-label="Ask"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button><ul class="hits" id="ask-hits" role="listbox" aria-label="Suggestions"></ul></form>
+<div id="ask-ex" style="margin-top:36px"><ul class="opts">{ex.map(q => <li><a href={url('ask/?q=' + encodeURIComponent(q))}><b>{q}</b></a></li>)}</ul><p class="muted" style="margin-top:24px;max-width:65ch">Fixed rules read your question, and the numbers come directly from the data files. No language model writes the answers. If a word such as “mortality” has several meanings, you get to choose. It cannot give medical advice.</p></div>
+<div id="ask-out" style="margin-top:36px;max-width:980px" aria-live="polite"></div></div>
+</Base>
+<script>import '@/scripts/ask';</script>

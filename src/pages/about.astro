@@ -1,0 +1,14 @@
+---
+import Base from '@/layouts/Base.astro'; import { REPO, url } from '@/server/site'; import { economies, lights, manifest } from '@/server/db'; import { slugDate } from '@/lib/format';
+---
+<Base title="About" path="about/" description="What VitalParallax is, who runs it, how it is made and what it cannot do." crumbs={[['About', 'about/']]}>
+<div class="title"><h1>About VitalParallax</h1><p class="lead">Explore population health, healthcare systems and the evidence shaping a healthier world.</p></div>
+<div class="doc"><p class="q">Hold up a finger and close one eye, then the other. The finger seems to move. That shift is parallax, and astronomers use it to measure distance. Health also looks different from another place: a country, a neighborhood, a budget, a century.</p>
+<h2>What it is</h2><p>VitalParallax brings together {lights().length} published health indicators for {economies().length} countries and economies, access data for the neighborhoods of Baltimore, scored flu forecasts and short research studies. Every value shows its year, unit and source. It is meant for students, researchers, journalists and anyone who wants to check a claim about health.</p>
+<h2>What it is not</h2><p>It is not a medical service. It gives no diagnosis, treatment advice or personal risk. It is not a WHO, CDC or government site, and none of its sources endorse it. <a href={url('privacy/#scope')}>Read the full scope</a></p>
+<h2>Who runs it</h2><p>It is an independent project and a division of <a href="https://sahillab.com">Sahil Lab</a>. No outside organization paid for it.</p>
+<h2>How it is made</h2><p>An AI system wrote the code, the texts and the first studies under the direction of Sahil Lab. Automated checks compare the data and calculations with the sources. No clinician, epidemiologist or statistician outside the project has reviewed it yet. The studies say so on their first screen.</p>
+<h2>Current state</h2><p>Data version {manifest().version}, built on {slugDate(manifest().created)}. The World Bank is checked daily, WHO and Eurostat weekly. <a href={url('updates/')}>All updates</a></p>
+<h2>Contact and code</h2><p>The code, checks and decisions are public on <a href={REPO}>GitHub</a>. Please report errors there. Corrections stay on record in <a href={url('corrections/')}>Corrections</a>.</p>
+<h2>License and citation</h2><p>The code and design belong to Sahil Lab. All rights are reserved unless the <a href={`${REPO}/blob/main/LICENSE`}>license file</a> says otherwise. The data keeps the licence of its publisher, listed under <a href={url('sources/')}>Sources</a>. To cite the site: VitalParallax ({manifest().version.slice(0, 4)}). Data version {manifest().version}. Sahil Lab. {new URL(url(), Astro.site).href}</p></div>
+</Base>

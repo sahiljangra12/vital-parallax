@@ -1,0 +1,53 @@
+---
+import '@/styles/global.css';
+import Mark from '@/components/Mark.astro';
+import { cssVars } from '@/lib/tokens';
+import { NAV, MORE, DATA, DOMAINS, HELP, REPO, url } from '@/server/site';
+interface Props { title: string; description: string; path: string; crumbs?: [string, string][]; ld?: object | object[]; noindex?: boolean; type?: 'website' | 'article' }
+const { title, description, path, crumbs, ld, noindex, type = 'website' } = Astro.props;
+const abs = (p: string) => new URL(url(p), Astro.site).href;
+const full = path === '' ? 'VitalParallax: a new perspective on human health' : `${title} | VitalParallax`;
+const lds = [...(ld ? (Array.isArray(ld) ? ld : [ld]) : []), ...(crumbs ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', ''], ...crumbs].map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(p) })) }] : [])];
+const here = (p: string) => path === p || (p === 'countries/' && path.startsWith('country/')) || (p === 'datasets/' && /^(dataset|indicator)/.test(path)) || (p === 'research/' && path.startsWith('research/')) || (p === 'population/' && path === 'aging/');
+const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'";
+---
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta http-equiv="Content-Security-Policy" content={csp} /><meta name="referrer" content="strict-origin-when-cross-origin" />
+<title>{full}</title><meta name="description" content={description} /><link rel="canonical" href={abs(path)} />
+{noindex && <meta name="robots" content="noindex" />}
+<meta property="og:type" content={type} /><meta property="og:site_name" content="VitalParallax" /><meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:url" content={abs(path)} /><meta property="og:image" content={abs('branding/open-graph.png')} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:alt" content="A world map drawn from dots, each standing for more than a million people, with the words Health beyond the individual" /><meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href={url('favicon.svg')} type="image/svg+xml" /><link rel="apple-touch-icon" href={url('apple-touch-icon.png')} /><link rel="alternate" type="application/rss+xml" title="VitalParallax research and data updates" href={url('rss.xml')} />
+<meta name="theme-color" content="#F6F9FA" />
+<style is:inline set:html={`:root{${cssVars('light')}}html[data-theme=dark]{${cssVars('dark')}}`}></style>
+<script is:inline>try{var t=localStorage.getItem('vp-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+{lds.map(l => <script is:inline type="application/ld+json" set:html={JSON.stringify(l).replace(/</g, '\\u003c')} />)}
+</head>
+<body data-base={url()}>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href={url()} aria-label="VitalParallax home"><Mark /><span>Vital<span>Parallax</span></span></a>
+  <nav class="nav" aria-label="Main">{NAV.map(([n, p]) => <a href={url(p)} aria-current={here(p) ? 'page' : undefined}>{n}</a>)}</nav>
+  <div class="tools">
+    <button class="btn icon" id="find-btn" aria-label="Search"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8.7" cy="8.7" r="5.7"/><path d="m13 13 4.5 4.5"/></svg></button>
+    <button class="btn icon themes" id="theme-btn" aria-label="Switch between light and dark"><svg class="sun" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v1.7M10 16.5v1.7M1.8 10h1.7M16.5 10h1.7M4.2 4.2l1.2 1.2M14.6 14.6l1.2 1.2M15.8 4.2l-1.2 1.2M5.4 14.6l-1.2 1.2"/></svg><svg class="moon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16.8 12.2A7.2 7.2 0 0 1 7.8 3.2a7.2 7.2 0 1 0 9 9Z"/></svg></button>
+    <button class="btn icon" id="menu-btn" aria-label="Open menu" aria-haspopup="dialog"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7h14M3 13h14"/></svg></button>
+  </div></div></header>
+<dialog class="menu" id="menu" aria-label="Menu"><div class="menu-top"><a class="brand" href={url()}><Mark /><span>Vital<span>Parallax</span></span></a><button class="btn icon" data-close aria-label="Close menu"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div>
+  <nav aria-label="Menu" class="menu-g">{([['Explore', [...NAV]], ['Tools', [...MORE]], ['Topics', [...DOMAINS]], ['Data', [...DATA]]] as [string, readonly (readonly [string, string])[]][]).map(([h, l]) => <div><h2>{h}</h2>{l.map(([n, p]) => <a href={url(p)} aria-current={here(p) ? 'page' : undefined}>{n}</a>)}</div>)}</nav></dialog>
+<dialog id="find" aria-label="Search VitalParallax"><div style="padding:16px"><form class="search" action={url('ask/')} role="search" style="position:static"><label class="sr" for="find-q">Search countries, indicators and topics, or ask a question</label><input id="find-q" name="q" type="search" autocomplete="off" placeholder="Country, indicator or question" data-suggest="#find-hits" /></form><ul class="hits" id="find-hits" role="listbox" aria-label="Suggestions"></ul></div></dialog>
+<main id="main" tabindex="-1" style="outline:none">
+{crumbs ? <div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav><slot /></div> : <slot />}
+</main>
+<footer class="foot"><div class="wrap"><div class="g">
+  <div><a class="brand" href={url()} aria-label="VitalParallax home"><Mark /><span>Vital<span>Parallax</span></span></a><p class="muted" style="margin-top:14px;max-width:32ch">A new perspective on human health.</p><p style="margin-top:14px"><a href="https://sahillab.com">A division of Sahil Lab</a></p></div>
+  <div><h2>Explore</h2><ul>{MORE.slice(0, 10).map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div>
+  <div><h2>Topics</h2><ul>{DOMAINS.map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div>
+  <div><h2>Data</h2><ul>{DATA.map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}<li><a href={REPO}>Source code</a></li></ul></div>
+  <div><h2>About</h2><ul>{HELP.map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div></div>
+  <p class="legal">VitalParallax shows statistics about populations, for education and research. It does not give medical advice, and it cannot tell you about your own health. For that, speak to a health professional. In an emergency, call your local emergency number.</p>
+  <p class="legal" style="margin-top:12px">This is an independent project. The World Bank, WHO, Eurostat, CDC and the other sources named here do not endorse it. Country names and borders follow the sources and Natural Earth, and express no opinion on legal status.</p></div></footer>
+<script>import '@/scripts/shell';</script>
+</body></html>

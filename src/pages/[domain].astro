@@ -1,0 +1,9 @@
+---
+import DomainHead from '@/components/DomainHead.astro'; import DomainBody from '@/components/DomainBody.astro'; import Base from '@/layouts/Base.astro'; import { TOPICS, CUSTOM } from '@/server/site'; import { lights } from '@/server/db';
+export function getStaticPaths() { return TOPICS.filter(t => !CUSTOM.has(t.slug)).map(t => ({ params: { domain: t.slug } })); }
+const t = TOPICS.find(x => x.slug === Astro.params.domain)!, n = lights().filter(l => (l.topics as string[]).includes(t.id)).length;
+---
+<Base title={t.name} path={`${t.slug}/`} description={`${t.q} ${n} indicators with charts, maps, definitions, uncertainty and downloads.`} crumbs={[[t.name, `${t.slug}/`]]}>
+<DomainHead id={t.id} /><DomainBody id={t.id} />
+</Base>
+<script>import '@/scripts/page';</script>

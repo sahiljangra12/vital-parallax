@@ -1,0 +1,44 @@
+/** Health domains. Each one is a page of its own at /<slug>/ and a filter in the data library. */
+export const TOPICS = [
+  { id: 'life', slug: 'life-expectancy', name: 'Life expectancy', short: 'Life', q: 'How long do people live, and how many of those years are healthy?', lead: 'life-expectancy', map: 'life-expectancy',
+    care: ['Period life expectancy sums up the death rates of one year. It is not a forecast for a baby born that year.', 'Healthy life expectancy comes from WHO and rests on models of time lived in poor health. Its intervals are wide.', 'Life expectancy at birth and at age 60 answer different questions. The second leaves out deaths in childhood.'] },
+  { id: 'mortality', slug: 'mortality', name: 'Mortality', short: 'Mortality', q: 'What do people die from, and at what age?', lead: 'adult-mortality-male', map: 'premature-ncd-mortality',
+    care: ['A crude death rate rises when a population gets older, even if health improves.', 'Age-standardized rates can only be compared when they use the same standard population. WHO and Eurostat use different ones.', 'Cause-of-death shares add up to 100%, so one share can rise only because another falls.'] },
+  { id: 'infrastructure', slug: 'health-systems', name: 'Health systems', short: 'Systems', q: 'How many beds, doctors and nurses does a health system have?', lead: 'physicians', map: 'physicians',
+    care: ['More staff or beds per person does not show better care, or that people can reach it.', 'Countries count practising, active or licensed staff in different ways.', 'National averages hide gaps between cities and rural areas.'] },
+  { id: 'expenditure', slug: 'healthcare-economics', name: 'Healthcare economics', short: 'Economics', q: 'How much is spent on health, and who pays?', lead: 'health-spending-gdp', map: 'health-spending-pc-ppp',
+    care: ['Use purchasing-power values to compare countries. Market-rate dollars move with exchange rates.', 'Current-price series include inflation, so growth over time is overstated.', 'Spending is a flow in one year and leaves out investment in buildings and equipment.'] },
+  { id: 'population', slug: 'population', name: 'Population', short: 'Population', q: 'How many people live where, and how is their age changing?', lead: 'population-growth', map: 'population-growth',
+    care: ['Years between censuses are estimates, and recent years rest partly on projection.', 'Projections show what follows from assumptions. They are not predictions.'] },
+  { id: 'maternal', slug: 'maternal-health', name: 'Maternal health', short: 'Maternal', q: 'How safe are pregnancy and birth, and who gets care?', lead: 'maternal-mortality', map: 'maternal-mortality',
+    care: ['The maternal mortality ratio divides deaths by live births, not by women. It is a ratio, not a rate.', 'Most countries lack complete registers, so the values are modelled and the intervals can be very wide.', 'A national figure says nothing about the risk of one pregnancy.'] },
+  { id: 'child', slug: 'child-health', name: 'Child health', short: 'Child', q: 'How many children survive, and are they protected from disease?', lead: 'under5-mortality', map: 'under5-mortality',
+    care: ['Under-five mortality is the probability of dying before age five, per 1,000 live births. It is not deaths divided by children alive.', 'Vaccination coverage combines clinic records and surveys, which can disagree.'] },
+  { id: 'chronic', slug: 'chronic-disease', name: 'Chronic disease', short: 'Chronic', q: 'How common are diabetes, high blood pressure and their risk factors?', lead: 'hypertension', map: 'hypertension',
+    care: ['Age-standardized prevalence is made for comparison. The crude value shows how many people actually live with a condition.', 'Two sources can differ on diabetes because they use other age ranges, tests and standard populations.', 'These estimates describe populations and cannot tell a person their own risk.'] },
+  { id: 'mental', slug: 'mental-health', name: 'Mental health', short: 'Mental health', q: 'Who gets mental health care, and what do surveys tell us about wellbeing?', lead: 'suicide-rate-std', map: 'psychiatrists',
+    care: ['A survey questionnaire screens for symptoms. It is not a clinical diagnosis.', 'Language, stigma and culture change how people answer, so small gaps between countries may not be real.', 'Low staff numbers often come with low recorded need, because need is only recorded where care exists.'] },
+  { id: 'nutrition', slug: 'nutrition', name: 'Nutrition', short: 'Nutrition', q: 'Who goes hungry, and how do children grow?', lead: 'undernourishment', map: 'stunting',
+    care: ['Undernourishment is modelled from food supply and is not measured person by person.', 'Stunting reflects years of deprivation, wasting reflects recent loss of weight. They should not be added together.'] },
+  { id: 'environment', slug: 'environmental-health', name: 'Environmental health', short: 'Environment', q: 'What air do people breathe, and is their water safe?', lead: 'pm25-exposure', map: 'pm25-exposure',
+    care: ['Fine particle values are outdoor averages for places. They are not measured personal exposure.', 'Attributed deaths come from a risk model. Nobody is registered as having died of air pollution.', 'Area averages cannot explain the illness of one person.'] },
+  { id: 'equity', slug: 'health-equity', name: 'Health equity', short: 'Equity', q: 'How do health and care differ by income, place and schooling?', lead: 'food-insecurity', map: 'gini',
+    care: ['A gap between groups does not show that belonging to a group causes it. Income, housing, schooling, history and policy all matter.', 'Averages for groups say nothing certain about one person in the group.', 'Small gaps can lie within survey error.'] },
+  { id: 'performance', slug: 'healthcare-access', name: 'Healthcare access', short: 'Access', q: 'Can people reach the care they need without financial hardship?', lead: 'uhc-index', map: 'uhc-index',
+    care: ['A clinic nearby does not show that it has free appointments, or that people can afford it.', 'Insurance does not guarantee that care is affordable.', 'The coverage index combines many services, so equal scores can hide different gaps.'] },
+  { id: 'innovation', slug: 'health-innovation', name: 'Research and innovation', short: 'Innovation', q: 'Who invests in research, and who has modern equipment?', lead: 'rd-spending', map: 'researchers',
+    care: ['Research spending and article counts cover all fields of science, not only medicine.', 'Equipment counts come from a WHO survey, and many countries did not answer.'] },
+] as const;
+/** Domains whose page has a design of its own. The rest share one template. */
+export const CUSTOM = new Set(['healthcare-economics', 'population', 'health-equity', 'healthcare-access']);
+export const NAV = [['Observatory', 'observatory/'], ['Countries', 'countries/'], ['Health Systems', 'health-systems/'], ['Population', 'population/'], ['Research', 'research/'], ['Data', 'datasets/'], ['Methods', 'methods/']] as const;
+export const MORE = [['Compare', 'compare/'], ['Cities', 'cities/'], ['Health equity', 'health-equity/'], ['Healthcare economics', 'healthcare-economics/'], ['Environmental health', 'environmental-health/'], ['Chart Studio', 'chart-studio/'], ['Historical forecasts', 'forecast-evaluation/'], ['Evidence library', 'evidence/'], ['Calendar', 'calendar/'], ['Ask a question', 'ask/'], ['About', 'about/']] as const;
+export const DOMAINS = [['Life expectancy', 'life-expectancy/'], ['Mortality', 'mortality/'], ['Maternal health', 'maternal-health/'], ['Child health', 'child-health/'], ['Mental health', 'mental-health/'], ['Nutrition', 'nutrition/'], ['Chronic disease', 'chronic-disease/'], ['Healthcare access', 'healthcare-access/'], ['Insurance', 'insurance/'], ['Aging', 'aging/'], ['Historical trends', 'historical-trends/'], ['Research and innovation', 'health-innovation/']] as const;
+export const DATA = [['Data library', 'datasets/'], ['All indicators', 'indicators/'], ['Regions', 'regions/'], ['Sources and licences', 'sources/'], ['Updates', 'updates/'], ['Corrections', 'corrections/'], ['Statistics workbench', 'workbench/'], ['Saved items', 'workspace/']] as const;
+export const HELP = [['Methods', 'methods/'], ['Calendar', 'calendar/'], ['About', 'about/'], ['Help', 'help/'], ['Accessibility', 'accessibility/'], ['Privacy and ethics', 'privacy/'], ['Brand', 'brand/']] as const;
+export const REPO = 'https://github.com/sahiljangra12/vital-parallax';
+const B = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+export const url = (p = '') => B + p.replace(/^\//, '');
+export const topic = (id: string) => TOPICS.find(t => t.id === id)!;
+export const topicName = (id: string) => TOPICS.find(t => t.id === id)?.name ?? id;
+export const topicUrl = (id: string) => `${topic(id).slug}/`;

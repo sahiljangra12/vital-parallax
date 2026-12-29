@@ -1,0 +1,29 @@
+---
+import Base from '@/layouts/Base.astro';
+---
+<Base title="Observatory" path="observatory/" description="Interactive globe and world map for every indicator: change the year, play time, filter by region, compare change and read the values as a table." crumbs={[['Observatory', 'observatory/']]}>
+<div id="explore">
+  <div class="head" style="margin-bottom:20px"><div><h1 style="font-size:clamp(1.9rem,1.4rem + 1.8vw,2.8rem)">Global health observatory</h1></div><div class="seg" id="ex-view" role="group" aria-label="View"><button data-v="globe">Globe</button><button data-v="map">Map</button><button data-v="table">Table</button></div></div>
+  <div class="work"><div class="side">
+    <label class="f">Indicator<select id="ex-ind"></select></label>
+    <div id="ex-group" hidden><label class="f">Population group<select id="ex-sex"></select></label></div><label class="f">Region or income group<select id="ex-region"></select></label>
+    <label class="f">Highlight a country<select id="ex-country"></select></label>
+    <fieldset><legend>Display</legend><label class="f">Show<select id="ex-pres"><option value="fill">Colours by value</option><option value="symbol">Circles sized by value</option><option value="change">Change between two years</option><option value="region">Regional values</option><option value="interval">Uncertainty, width of the interval</option><option value="coverage">Data coverage, years with a value</option></select></label>
+      <label class="f" id="ex-y0w" hidden>Starting year<select id="ex-y0"></select></label>
+      <div id="ex-mw" style="display:grid;gap:12px"><label class="f">Colour classes<select id="ex-method"></select></label><p class="small muted" id="ex-mwhy"></p><label class="check"><input type="checkbox" id="ex-dyn" />Set colour limits separately for each year</label></div></fieldset>
+    <fieldset><legend>Take it with you</legend><div class="row"><button class="btn sm" id="ex-share">Copy link</button><button class="btn sm" id="ex-csv">CSV</button><button class="btn sm" id="ex-png">PNG map</button></div></fieldset></div>
+  <div id="ex-main"><div class="row" style="justify-content:space-between;align-items:flex-start;flex-wrap:nowrap"><div style="min-width:0"><h2 id="ex-title" style="font-size:1.45rem">&nbsp;</h2><p class="muted small" id="ex-unit" style="margin-top:5px"></p></div><span class="num" id="ex-year" style="font-size:clamp(1.5rem,1rem + 2vw,2.5rem);font-weight:560;letter-spacing:-.03em;line-height:1;white-space:nowrap"></span></div>
+    <div class="note" id="ex-warn" hidden style="margin-top:14px"></div>
+    <div style="position:relative;margin-top:12px"><p class="load" id="ex-busy" style="position:absolute;inset:0;z-index:2;pointer-events:none">Loading data</p><div id="ex-stage" class="stagebox"></div><div id="ex-table" hidden></div>
+      <div id="ex-zoom" class="zoom"><button class="btn sm icon" id="ex-in" aria-label="Zoom in">+</button><button class="btn sm icon" id="ex-out" aria-label="Zoom out">−</button></div></div>
+    <div class="time"><button class="btn sm" id="ex-play" aria-pressed="false">Play</button><span class="num small muted" id="ex-min"></span><input type="range" id="ex-range" aria-label="Year" /><span class="num small muted" id="ex-max"></span></div>
+    <div id="ex-legend" style="min-height:44px"></div><p class="small muted" id="ex-note"></p>
+    <div class="row" style="margin-top:14px"><button class="btn sm" id="ex-reset">Reset view</button><button class="btn sm" id="ex-full">Fullscreen</button></div>
+    <section id="ex-panel" hidden aria-live="polite" class="chart" style="margin-top:22px"><div class="row" style="justify-content:space-between;flex-wrap:nowrap;align-items:flex-start"><div><h3 id="ex-pname" style="font-size:1.4rem"></h3><p class="muted" id="ex-pval"></p></div><button class="btn sm icon" id="ex-close" aria-label="Close country panel">×</button></div><div id="ex-chart" style="margin-top:12px"></div><div class="row" id="ex-links" style="margin-top:12px"></div></section>
+    <dl class="spec" id="ex-meta" style="margin-top:22px"></dl><p class="small muted" id="ex-source" style="margin-top:18px"></p></div></div></div>
+</Base>
+<style is:global>
+.stagebox{aspect-ratio:2.04;min-height:300px;display:grid;place-items:center}.stagebox>canvas{position:absolute;inset:0}.stagebox:has(canvas){aspect-ratio:1.42;max-height:min(74dvh,760px);width:100%}.zoom{position:absolute;right:0;bottom:8px;display:grid;gap:6px}.time{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:12px;align-items:center;margin:14px 0 16px}#ex-main:fullscreen{background:var(--bg);padding:24px 32px;overflow:auto}
+@media(max-width:900px){.stagebox{min-height:0}.stagebox:has(canvas){aspect-ratio:1}}
+</style>
+<script>import '@/scripts/sheet'; import '@/scripts/explore';</script>

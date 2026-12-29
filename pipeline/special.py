@@ -57,7 +57,7 @@ def pyramids(prev):
         data[e] = {"s": ys[0], "f": [[round(c[("FE", y, a)]) for a in AGES] for y in ys], "m": [[round(c[("MA", y, a)]) for a in AGES] for y in ys]}
         need(ys == list(range(ys[0], ys[-1] + 1)), f"gap in years for {e}")
     need(len(data) > 200 and len(held) < 6, f"too few populations, or too many gaps: {held}, {sorted(off)}")
-    return {"release": rel, "last_estimate": last_est, "ages": [a[:2] + ("+" if a.endswith("UP") else "–" + a[2:]) for a in AGES], "data": data,
+    return {"release": rel, "last_estimate": last_est, "ages": [str(int(a[:2])) + ("+" if a.endswith("UP") else "–" + str(int(a[2:]))) for a in AGES], "data": data,
             "checks": [{"name": "Age groups add up to the published total population", "n": n, "detail": f"largest gap {worst:.2%}. Gaps above 1%: {', '.join(sorted(off)) or 'none'}. Held back because the gap is above 10%: {', '.join(held) or 'none'}", "passed": True}], "gaps": sorted(off), "held": held}
 
 
@@ -224,7 +224,7 @@ def baltimore(prev):
     for d, f in (("Primary care", "BCD_HPSA_FCT_DET_PC"), ("Mental health", "BCD_HPSA_FCT_DET_MH")):
         for r in hrsa(f):
             if r["Common State Abbreviation"] == "MD" and r["HPSA Status"] == "Designated":
-                k = hpsa.setdefault(r["HPSA ID"], {"discipline": d, "name": html.unescape(r["HPSA Name"]), "type": r["Designation Type"], "score": r["HPSA Score"], "population_type": r["HPSA Population Type"], "designated": r["HPSA Designation Date"], "updated": r["HPSA Designation Last Update Date"],
+                k = hpsa.setdefault(r["HPSA ID"], {"discipline": d, "name": html.unescape(html.unescape(r["HPSA Name"])), "type": r["Designation Type"], "score": r["HPSA Score"], "population_type": r["HPSA Population Type"], "designated": r["HPSA Designation Date"], "updated": r["HPSA Designation Last Update Date"],
                                                       "shortage_fte": r["HPSA Shortage"], "counties": [], "tracts": []})
                 c = r["Common State County FIPS Code"]
                 if c and c not in k["counties"]:

@@ -1,0 +1,3745 @@
+{
+ "study": "VP-2026-001",
+ "main": {
+  "n": 192,
+  "spearman": 0.8618299776495744,
+  "spearman_ci": [
+   0.8124862838685388,
+   0.8960576186980518
+  ],
+  "per_doubling": [
+   3.0055130501670213,
+   2.722040666443428,
+   3.288985433890615
+  ],
+  "r2": 0.7058678778360732,
+  "per_doubling_gdp_adjusted": [
+   1.2211383376447946,
+   0.24486504305230394,
+   2.1974116322372854
+  ],
+  "gdp_coefficient": [
+   2.348062659895853,
+   1.2128615649190158,
+   3.4832637548726906
+  ],
+  "r2_with_gdp": 0.7517182450203909,
+  "r2_gdp_only": 0.7376157195942916,
+  "n_gdp": 184,
+  "spearman_top_third": 0.7036710585518088,
+  "n_top_third": 64,
+  "spearman_without_ssa": 0.8330648993904408,
+  "n_without_ssa": 144,
+  "countries": {
+   "BRA": {
+    "name": "Brazil",
+    "life": 75.848,
+    "spend": 2070.43822679684,
+    "residual": -0.6588066273237274
+   },
+   "CAN": {
+    "name": "Canada",
+    "life": 81.6263414634146,
+    "spend": 7355.35531519482,
+    "residual": -0.3771243828456079
+   },
+   "CHN": {
+    "name": "China",
+    "life": 77.953,
+    "spend": 1486.88389429767,
+    "residual": 2.8817591370982854
+   },
+   "CRI": {
+    "name": "Costa Rica",
+    "life": 80.799,
+    "spend": 1927.74318453635,
+    "residual": 4.601831221172162
+   },
+   "DEU": {
+    "name": "Germany",
+    "life": 81.0414634146342,
+    "spend": 8306.1829027705,
+    "residual": -1.4891411836009638
+   },
+   "GBR": {
+    "name": "United Kingdom",
+    "life": 81.2380975609756,
+    "spend": 6364.91540808142,
+    "residual": -0.13825688169046657
+   },
+   "IND": {
+    "name": "India",
+    "life": 72.003,
+    "spend": 346.246240799183,
+    "residual": 3.2506149442514953
+   },
+   "JPN": {
+    "name": "Japan",
+    "life": 84.0412195121951,
+    "spend": 5365.0750064152,
+    "residual": 3.405853272324478
+   },
+   "LKA": {
+    "name": "Sri Lanka",
+    "life": 77.483,
+    "spend": 507.058585747743,
+    "residual": 7.076518699251977
+   },
+   "NGA": {
+    "name": "Nigeria",
+    "life": 54.462,
+    "spend": 260.144634681531,
+    "residual": -13.050657643449696
+   },
+   "USA": {
+    "name": "United States",
+    "life": 78.3853658536585,
+    "spend": 13473.1932166645,
+    "residual": -6.242588756089248
+   },
+   "ZAF": {
+    "name": "South Africa",
+    "life": 66.139,
+    "spend": 1353.75252511898,
+    "residual": -8.525510889667927
+   }
+  },
+  "points": [
+   [
+    "AFG",
+    "Afghanistan",
+    329.8,
+    66.03
+   ],
+   [
+    "AGO",
+    "Angola",
+    248.4,
+    64.62
+   ],
+   [
+    "ALB",
+    "Albania",
+    1464.5,
+    79.6
+   ],
+   [
+    "AND",
+    "Andorra",
+    5519.4,
+    84.04
+   ],
+   [
+    "ARE",
+    "United Arab Emirates",
+    3727.1,
+    82.91
+   ],
+   [
+    "ARG",
+    "Argentina",
+    3089.3,
+    77.39
+   ],
+   [
+    "ARM",
+    "Armenia",
+    2032.6,
+    77.47
+   ],
+   [
+    "ATG",
+    "Antigua and Barbuda",
+    1241.4,
+    77.6
+   ],
+   [
+    "AUS",
+    "Australia",
+    7690.8,
+    83.05
+   ],
+   [
+    "AUT",
+    "Austria",
+    7883.8,
+    81.79
+   ],
+   [
+    "AZE",
+    "Azerbaijan",
+    992.8,
+    74.43
+   ],
+   [
+    "BDI",
+    "Burundi",
+    100.1,
+    63.65
+   ],
+   [
+    "BEL",
+    "Belgium",
+    7489.3,
+    82.4
+   ],
+   [
+    "BEN",
+    "Benin",
+    137.8,
+    60.77
+   ],
+   [
+    "BFA",
+    "Burkina Faso",
+    223.9,
+    61.09
+   ],
+   [
+    "BGD",
+    "Bangladesh",
+    198.5,
+    74.67
+   ],
+   [
+    "BGR",
+    "Bulgaria",
+    2969.6,
+    75.76
+   ],
+   [
+    "BHR",
+    "Bahrain",
+    2555.3,
+    81.28
+   ],
+   [
+    "BHS",
+    "Bahamas, The",
+    2315.6,
+    74.55
+   ],
+   [
+    "BIH",
+    "Bosnia and Herzegovina",
+    1989.1,
+    77.85
+   ],
+   [
+    "BLR",
+    "Belarus",
+    2193.5,
+    74.18
+   ],
+   [
+    "BLZ",
+    "Belize",
+    573.3,
+    73.57
+   ],
+   [
+    "BOL",
+    "Bolivia",
+    755.9,
+    68.58
+   ],
+   [
+    "BRA",
+    "Brazil",
+    2070.4,
+    75.85
+   ],
+   [
+    "BRB",
+    "Barbados",
+    1153.1,
+    76.18
+   ],
+   [
+    "BRN",
+    "Brunei Darussalam",
+    1896.1,
+    75.33
+   ],
+   [
+    "BTN",
+    "Bhutan",
+    676.7,
+    72.97
+   ],
+   [
+    "BWA",
+    "Botswana",
+    1309.5,
+    69.16
+   ],
+   [
+    "CAF",
+    "Central African Republic",
+    136.7,
+    57.41
+   ],
+   [
+    "CAN",
+    "Canada",
+    7355.4,
+    81.63
+   ],
+   [
+    "CHE",
+    "Switzerland",
+    10601.9,
+    84.16
+   ],
+   [
+    "CHL",
+    "Chile",
+    3337.4,
+    81.17
+   ],
+   [
+    "CHN",
+    "China",
+    1486.9,
+    77.95
+   ],
+   [
+    "CIV",
+    "Cote d'Ivoire",
+    249.4,
+    61.94
+   ],
+   [
+    "CMR",
+    "Cameroon",
+    246.2,
+    63.7
+   ],
+   [
+    "COD",
+    "Congo, Dem. Rep.",
+    57.8,
+    61.9
+   ],
+   [
+    "COG",
+    "Congo, Rep.",
+    208.9,
+    65.77
+   ],
+   [
+    "COL",
+    "Colombia",
+    1708.7,
+    77.72
+   ],
+   [
+    "COM",
+    "Comoros",
+    249.6,
+    66.78
+   ],
+   [
+    "CPV",
+    "Cabo Verde",
+    616.5,
+    76.06
+   ],
+   [
+    "CRI",
+    "Costa Rica",
+    1927.7,
+    80.8
+   ],
+   [
+    "CUB",
+    "Cuba",
+    2575.4,
+    78.08
+   ],
+   [
+    "CYP",
+    "Cyprus",
+    4537.7,
+    81.65
+   ],
+   [
+    "CZE",
+    "Czechia",
+    4499.6,
+    79.83
+   ],
+   [
+    "DEU",
+    "Germany",
+    8306.2,
+    81.04
+   ],
+   [
+    "DJI",
+    "Djibouti",
+    155.0,
+    65.99
+   ],
+   [
+    "DMA",
+    "Dominica",
+    968.3,
+    71.13
+   ],
+   [
+    "DNK",
+    "Denmark",
+    7097.5,
+    81.75
+   ],
+   [
+    "DOM",
+    "Dominican Republic",
+    1168.8,
+    73.72
+   ],
+   [
+    "DZA",
+    "Algeria",
+    732.0,
+    76.26
+   ],
+   [
+    "ECU",
+    "Ecuador",
+    1238.1,
+    77.39
+   ],
+   [
+    "EGY",
+    "Egypt, Arab Rep.",
+    904.7,
+    71.63
+   ],
+   [
+    "ERI",
+    "Eritrea",
+    86.6,
+    68.62
+   ],
+   [
+    "ESP",
+    "Spain",
+    4934.9,
+    83.93
+   ],
+   [
+    "EST",
+    "Estonia",
+    3506.9,
+    78.79
+   ],
+   [
+    "ETH",
+    "Ethiopia",
+    85.7,
+    67.31
+   ],
+   [
+    "FIN",
+    "Finland",
+    6433.4,
+    81.59
+   ],
+   [
+    "FJI",
+    "Fiji",
+    547.8,
+    67.32
+   ],
+   [
+    "FRA",
+    "France",
+    6719.1,
+    82.83
+   ],
+   [
+    "FSM",
+    "Micronesia, Fed. Sts.",
+    481.8,
+    67.2
+   ],
+   [
+    "GAB",
+    "Gabon",
+    673.0,
+    68.34
+   ],
+   [
+    "GBR",
+    "United Kingdom",
+    6364.9,
+    81.24
+   ],
+   [
+    "GEO",
+    "Georgia",
+    1679.0,
+    74.5
+   ],
+   [
+    "GHA",
+    "Ghana",
+    234.5,
+    65.5
+   ],
+   [
+    "GIN",
+    "Guinea",
+    168.7,
+    60.74
+   ],
+   [
+    "GMB",
+    "Gambia, The",
+    94.1,
+    65.86
+   ],
+   [
+    "GNB",
+    "Guinea-Bissau",
+    247.1,
+    64.08
+   ],
+   [
+    "GNQ",
+    "Equatorial Guinea",
+    609.3,
+    63.71
+   ],
+   [
+    "GRC",
+    "Greece",
+    3453.9,
+    81.74
+   ],
+   [
+    "GRD",
+    "Grenada",
+    880.3,
+    75.2
+   ],
+   [
+    "GTM",
+    "Guatemala",
+    935.4,
+    72.6
+   ],
+   [
+    "GUY",
+    "Guyana",
+    1331.1,
+    70.18
+   ],
+   [
+    "HND",
+    "Honduras",
+    553.5,
+    72.88
+   ],
+   [
+    "HRV",
+    "Croatia",
+    3229.3,
+    78.47
+   ],
+   [
+    "HTI",
+    "Haiti",
+    104.7,
+    64.94
+   ],
+   [
+    "HUN",
+    "Hungary",
+    2875.2,
+    76.57
+   ],
+   [
+    "IDN",
+    "Indonesia",
+    416.6,
+    71.15
+   ],
+   [
+    "IND",
+    "India",
+    346.2,
+    72.0
+   ],
+   [
+    "IRL",
+    "Ireland",
+    8269.1,
+    82.81
+   ],
+   [
+    "IRN",
+    "Iran, Islamic Rep.",
+    1064.1,
+    77.65
+   ],
+   [
+    "IRQ",
+    "Iraq",
+    842.8,
+    72.32
+   ],
+   [
+    "ISL",
+    "Iceland",
+    6618.2,
+    82.46
+   ],
+   [
+    "ISR",
+    "Israel",
+    4033.2,
+    83.2
+   ],
+   [
+    "ITA",
+    "Italy",
+    4866.0,
+    83.35
+   ],
+   [
+    "JAM",
+    "Jamaica",
+    868.6,
+    71.48
+   ],
+   [
+    "JOR",
+    "Jordan",
+    797.8,
+    77.81
+   ],
+   [
+    "JPN",
+    "Japan",
+    5365.1,
+    84.04
+   ],
+   [
+    "KAZ",
+    "Kazakhstan",
+    1460.0,
+    74.4
+   ],
+   [
+    "KEN",
+    "Kenya",
+    274.5,
+    63.65
+   ],
+   [
+    "KGZ",
+    "Kyrgyz Republic",
+    348.6,
+    72.25
+   ],
+   [
+    "KHM",
+    "Cambodia",
+    350.1,
+    70.67
+   ],
+   [
+    "KIR",
+    "Kiribati",
+    400.9,
+    66.47
+   ],
+   [
+    "KNA",
+    "St. Kitts and Nevis",
+    1936.0,
+    72.14
+   ],
+   [
+    "KOR",
+    "Korea, Rep.",
+    4797.6,
+    83.43
+   ],
+   [
+    "KWT",
+    "Kuwait",
+    2566.8,
+    83.19
+   ],
+   [
+    "LAO",
+    "Lao PDR",
+    123.3,
+    68.96
+   ],
+   [
+    "LBN",
+    "Lebanon",
+    643.8,
+    77.82
+   ],
+   [
+    "LBR",
+    "Liberia",
+    233.1,
+    62.16
+   ],
+   [
+    "LBY",
+    "Libya",
+    1055.4,
+    69.34
+   ],
+   [
+    "LCA",
+    "St. Lucia",
+    1228.5,
+    72.7
+   ],
+   [
+    "LIE",
+    "Liechtenstein",
+    9795.2,
+    84.6
+   ],
+   [
+    "LKA",
+    "Sri Lanka",
+    507.1,
+    77.48
+   ],
+   [
+    "LSO",
+    "Lesotho",
+    385.6,
+    57.38
+   ],
+   [
+    "LTU",
+    "Lithuania",
+    3818.7,
+    77.29
+   ],
+   [
+    "LUX",
+    "Luxembourg",
+    8329.1,
+    83.31
+   ],
+   [
+    "LVA",
+    "Latvia",
+    3033.9,
+    75.43
+   ],
+   [
+    "MAR",
+    "Morocco",
+    606.0,
+    75.31
+   ],
+   [
+    "MCO",
+    "Monaco",
+    9797.2,
+    86.37
+   ],
+   [
+    "MDA",
+    "Moldova",
+    1181.2,
+    71.2
+   ],
+   [
+    "MDG",
+    "Madagascar",
+    62.8,
+    63.63
+   ],
+   [
+    "MDV",
+    "Maldives",
+    2287.9,
+    81.04
+   ],
+   [
+    "MEX",
+    "Mexico",
+    1368.0,
+    75.07
+   ],
+   [
+    "MHL",
+    "Marshall Islands",
+    874.1,
+    66.94
+   ],
+   [
+    "MKD",
+    "North Macedonia",
+    1807.6,
+    75.32
+   ],
+   [
+    "MLI",
+    "Mali",
+    103.9,
+    60.44
+   ],
+   [
+    "MLT",
+    "Malta",
+    5706.1,
+    83.36
+   ],
+   [
+    "MMR",
+    "Myanmar",
+    283.2,
+    66.89
+   ],
+   [
+    "MNE",
+    "Montenegro",
+    2908.0,
+    77.59
+   ],
+   [
+    "MNG",
+    "Mongolia",
+    1108.9,
+    72.12
+   ],
+   [
+    "MOZ",
+    "Mozambique",
+    142.6,
+    63.61
+   ],
+   [
+    "MRT",
+    "Mauritania",
+    301.7,
+    68.48
+   ],
+   [
+    "MUS",
+    "Mauritius",
+    1565.9,
+    73.41
+   ],
+   [
+    "MWI",
+    "Malawi",
+    125.3,
+    67.35
+   ],
+   [
+    "MYS",
+    "Malaysia",
+    1441.2,
+    76.66
+   ],
+   [
+    "NAM",
+    "Namibia",
+    1068.4,
+    67.39
+   ],
+   [
+    "NER",
+    "Niger",
+    76.5,
+    61.18
+   ],
+   [
+    "NGA",
+    "Nigeria",
+    260.1,
+    54.46
+   ],
+   [
+    "NIC",
+    "Nicaragua",
+    688.7,
+    74.95
+   ],
+   [
+    "NLD",
+    "Netherlands",
+    7727.0,
+    81.86
+   ],
+   [
+    "NOR",
+    "Norway",
+    9523.3,
+    83.01
+   ],
+   [
+    "NPL",
+    "Nepal",
+    332.2,
+    70.35
+   ],
+   [
+    "NRU",
+    "Naoero",
+    2474.2,
+    62.11
+   ],
+   [
+    "NZL",
+    "New Zealand",
+    5531.3,
+    81.76
+   ],
+   [
+    "OMN",
+    "Oman",
+    1444.4,
+    80.03
+   ],
+   [
+    "PAK",
+    "Pakistan",
+    152.1,
+    67.65
+   ],
+   [
+    "PAN",
+    "Panama",
+    3318.2,
+    79.59
+   ],
+   [
+    "PER",
+    "Peru",
+    956.5,
+    77.74
+   ],
+   [
+    "PHL",
+    "Philippines",
+    560.4,
+    69.83
+   ],
+   [
+    "PLW",
+    "Palau",
+    1856.7,
+    69.27
+   ],
+   [
+    "PNG",
+    "Papua New Guinea",
+    133.0,
+    66.13
+   ],
+   [
+    "POL",
+    "Poland",
+    3331.8,
+    78.26
+   ],
+   [
+    "PRT",
+    "Portugal",
+    4678.8,
+    82.33
+   ],
+   [
+    "PRY",
+    "Paraguay",
+    1469.4,
+    73.84
+   ],
+   [
+    "PSE",
+    "West Bank and Gaza",
+    604.4,
+    65.17
+   ],
+   [
+    "QAT",
+    "Qatar",
+    2900.6,
+    82.37
+   ],
+   [
+    "ROU",
+    "Romania",
+    2614.1,
+    76.4
+   ],
+   [
+    "RUS",
+    "Russian Federation",
+    3203.8,
+    73.25
+   ],
+   [
+    "RWA",
+    "Rwanda",
+    177.0,
+    67.78
+   ],
+   [
+    "SAU",
+    "Saudi Arabia",
+    3475.1,
+    78.73
+   ],
+   [
+    "SDN",
+    "Sudan",
+    28.3,
+    66.33
+   ],
+   [
+    "SEN",
+    "Senegal",
+    205.6,
+    68.68
+   ],
+   [
+    "SGP",
+    "Singapore",
+    6551.3,
+    83.1
+   ],
+   [
+    "SLB",
+    "Solomon Islands",
+    153.4,
+    70.53
+   ],
+   [
+    "SLE",
+    "Sierra Leone",
+    158.9,
+    61.79
+   ],
+   [
+    "SLV",
+    "El Salvador",
+    1175.5,
+    72.1
+   ],
+   [
+    "SMR",
+    "San Marino",
+    5231.1,
+    85.71
+   ],
+   [
+    "SOM",
+    "Somalia, Fed. Rep.",
+    52.1,
+    58.82
+   ],
+   [
+    "SRB",
+    "Serbia",
+    2302.6,
+    76.14
+   ],
+   [
+    "SSD",
+    "South Sudan",
+    158.1,
+    57.62
+   ],
+   [
+    "STP",
+    "Sao Tome and Principe",
+    355.0,
+    69.72
+   ],
+   [
+    "SUR",
+    "Suriname",
+    1142.7,
+    73.63
+   ],
+   [
+    "SVK",
+    "Slovak Republic",
+    3230.2,
+    78.12
+   ],
+   [
+    "SVN",
+    "Slovenia",
+    4948.6,
+    81.93
+   ],
+   [
+    "SWE",
+    "Sweden",
+    7512.1,
+    83.31
+   ],
+   [
+    "SWZ",
+    "Eswatini",
+    922.0,
+    64.12
+   ],
+   [
+    "SYC",
+    "Seychelles",
+    1401.7,
+    75.42
+   ],
+   [
+    "SYR",
+    "Syrian Arab Republic",
+    122.5,
+    72.12
+   ],
+   [
+    "TCD",
+    "Chad",
+    129.9,
+    55.07
+   ],
+   [
+    "TGO",
+    "Togo",
+    185.7,
+    62.74
+   ],
+   [
+    "THA",
+    "Thailand",
+    1066.8,
+    76.41
+   ],
+   [
+    "TJK",
+    "Tajikistan",
+    364.1,
+    71.79
+   ],
+   [
+    "TKM",
+    "Turkmenistan",
+    1263.9,
+    70.07
+   ],
+   [
+    "TLS",
+    "Timor-Leste",
+    461.1,
+    67.69
+   ],
+   [
+    "TON",
+    "Tonga",
+    512.2,
+    72.89
+   ],
+   [
+    "TTO",
+    "Trinidad and Tobago",
+    2243.8,
+    73.49
+   ],
+   [
+    "TUN",
+    "Tunisia",
+    1112.5,
+    76.51
+   ],
+   [
+    "TUR",
+    "Turkiye",
+    1769.2,
+    77.16
+   ],
+   [
+    "TUV",
+    "Tuvalu",
+    1670.9,
+    67.11
+   ],
+   [
+    "TZA",
+    "Tanzania",
+    119.0,
+    67.0
+   ],
+   [
+    "UGA",
+    "Uganda",
+    138.8,
+    68.25
+   ],
+   [
+    "URY",
+    "Uruguay",
+    3135.3,
+    78.14
+   ],
+   [
+    "USA",
+    "United States",
+    13473.2,
+    78.39
+   ],
+   [
+    "UZB",
+    "Uzbekistan",
+    749.0,
+    72.39
+   ],
+   [
+    "VCT",
+    "St. Vincent and the Grenadines",
+    907.6,
+    71.23
+   ],
+   [
+    "VEN",
+    "Venezuela, RB",
+    112.4,
+    72.51
+   ],
+   [
+    "VNM",
+    "Viet Nam",
+    689.6,
+    74.59
+   ],
+   [
+    "VUT",
+    "Vanuatu",
+    141.2,
+    71.48
+   ],
+   [
+    "WSM",
+    "Samoa",
+    474.5,
+    71.7
+   ],
+   [
+    "YEM",
+    "Yemen, Rep.",
+    168.8,
+    69.3
+   ],
+   [
+    "ZAF",
+    "South Africa",
+    1353.8,
+    66.14
+   ],
+   [
+    "ZMB",
+    "Zambia",
+    243.7,
+    66.35
+   ],
+   [
+    "ZWE",
+    "Zimbabwe",
+    103.1,
+    62.77
+   ]
+  ]
+ },
+ "before_covid": {
+  "n": 193,
+  "spearman": 0.8745760108968537,
+  "spearman_ci": [
+   0.8248809037106118,
+   0.908552750073806
+  ],
+  "per_doubling": [
+   3.3775129704500917,
+   3.0162823429813135,
+   3.73874359791887
+  ],
+  "r2": 0.6949171812588886,
+  "per_doubling_gdp_adjusted": [
+   1.6247442866621218,
+   0.43972669636451234,
+   2.8097618769597315
+  ],
+  "gdp_coefficient": [
+   2.3239738831812096,
+   0.8156331184585177,
+   3.8323146479039014
+  ],
+  "r2_with_gdp": 0.7186278372513764,
+  "r2_gdp_only": 0.7008139137872909,
+  "n_gdp": 186,
+  "spearman_top_third": 0.7625,
+  "n_top_third": 64,
+  "spearman_without_ssa": 0.8517556290347976,
+  "n_without_ssa": 145,
+  "countries": {
+   "BRA": {
+    "name": "Brazil",
+    "life": 75.809,
+    "spend": 1545.03321144692,
+    "residual": -0.056982012301403984
+   },
+   "CAN": {
+    "name": "Canada",
+    "life": 82.1585365853659,
+    "spend": 5554.96352468819,
+    "residual": 0.05719416780225117
+   },
+   "CHN": {
+    "name": "China",
+    "life": 77.94,
+    "spend": 917.221598271983,
+    "residual": 4.61490619443191
+   },
+   "CRI": {
+    "name": "Costa Rica",
+    "life": 80.296,
+    "spend": 1685.41120169222,
+    "residual": 4.006265858840905
+   },
+   "DEU": {
+    "name": "Germany",
+    "life": 81.2926829268293,
+    "spend": 6779.50798127688,
+    "residual": -1.7793673099620833
+   },
+   "GBR": {
+    "name": "United Kingdom",
+    "life": 81.3691219512195,
+    "spend": 4983.83652854371,
+    "residual": -0.20356980481854237
+   },
+   "IND": {
+    "name": "India",
+    "life": 70.746,
+    "spend": 211.166615797198,
+    "residual": 4.577479775499555
+   },
+   "JPN": {
+    "name": "Japan",
+    "life": 84.3563414634146,
+    "spend": 4679.33218824469,
+    "residual": 3.090848353969818
+   },
+   "LKA": {
+    "name": "Sri Lanka",
+    "life": 76.698,
+    "spend": 508.187128619671,
+    "residual": 6.250244930648776
+   },
+   "NGA": {
+    "name": "Nigeria",
+    "life": 53.009,
+    "spend": 160.09311654049,
+    "residual": -11.810303453432567
+   },
+   "USA": {
+    "name": "United States",
+    "life": 78.7878048780488,
+    "spend": 10550.2206945449,
+    "residual": -6.439168543963191
+   },
+   "ZAF": {
+    "name": "South Africa",
+    "life": 66.071,
+    "spend": 1101.85879152286,
+    "residual": -8.147773994081163
+   }
+  },
+  "points": [
+   [
+    "AFG",
+    "Afghanistan",
+    383.2,
+    62.94
+   ],
+   [
+    "AGO",
+    "Angola",
+    188.9,
+    63.05
+   ],
+   [
+    "ALB",
+    "Albania",
+    992.4,
+    79.47
+   ],
+   [
+    "AND",
+    "Andorra",
+    4091.2,
+    84.1
+   ],
+   [
+    "ARE",
+    "United Arab Emirates",
+    3409.7,
+    82.6
+   ],
+   [
+    "ARG",
+    "Argentina",
+    2379.7,
+    76.85
+   ],
+   [
+    "ARM",
+    "Armenia",
+    1738.6,
+    76.22
+   ],
+   [
+    "ATG",
+    "Antigua and Barbuda",
+    1135.5,
+    77.17
+   ],
+   [
+    "AUS",
+    "Australia",
+    5464.6,
+    82.9
+   ],
+   [
+    "AUT",
+    "Austria",
+    6428.2,
+    81.9
+   ],
+   [
+    "AZE",
+    "Azerbaijan",
+    691.4,
+    73.29
+   ],
+   [
+    "BDI",
+    "Burundi",
+    70.5,
+    62.18
+   ],
+   [
+    "BEL",
+    "Belgium",
+    6176.0,
+    82.0
+   ],
+   [
+    "BEN",
+    "Benin",
+    94.5,
+    59.89
+   ],
+   [
+    "BFA",
+    "Burkina Faso",
+    119.9,
+    60.18
+   ],
+   [
+    "BGD",
+    "Bangladesh",
+    128.6,
+    72.62
+   ],
+   [
+    "BGR",
+    "Bulgaria",
+    1895.1,
+    75.11
+   ],
+   [
+    "BHR",
+    "Bahrain",
+    2139.1,
+    80.47
+   ],
+   [
+    "BHS",
+    "Bahamas, The",
+    2019.9,
+    71.41
+   ],
+   [
+    "BIH",
+    "Bosnia and Herzegovina",
+    1466.5,
+    77.39
+   ],
+   [
+    "BLR",
+    "Belarus",
+    1305.0,
+    74.23
+   ],
+   [
+    "BLZ",
+    "Belize",
+    507.2,
+    72.58
+   ],
+   [
+    "BOL",
+    "Bolivia",
+    631.9,
+    67.82
+   ],
+   [
+    "BRA",
+    "Brazil",
+    1545.0,
+    75.81
+   ],
+   [
+    "BRB",
+    "Barbados",
+    1064.6,
+    76.5
+   ],
+   [
+    "BRN",
+    "Brunei Darussalam",
+    1547.3,
+    75.05
+   ],
+   [
+    "BTN",
+    "Bhutan",
+    417.6,
+    72.0
+   ],
+   [
+    "BWA",
+    "Botswana",
+    975.3,
+    67.17
+   ],
+   [
+    "CAF",
+    "Central African Republic",
+    78.4,
+    31.53
+   ],
+   [
+    "CAN",
+    "Canada",
+    5555.0,
+    82.16
+   ],
+   [
+    "CHE",
+    "Switzerland",
+    8422.4,
+    83.9
+   ],
+   [
+    "CHL",
+    "Chile",
+    2384.4,
+    80.32
+   ],
+   [
+    "CHN",
+    "China",
+    917.2,
+    77.94
+   ],
+   [
+    "CIV",
+    "Cote d'Ivoire",
+    175.9,
+    60.27
+   ],
+   [
+    "CMR",
+    "Cameroon",
+    154.9,
+    61.7
+   ],
+   [
+    "COD",
+    "Congo, Dem. Rep.",
+    40.3,
+    60.24
+   ],
+   [
+    "COG",
+    "Congo, Rep.",
+    134.3,
+    63.15
+   ],
+   [
+    "COL",
+    "Colombia",
+    1267.7,
+    76.79
+   ],
+   [
+    "COM",
+    "Comoros",
+    170.6,
+    65.66
+   ],
+   [
+    "CPV",
+    "Cabo Verde",
+    416.9,
+    75.45
+   ],
+   [
+    "CRI",
+    "Costa Rica",
+    1685.4,
+    80.3
+   ],
+   [
+    "CUB",
+    "Cuba",
+    2829.3,
+    77.41
+   ],
+   [
+    "CYP",
+    "Cyprus",
+    3128.2,
+    81.45
+   ],
+   [
+    "CZE",
+    "Czechia",
+    3422.4,
+    79.23
+   ],
+   [
+    "DEU",
+    "Germany",
+    6779.5,
+    81.29
+   ],
+   [
+    "DJI",
+    "Djibouti",
+    130.3,
+    64.38
+   ],
+   [
+    "DMA",
+    "Dominica",
+    786.0,
+    71.31
+   ],
+   [
+    "DNK",
+    "Denmark",
+    6171.2,
+    81.45
+   ],
+   [
+    "DOM",
+    "Dominican Republic",
+    863.4,
+    73.11
+   ],
+   [
+    "DZA",
+    "Algeria",
+    752.6,
+    75.68
+   ],
+   [
+    "ECU",
+    "Ecuador",
+    979.5,
+    77.29
+   ],
+   [
+    "EGY",
+    "Egypt, Arab Rep.",
+    614.7,
+    71.21
+   ],
+   [
+    "ERI",
+    "Eritrea",
+    91.4,
+    67.31
+   ],
+   [
+    "ESP",
+    "Spain",
+    4076.0,
+    83.83
+   ],
+   [
+    "EST",
+    "Estonia",
+    2702.3,
+    78.65
+   ],
+   [
+    "ETH",
+    "Ethiopia",
+    72.7,
+    65.74
+   ],
+   [
+    "FIN",
+    "Finland",
+    4821.3,
+    81.98
+   ],
+   [
+    "FJI",
+    "Fiji",
+    566.1,
+    67.01
+   ],
+   [
+    "FRA",
+    "France",
+    5719.3,
+    82.83
+   ],
+   [
+    "FSM",
+    "Micronesia, Fed. Sts.",
+    391.6,
+    66.2
+   ],
+   [
+    "GAB",
+    "Gabon",
+    441.5,
+    67.34
+   ],
+   [
+    "GBR",
+    "United Kingdom",
+    4983.8,
+    81.37
+   ],
+   [
+    "GEO",
+    "Georgia",
+    1201.7,
+    74.17
+   ],
+   [
+    "GHA",
+    "Ghana",
+    195.4,
+    64.45
+   ],
+   [
+    "GIN",
+    "Guinea",
+    127.0,
+    59.38
+   ],
+   [
+    "GMB",
+    "Gambia, The",
+    76.2,
+    64.43
+   ],
+   [
+    "GNB",
+    "Guinea-Bissau",
+    149.6,
+    62.16
+   ],
+   [
+    "GNQ",
+    "Equatorial Guinea",
+    539.5,
+    62.3
+   ],
+   [
+    "GRC",
+    "Greece",
+    2590.8,
+    81.64
+   ],
+   [
+    "GRD",
+    "Grenada",
+    811.0,
+    74.97
+   ],
+   [
+    "GTM",
+    "Guatemala",
+    664.1,
+    71.64
+   ],
+   [
+    "GUY",
+    "Guyana",
+    649.2,
+    69.07
+   ],
+   [
+    "HND",
+    "Honduras",
+    424.8,
+    72.12
+   ],
+   [
+    "HRV",
+    "Croatia",
+    2223.3,
+    78.22
+   ],
+   [
+    "HTI",
+    "Haiti",
+    124.7,
+    64.33
+   ],
+   [
+    "HUN",
+    "Hungary",
+    2224.3,
+    76.32
+   ],
+   [
+    "IDN",
+    "Indonesia",
+    345.0,
+    70.35
+   ],
+   [
+    "IND",
+    "India",
+    211.2,
+    70.75
+   ],
+   [
+    "IRL",
+    "Ireland",
+    6135.2,
+    82.7
+   ],
+   [
+    "IRN",
+    "Iran, Islamic Rep.",
+    832.2,
+    76.86
+   ],
+   [
+    "IRQ",
+    "Iraq",
+    522.0,
+    71.25
+   ],
+   [
+    "ISL",
+    "Iceland",
+    5227.3,
+    83.16
+   ],
+   [
+    "ISR",
+    "Israel",
+    3114.7,
+    82.8
+   ],
+   [
+    "ITA",
+    "Italy",
+    4014.2,
+    83.5
+   ],
+   [
+    "JAM",
+    "Jamaica",
+    702.8,
+    71.53
+   ],
+   [
+    "JOR",
+    "Jordan",
+    666.9,
+    76.86
+   ],
+   [
+    "JPN",
+    "Japan",
+    4679.3,
+    84.36
+   ],
+   [
+    "KAZ",
+    "Kazakhstan",
+    799.7,
+    73.66
+   ],
+   [
+    "KEN",
+    "Kenya",
+    204.8,
+    62.94
+   ],
+   [
+    "KGZ",
+    "Kyrgyz Republic",
+    229.0,
+    71.6
+   ],
+   [
+    "KHM",
+    "Cambodia",
+    311.3,
+    70.13
+   ],
+   [
+    "KIR",
+    "Kiribati",
+    280.8,
+    65.87
+   ],
+   [
+    "KNA",
+    "St. Kitts and Nevis",
+    1685.2,
+    71.54
+   ],
+   [
+    "KOR",
+    "Korea, Rep.",
+    3578.4,
+    83.23
+   ],
+   [
+    "KWT",
+    "Kuwait",
+    2627.5,
+    81.97
+   ],
+   [
+    "LAO",
+    "Lao PDR",
+    202.1,
+    67.91
+   ],
+   [
+    "LBN",
+    "Lebanon",
+    1887.4,
+    78.21
+   ],
+   [
+    "LBR",
+    "Liberia",
+    148.0,
+    61.23
+   ],
+   [
+    "LBY",
+    "Libya",
+    898.4,
+    72.94
+   ],
+   [
+    "LCA",
+    "St. Lucia",
+    802.8,
+    72.25
+   ],
+   [
+    "LIE",
+    "Liechtenstein",
+    8282.4,
+    84.16
+   ],
+   [
+    "LKA",
+    "Sri Lanka",
+    508.2,
+    76.7
+   ],
+   [
+    "LSO",
+    "Lesotho",
+    560.0,
+    55.25
+   ],
+   [
+    "LTU",
+    "Lithuania",
+    2815.9,
+    76.28
+   ],
+   [
+    "LUX",
+    "Luxembourg",
+    6700.7,
+    82.64
+   ],
+   [
+    "LVA",
+    "Latvia",
+    2202.7,
+    75.39
+   ],
+   [
+    "MAR",
+    "Morocco",
+    410.0,
+    74.25
+   ],
+   [
+    "MCO",
+    "Monaco",
+    8562.6,
+    86.15
+   ],
+   [
+    "MDA",
+    "Moldova",
+    864.7,
+    70.18
+   ],
+   [
+    "MDG",
+    "Madagascar",
+    50.0,
+    63.5
+   ],
+   [
+    "MDV",
+    "Maldives",
+    1731.3,
+    79.71
+   ],
+   [
+    "MEX",
+    "Mexico",
+    1111.4,
+    74.53
+   ],
+   [
+    "MHL",
+    "Marshall Islands",
+    785.8,
+    66.05
+   ],
+   [
+    "MKD",
+    "North Macedonia",
+    1412.9,
+    76.6
+   ],
+   [
+    "MLI",
+    "Mali",
+    91.1,
+    59.22
+   ],
+   [
+    "MLT",
+    "Malta",
+    4671.7,
+    82.66
+   ],
+   [
+    "MMR",
+    "Myanmar",
+    232.6,
+    66.46
+   ],
+   [
+    "MNE",
+    "Montenegro",
+    2045.1,
+    76.68
+   ],
+   [
+    "MNG",
+    "Mongolia",
+    618.3,
+    71.05
+   ],
+   [
+    "MOZ",
+    "Mozambique",
+    109.7,
+    61.31
+   ],
+   [
+    "MRT",
+    "Mauritania",
+    173.5,
+    67.64
+   ],
+   [
+    "MUS",
+    "Mauritius",
+    1346.8,
+    74.24
+   ],
+   [
+    "MWI",
+    "Malawi",
+    92.1,
+    65.0
+   ],
+   [
+    "MYS",
+    "Malaysia",
+    1111.0,
+    75.9
+   ],
+   [
+    "NAM",
+    "Namibia",
+    851.2,
+    63.55
+   ],
+   [
+    "NER",
+    "Niger",
+    80.6,
+    60.03
+   ],
+   [
+    "NGA",
+    "Nigeria",
+    160.1,
+    53.01
+   ],
+   [
+    "NIC",
+    "Nicaragua",
+    508.4,
+    73.76
+   ],
+   [
+    "NLD",
+    "Netherlands",
+    6217.2,
+    82.11
+   ],
+   [
+    "NOR",
+    "Norway",
+    7432.1,
+    82.96
+   ],
+   [
+    "NPL",
+    "Nepal",
+    189.4,
+    69.3
+   ],
+   [
+    "NRU",
+    "Naoero",
+    1232.9,
+    61.39
+   ],
+   [
+    "NZL",
+    "New Zealand",
+    3887.6,
+    82.06
+   ],
+   [
+    "OMN",
+    "Oman",
+    1417.9,
+    79.95
+   ],
+   [
+    "PAK",
+    "Pakistan",
+    143.4,
+    66.73
+   ],
+   [
+    "PAN",
+    "Panama",
+    2702.0,
+    78.51
+   ],
+   [
+    "PER",
+    "Peru",
+    709.3,
+    76.28
+   ],
+   [
+    "PHL",
+    "Philippines",
+    371.8,
+    69.68
+   ],
+   [
+    "PLW",
+    "Palau",
+    2219.5,
+    68.98
+   ],
+   [
+    "PNG",
+    "Papua New Guinea",
+    94.4,
+    65.33
+   ],
+   [
+    "POL",
+    "Poland",
+    2292.1,
+    77.9
+   ],
+   [
+    "PRT",
+    "Portugal",
+    3584.1,
+    81.68
+   ],
+   [
+    "PRY",
+    "Paraguay",
+    1013.2,
+    73.67
+   ],
+   [
+    "PSE",
+    "West Bank and Gaza",
+    565.0,
+    75.81
+   ],
+   [
+    "QAT",
+    "Qatar",
+    3228.7,
+    82.94
+   ],
+   [
+    "ROU",
+    "Romania",
+    1912.9,
+    75.61
+   ],
+   [
+    "RUS",
+    "Russian Federation",
+    1759.4,
+    73.08
+   ],
+   [
+    "RWA",
+    "Rwanda",
+    114.8,
+    66.69
+   ],
+   [
+    "SAU",
+    "Saudi Arabia",
+    3030.8,
+    78.31
+   ],
+   [
+    "SDN",
+    "Sudan",
+    185.4,
+    65.8
+   ],
+   [
+    "SEN",
+    "Senegal",
+    164.0,
+    67.67
+   ],
+   [
+    "SGP",
+    "Singapore",
+    4670.5,
+    83.6
+   ],
+   [
+    "SLB",
+    "Solomon Islands",
+    111.5,
+    69.98
+   ],
+   [
+    "SLE",
+    "Sierra Leone",
+    154.3,
+    59.59
+   ],
+   [
+    "SLV",
+    "El Salvador",
+    859.4,
+    71.72
+   ],
+   [
+    "SMR",
+    "San Marino",
+    4686.1,
+    85.26
+   ],
+   [
+    "SOM",
+    "Somalia, Fed. Rep.",
+    36.1,
+    57.25
+   ],
+   [
+    "SRB",
+    "Serbia",
+    1701.7,
+    75.94
+   ],
+   [
+    "SSD",
+    "South Sudan",
+    67.8,
+    58.13
+   ],
+   [
+    "STP",
+    "Sao Tome and Principe",
+    255.2,
+    68.04
+   ],
+   [
+    "SUR",
+    "Suriname",
+    1657.5,
+    71.77
+   ],
+   [
+    "SVK",
+    "Slovak Republic",
+    2350.4,
+    77.67
+   ],
+   [
+    "SVN",
+    "Slovenia",
+    3642.6,
+    81.53
+   ],
+   [
+    "SWE",
+    "Sweden",
+    6267.4,
+    83.11
+   ],
+   [
+    "SWZ",
+    "Eswatini",
+    756.4,
+    59.85
+   ],
+   [
+    "SYC",
+    "Seychelles",
+    1207.5,
+    74.05
+   ],
+   [
+    "SYR",
+    "Syrian Arab Republic",
+    147.9,
+    70.97
+   ],
+   [
+    "TCD",
+    "Chad",
+    79.6,
+    52.99
+   ],
+   [
+    "TGO",
+    "Togo",
+    130.9,
+    61.06
+   ],
+   [
+    "THA",
+    "Thailand",
+    756.8,
+    77.2
+   ],
+   [
+    "TJK",
+    "Tajikistan",
+    240.4,
+    70.96
+   ],
+   [
+    "TKM",
+    "Turkmenistan",
+    1007.8,
+    69.41
+   ],
+   [
+    "TLS",
+    "Timor-Leste",
+    227.5,
+    66.5
+   ],
+   [
+    "TON",
+    "Tonga",
+    330.6,
+    72.29
+   ],
+   [
+    "TTO",
+    "Trinidad and Tobago",
+    1868.7,
+    72.84
+   ],
+   [
+    "TUN",
+    "Tunisia",
+    752.8,
+    75.6
+   ],
+   [
+    "TUR",
+    "Turkiye",
+    1200.4,
+    77.74
+   ],
+   [
+    "TUV",
+    "Tuvalu",
+    1159.9,
+    66.11
+   ],
+   [
+    "TZA",
+    "Tanzania",
+    112.1,
+    66.01
+   ],
+   [
+    "UGA",
+    "Uganda",
+    98.2,
+    66.35
+   ],
+   [
+    "UKR",
+    "Ukraine",
+    953.7,
+    73.92
+   ],
+   [
+    "URY",
+    "Uruguay",
+    2382.5,
+    77.5
+   ],
+   [
+    "USA",
+    "United States",
+    10550.2,
+    78.79
+   ],
+   [
+    "UZB",
+    "Uzbekistan",
+    413.1,
+    72.09
+   ],
+   [
+    "VCT",
+    "St. Vincent and the Grenadines",
+    653.0,
+    70.99
+   ],
+   [
+    "VEN",
+    "Venezuela, RB",
+    79.0,
+    72.77
+   ],
+   [
+    "VNM",
+    "Viet Nam",
+    548.6,
+    74.21
+   ],
+   [
+    "VUT",
+    "Vanuatu",
+    115.9,
+    70.78
+   ],
+   [
+    "WSM",
+    "Samoa",
+    374.9,
+    70.27
+   ],
+   [
+    "YEM",
+    "Yemen, Rep.",
+    202.3,
+    66.57
+   ],
+   [
+    "ZAF",
+    "South Africa",
+    1101.9,
+    66.07
+   ],
+   [
+    "ZMB",
+    "Zambia",
+    227.0,
+    62.91
+   ],
+   [
+    "ZWE",
+    "Zimbabwe",
+    90.0,
+    61.06
+   ]
+  ]
+ },
+ "first_year": {
+  "n": 184,
+  "spearman": 0.855813245657689,
+  "spearman_ci": [
+   0.7966984183635278,
+   0.898076151444304
+  ],
+  "per_doubling": [
+   3.861964560984741,
+   3.500607679036476,
+   4.223321442933006
+  ],
+  "r2": 0.6717935399330353,
+  "per_doubling_gdp_adjusted": [
+   1.954070391390439,
+   0.3917299392365565,
+   3.516410843544321
+  ],
+  "gdp_coefficient": [
+   2.3582295510345697,
+   0.5377056485223835,
+   4.178753453546756
+  ],
+  "r2_with_gdp": 0.6832123110551211,
+  "r2_gdp_only": 0.6644671469726807,
+  "n_gdp": 179,
+  "spearman_top_third": 0.7650978318350079,
+  "n_top_third": 61,
+  "spearman_without_ssa": 0.8287054828187138,
+  "n_without_ssa": 139,
+  "countries": {
+   "BRA": {
+    "name": "Brazil",
+    "life": 69.584,
+    "spend": 757.760616421204,
+    "residual": -2.7732197047561584
+   },
+   "CAN": {
+    "name": "Canada",
+    "life": 79.1668292682927,
+    "spend": 2405.67150004447,
+    "residual": 0.37316060680126384
+   },
+   "CHN": {
+    "name": "China",
+    "life": 72.288,
+    "spend": 130.187399053032,
+    "residual": 9.744620592126772
+   },
+   "CRI": {
+    "name": "Costa Rica",
+    "life": 77.317,
+    "spend": 532.125835665827,
+    "residual": 6.929284548481704
+   },
+   "DEU": {
+    "name": "Germany",
+    "life": 77.9268292682927,
+    "spend": 2682.23159519481,
+    "residual": -1.4731452690228224
+   },
+   "GBR": {
+    "name": "United Kingdom",
+    "life": 77.7414634146342,
+    "spend": 1895.92439875247,
+    "residual": 0.2745271674887846
+   },
+   "IND": {
+    "name": "India",
+    "life": 62.749,
+    "spend": 85.8442199233361,
+    "residual": 2.5258769775782994
+   },
+   "JPN": {
+    "name": "Japan",
+    "life": 81.0760975609756,
+    "spend": 1916.74745453322,
+    "residual": 3.5483012825561673
+   },
+   "LKA": {
+    "name": "Sri Lanka",
+    "life": 71.179,
+    "spend": 171.676784196821,
+    "residual": 7.094290678845226
+   },
+   "NGA": {
+    "name": "Nigeria",
+    "life": 47.143,
+    "spend": 74.8140645481625,
+    "residual": -12.313864898810607
+   },
+   "USA": {
+    "name": "United States",
+    "life": 76.6365853658537,
+    "spend": 4548.55482518934,
+    "residual": -5.706107422363004
+   },
+   "ZAF": {
+    "name": "South Africa",
+    "life": 58.368,
+    "spend": 593.920856614931,
+    "residual": -12.631849369316349
+   }
+  },
+  "points": [
+   [
+    "AGO",
+    "Angola",
+    63.4,
+    46.5
+   ],
+   [
+    "ALB",
+    "Albania",
+    223.9,
+    74.83
+   ],
+   [
+    "AND",
+    "Andorra",
+    1919.3,
+    81.86
+   ],
+   [
+    "ARE",
+    "United Arab Emirates",
+    2158.8,
+    76.35
+   ],
+   [
+    "ARG",
+    "Argentina",
+    1056.9,
+    73.91
+   ],
+   [
+    "ARM",
+    "Armenia",
+    109.4,
+    72.88
+   ],
+   [
+    "ATG",
+    "Antigua and Barbuda",
+    831.9,
+    74.82
+   ],
+   [
+    "AUS",
+    "Australia",
+    2138.5,
+    79.23
+   ],
+   [
+    "AUT",
+    "Austria",
+    2746.3,
+    78.13
+   ],
+   [
+    "AZE",
+    "Azerbaijan",
+    98.2,
+    65.38
+   ],
+   [
+    "BDI",
+    "Burundi",
+    21.9,
+    47.62
+   ],
+   [
+    "BEL",
+    "Belgium",
+    2225.5,
+    77.72
+   ],
+   [
+    "BEN",
+    "Benin",
+    49.5,
+    56.59
+   ],
+   [
+    "BFA",
+    "Burkina Faso",
+    36.0,
+    50.81
+   ],
+   [
+    "BGD",
+    "Bangladesh",
+    27.3,
+    62.05
+   ],
+   [
+    "BGR",
+    "Bulgaria",
+    373.5,
+    71.66
+   ],
+   [
+    "BHR",
+    "Bahrain",
+    1451.2,
+    74.67
+   ],
+   [
+    "BHS",
+    "Bahamas, The",
+    969.6,
+    72.48
+   ],
+   [
+    "BIH",
+    "Bosnia and Herzegovina",
+    378.3,
+    75.29
+   ],
+   [
+    "BLR",
+    "Belarus",
+    316.6,
+    68.91
+   ],
+   [
+    "BLZ",
+    "Belize",
+    222.0,
+    68.91
+   ],
+   [
+    "BOL",
+    "Bolivia",
+    147.6,
+    62.06
+   ],
+   [
+    "BRA",
+    "Brazil",
+    757.8,
+    69.58
+   ],
+   [
+    "BRB",
+    "Barbados",
+    803.8,
+    74.58
+   ],
+   [
+    "BRN",
+    "Brunei Darussalam",
+    1884.5,
+    74.02
+   ],
+   [
+    "BTN",
+    "Bhutan",
+    123.4,
+    61.84
+   ],
+   [
+    "BWA",
+    "Botswana",
+    574.9,
+    52.26
+   ],
+   [
+    "CAF",
+    "Central African Republic",
+    26.5,
+    46.61
+   ],
+   [
+    "CAN",
+    "Canada",
+    2405.7,
+    79.17
+   ],
+   [
+    "CHE",
+    "Switzerland",
+    3352.0,
+    79.68
+   ],
+   [
+    "CHL",
+    "Chile",
+    656.3,
+    77.13
+   ],
+   [
+    "CHN",
+    "China",
+    130.2,
+    72.29
+   ],
+   [
+    "CIV",
+    "Cote d'Ivoire",
+    98.5,
+    51.39
+   ],
+   [
+    "CMR",
+    "Cameroon",
+    90.6,
+    53.34
+   ],
+   [
+    "COD",
+    "Congo, Dem. Rep.",
+    6.1,
+    51.89
+   ],
+   [
+    "COG",
+    "Congo, Rep.",
+    56.9,
+    55.37
+   ],
+   [
+    "COL",
+    "Colombia",
+    378.4,
+    70.91
+   ],
+   [
+    "COM",
+    "Comoros",
+    132.3,
+    58.94
+   ],
+   [
+    "CPV",
+    "Cabo Verde",
+    129.4,
+    68.12
+   ],
+   [
+    "CRI",
+    "Costa Rica",
+    532.1,
+    77.32
+   ],
+   [
+    "CUB",
+    "Cuba",
+    548.8,
+    75.92
+   ],
+   [
+    "CYP",
+    "Cyprus",
+    1135.9,
+    77.9
+   ],
+   [
+    "CZE",
+    "Czechia",
+    923.6,
+    74.97
+   ],
+   [
+    "DEU",
+    "Germany",
+    2682.2,
+    77.93
+   ],
+   [
+    "DJI",
+    "Djibouti",
+    75.0,
+    56.73
+   ],
+   [
+    "DMA",
+    "Dominica",
+    352.2,
+    71.72
+   ],
+   [
+    "DNK",
+    "Denmark",
+    2322.8,
+    76.59
+   ],
+   [
+    "DOM",
+    "Dominican Republic",
+    319.7,
+    70.36
+   ],
+   [
+    "DZA",
+    "Algeria",
+    295.3,
+    70.58
+   ],
+   [
+    "ECU",
+    "Ecuador",
+    204.7,
+    72.09
+   ],
+   [
+    "EGY",
+    "Egypt, Arab Rep.",
+    282.2,
+    67.33
+   ],
+   [
+    "ERI",
+    "Eritrea",
+    75.5,
+    56.28
+   ],
+   [
+    "ESP",
+    "Spain",
+    1471.3,
+    78.97
+   ],
+   [
+    "EST",
+    "Estonia",
+    485.7,
+    70.42
+   ],
+   [
+    "ETH",
+    "Ethiopia",
+    20.7,
+    50.88
+   ],
+   [
+    "FIN",
+    "Finland",
+    1900.0,
+    77.47
+   ],
+   [
+    "FJI",
+    "Fiji",
+    209.3,
+    66.19
+   ],
+   [
+    "FRA",
+    "France",
+    2516.1,
+    79.06
+   ],
+   [
+    "FSM",
+    "Micronesia, Fed. Sts.",
+    161.8,
+    64.32
+   ],
+   [
+    "GAB",
+    "Gabon",
+    387.1,
+    61.81
+   ],
+   [
+    "GBR",
+    "United Kingdom",
+    1895.9,
+    77.74
+   ],
+   [
+    "GEO",
+    "Georgia",
+    217.0,
+    70.09
+   ],
+   [
+    "GHA",
+    "Ghana",
+    43.7,
+    58.14
+   ],
+   [
+    "GIN",
+    "Guinea",
+    52.4,
+    52.42
+   ],
+   [
+    "GMB",
+    "Gambia, The",
+    323.2,
+    56.9
+   ],
+   [
+    "GNB",
+    "Guinea-Bissau",
+    42.5,
+    50.56
+   ],
+   [
+    "GNQ",
+    "Equatorial Guinea",
+    89.7,
+    53.4
+   ],
+   [
+    "GRC",
+    "Greece",
+    1417.8,
+    77.89
+   ],
+   [
+    "GRD",
+    "Grenada",
+    391.5,
+    72.95
+   ],
+   [
+    "GTM",
+    "Guatemala",
+    272.5,
+    67.1
+   ],
+   [
+    "GUY",
+    "Guyana",
+    157.0,
+    64.08
+   ],
+   [
+    "HND",
+    "Honduras",
+    162.2,
+    68.3
+   ],
+   [
+    "HRV",
+    "Croatia",
+    843.4,
+    72.81
+   ],
+   [
+    "HTI",
+    "Haiti",
+    89.0,
+    58.17
+   ],
+   [
+    "HUN",
+    "Hungary",
+    802.7,
+    71.25
+   ],
+   [
+    "IDN",
+    "Indonesia",
+    93.5,
+    66.29
+   ],
+   [
+    "IND",
+    "India",
+    85.8,
+    62.75
+   ],
+   [
+    "IRL",
+    "Ireland",
+    1795.1,
+    76.54
+   ],
+   [
+    "IRN",
+    "Iran, Islamic Rep.",
+    481.9,
+    70.17
+   ],
+   [
+    "ISL",
+    "Iceland",
+    2649.7,
+    79.65
+   ],
+   [
+    "ISR",
+    "Israel",
+    1749.7,
+    78.95
+   ],
+   [
+    "ITA",
+    "Italy",
+    2049.4,
+    79.78
+   ],
+   [
+    "JAM",
+    "Jamaica",
+    386.4,
+    71.28
+   ],
+   [
+    "JOR",
+    "Jordan",
+    543.5,
+    71.93
+   ],
+   [
+    "JPN",
+    "Japan",
+    1916.7,
+    81.08
+   ],
+   [
+    "KAZ",
+    "Kazakhstan",
+    308.6,
+    63.79
+   ],
+   [
+    "KEN",
+    "Kenya",
+    75.5,
+    56.08
+   ],
+   [
+    "KGZ",
+    "Kyrgyz Republic",
+    80.1,
+    68.56
+   ],
+   [
+    "KHM",
+    "Cambodia",
+    81.4,
+    59.49
+   ],
+   [
+    "KIR",
+    "Kiribati",
+    127.1,
+    64.67
+   ],
+   [
+    "KNA",
+    "St. Kitts and Nevis",
+    736.2,
+    69.25
+   ],
+   [
+    "KOR",
+    "Korea, Rep.",
+    718.4,
+    75.91
+   ],
+   [
+    "KWT",
+    "Kuwait",
+    1293.6,
+    76.23
+   ],
+   [
+    "LAO",
+    "Lao PDR",
+    79.5,
+    58.32
+   ],
+   [
+    "LBN",
+    "Lebanon",
+    847.6,
+    73.89
+   ],
+   [
+    "LBR",
+    "Liberia",
+    33.6,
+    51.85
+   ],
+   [
+    "LBY",
+    "Libya",
+    706.2,
+    70.54
+   ],
+   [
+    "LCA",
+    "St. Lucia",
+    452.8,
+    70.78
+   ],
+   [
+    "LKA",
+    "Sri Lanka",
+    171.7,
+    71.18
+   ],
+   [
+    "LSO",
+    "Lesotho",
+    68.2,
+    48.78
+   ],
+   [
+    "LTU",
+    "Lithuania",
+    521.8,
+    72.02
+   ],
+   [
+    "LUX",
+    "Luxembourg",
+    3286.6,
+    77.87
+   ],
+   [
+    "LVA",
+    "Latvia",
+    434.3,
+    70.31
+   ],
+   [
+    "MAR",
+    "Morocco",
+    143.2,
+    66.79
+   ],
+   [
+    "MCO",
+    "Monaco",
+    3463.0,
+    82.12
+   ],
+   [
+    "MDA",
+    "Moldova",
+    124.5,
+    67.46
+   ],
+   [
+    "MDG",
+    "Madagascar",
+    49.3,
+    57.97
+   ],
+   [
+    "MDV",
+    "Maldives",
+    846.9,
+    70.89
+   ],
+   [
+    "MEX",
+    "Mexico",
+    496.8,
+    72.56
+   ],
+   [
+    "MHL",
+    "Marshall Islands",
+    292.1,
+    63.32
+   ],
+   [
+    "MKD",
+    "North Macedonia",
+    537.5,
+    72.95
+   ],
+   [
+    "MLI",
+    "Mali",
+    58.7,
+    50.6
+   ],
+   [
+    "MLT",
+    "Malta",
+    1210.8,
+    78.35
+   ],
+   [
+    "MMR",
+    "Myanmar",
+    20.1,
+    60.36
+   ],
+   [
+    "MNG",
+    "Mongolia",
+    221.0,
+    63.21
+   ],
+   [
+    "MOZ",
+    "Mozambique",
+    10.1,
+    49.48
+   ],
+   [
+    "MRT",
+    "Mauritania",
+    80.2,
+    61.04
+   ],
+   [
+    "MUS",
+    "Mauritius",
+    262.5,
+    71.66
+   ],
+   [
+    "MWI",
+    "Malawi",
+    29.3,
+    46.17
+   ],
+   [
+    "MYS",
+    "Malaysia",
+    356.8,
+    72.73
+   ],
+   [
+    "NAM",
+    "Namibia",
+    517.3,
+    52.95
+   ],
+   [
+    "NER",
+    "Niger",
+    35.5,
+    49.17
+   ],
+   [
+    "NGA",
+    "Nigeria",
+    74.8,
+    47.14
+   ],
+   [
+    "NIC",
+    "Nicaragua",
+    147.0,
+    66.36
+   ],
+   [
+    "NLD",
+    "Netherlands",
+    2466.1,
+    77.99
+   ],
+   [
+    "NOR",
+    "Norway",
+    2856.9,
+    78.63
+   ],
+   [
+    "NPL",
+    "Nepal",
+    47.1,
+    62.64
+   ],
+   [
+    "NRU",
+    "Naoero",
+    1176.4,
+    59.57
+   ],
+   [
+    "NZL",
+    "New Zealand",
+    1606.2,
+    78.64
+   ],
+   [
+    "OMN",
+    "Oman",
+    1059.0,
+    73.64
+   ],
+   [
+    "PAK",
+    "Pakistan",
+    63.6,
+    61.9
+   ],
+   [
+    "PAN",
+    "Panama",
+    612.4,
+    73.44
+   ],
+   [
+    "PER",
+    "Peru",
+    215.5,
+    69.82
+   ],
+   [
+    "PHL",
+    "Philippines",
+    102.8,
+    67.79
+   ],
+   [
+    "PLW",
+    "Palau",
+    883.0,
+    64.5
+   ],
+   [
+    "PNG",
+    "Papua New Guinea",
+    41.7,
+    61.61
+   ],
+   [
+    "POL",
+    "Poland",
+    564.3,
+    73.75
+   ],
+   [
+    "PRT",
+    "Portugal",
+    1630.3,
+    76.31
+   ],
+   [
+    "PRY",
+    "Paraguay",
+    417.5,
+    70.03
+   ],
+   [
+    "PSE",
+    "West Bank and Gaza",
+    232.9,
+    70.3
+   ],
+   [
+    "QAT",
+    "Qatar",
+    1784.7,
+    75.25
+   ],
+   [
+    "ROU",
+    "Romania",
+    246.0,
+    71.16
+   ],
+   [
+    "RUS",
+    "Russian Federation",
+    366.8,
+    65.48
+   ],
+   [
+    "RWA",
+    "Rwanda",
+    21.8,
+    47.8
+   ],
+   [
+    "SAU",
+    "Saudi Arabia",
+    2050.6,
+    72.61
+   ],
+   [
+    "SDN",
+    "Sudan",
+    101.1,
+    58.95
+   ],
+   [
+    "SEN",
+    "Senegal",
+    69.7,
+    57.62
+   ],
+   [
+    "SGP",
+    "Singapore",
+    1461.1,
+    77.95
+   ],
+   [
+    "SLB",
+    "Solomon Islands",
+    61.3,
+    67.12
+   ],
+   [
+    "SLE",
+    "Sierra Leone",
+    87.1,
+    44.83
+   ],
+   [
+    "SLV",
+    "El Salvador",
+    346.9,
+    67.71
+   ],
+   [
+    "SMR",
+    "San Marino",
+    2873.4,
+    80.5
+   ],
+   [
+    "SRB",
+    "Serbia",
+    372.0,
+    71.58
+   ],
+   [
+    "STP",
+    "Sao Tome and Principe",
+    163.7,
+    61.21
+   ],
+   [
+    "SUR",
+    "Suriname",
+    488.0,
+    64.41
+   ],
+   [
+    "SVK",
+    "Slovak Republic",
+    602.2,
+    73.05
+   ],
+   [
+    "SVN",
+    "Slovenia",
+    1405.8,
+    75.41
+   ],
+   [
+    "SWE",
+    "Sweden",
+    2173.0,
+    79.64
+   ],
+   [
+    "SWZ",
+    "Eswatini",
+    209.9,
+    47.63
+   ],
+   [
+    "SYC",
+    "Seychelles",
+    617.6,
+    72.78
+   ],
+   [
+    "SYR",
+    "Syrian Arab Republic",
+    187.2,
+    70.86
+   ],
+   [
+    "TCD",
+    "Chad",
+    44.5,
+    47.94
+   ],
+   [
+    "TGO",
+    "Togo",
+    41.9,
+    54.59
+   ],
+   [
+    "THA",
+    "Thailand",
+    226.1,
+    71.2
+   ],
+   [
+    "TJK",
+    "Tajikistan",
+    44.7,
+    63.54
+   ],
+   [
+    "TKM",
+    "Turkmenistan",
+    171.9,
+    64.93
+   ],
+   [
+    "TON",
+    "Tonga",
+    98.4,
+    69.64
+   ],
+   [
+    "TTO",
+    "Trinidad and Tobago",
+    601.1,
+    68.63
+   ],
+   [
+    "TUN",
+    "Tunisia",
+    300.6,
+    72.6
+   ],
+   [
+    "TUR",
+    "Turkiye",
+    428.1,
+    71.93
+   ],
+   [
+    "TUV",
+    "Tuvalu",
+    578.7,
+    63.54
+   ],
+   [
+    "TZA",
+    "Tanzania",
+    35.7,
+    53.24
+   ],
+   [
+    "UGA",
+    "Uganda",
+    48.1,
+    49.64
+   ],
+   [
+    "UKR",
+    "Ukraine",
+    224.1,
+    67.79
+   ],
+   [
+    "URY",
+    "Uruguay",
+    1093.6,
+    74.69
+   ],
+   [
+    "USA",
+    "United States",
+    4548.6,
+    76.64
+   ],
+   [
+    "UZB",
+    "Uzbekistan",
+    159.6,
+    65.46
+   ],
+   [
+    "VCT",
+    "St. Vincent and the Grenadines",
+    271.3,
+    70.35
+   ],
+   [
+    "VNM",
+    "Viet Nam",
+    107.4,
+    72.75
+   ],
+   [
+    "VUT",
+    "Vanuatu",
+    73.0,
+    68.59
+   ],
+   [
+    "WSM",
+    "Samoa",
+    134.4,
+    70.79
+   ],
+   [
+    "YEM",
+    "Yemen, Rep.",
+    122.4,
+    62.76
+   ],
+   [
+    "ZAF",
+    "South Africa",
+    593.9,
+    58.37
+   ],
+   [
+    "ZMB",
+    "Zambia",
+    70.4,
+    46.58
+   ]
+  ]
+ },
+ "change": {
+  "n": 184,
+  "spearman": 0.1483481343067943,
+  "p": 0.0444616238747252,
+  "median_gain": 4.902426829268293,
+  "median_growth": 2.571948860335368
+ }
+}

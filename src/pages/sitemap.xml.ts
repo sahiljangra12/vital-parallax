@@ -1,0 +1,2 @@
+import { routes } from '@/server/routes'; import { url } from '@/server/site';
+export const GET = ({ site }: { site: URL }) => new Response(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes().map(([p, d]) => `<url><loc>${new URL(url(p), site).href}</loc><lastmod>${d}</lastmod></url>`).join('')}</urlset>`, { headers: { 'content-type': 'application/xml' } });

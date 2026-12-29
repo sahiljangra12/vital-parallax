@@ -1,0 +1,60 @@
+{
+  "name": "vital-parallax",
+  "version": "1.0.0",
+  "description": "VitalParallax population health intelligence platform",
+  "scripts": {
+    "test": "vitest run",
+    "prepare-data": "node scripts/build-geo.mjs && node scripts/publish-data.mjs && node scripts/copy-research.mjs && node scripts/build-particles.mjs && node scripts/build-brand.mjs",
+    "build": "npm run prepare-data && astro build",
+    "dev": "astro dev",
+    "serve": "node scripts/serve.mjs",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "e2e": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sahiljangra12/vital-parallax.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "bugs": {
+    "url": "https://github.com/sahiljangra12/vital-parallax/issues"
+  },
+  "homepage": "https://github.com/sahiljangra12/vital-parallax#readme",
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^6.0.1",
+    "@fontsource-variable/source-serif-4": "^6.0.2",
+    "@fontsource/ibm-plex-mono": "^6.0.1",
+    "astro": "^7.5.4",
+    "d3-array": "^3.2.5",
+    "d3-geo": "^3.1.2",
+    "d3-geo-projection": "^4.0.1",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "fflate": "^0.8.4",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-geo": "^3.1.1",
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/node": "^26.6.12",
+    "@types/topojson-client": "^3.1.5",
+    "axe-core": "^4.14.1",
+    "i18n-iso-countries": "^7.14.0",
+    "topojson-server": "^3.0.1",
+    "topojson-simplify": "^3.0.3",
+    "vitest": "^5.1.2",
+    "world-atlas": "^2.0.2"
+  },
+  "type": "module",
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
+  }
+}

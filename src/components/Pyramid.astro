@@ -1,0 +1,7 @@
+---
+import { special, economies, groups } from '@/server/db'; const h = special<any>('pyramids'); const E = h ? [...groups().filter(g => h.names[g.code]), ...economies().filter(e => h.names[e.code])] : []; const { start = 'IND', cmp = '', year = 2025 } = Astro.props;
+---
+{h && <div class="panel pyr" data-pyr data-start={start} data-cmp={cmp} data-year={year}><div class="ctl"><label class="f">Place<select data-a>{E.map(e => <option value={e.code}>{e.name}</option>)}</select></label><label class="f">Compare with<select data-b><option value="">Same place in 1960</option><option value="none">Nothing</option>{E.map(e => <option value={e.code}>{e.name}</option>)}</select></label><div class="seg" role="group" aria-label="Measure"><button data-m="share" aria-pressed="true">Share</button><button data-m="count" aria-pressed="false">People</button></div></div>
+<div class="time" style="display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-bottom:14px"><button class="btn sm" data-play aria-pressed="false">Play</button><input type="range" min="1960" max="2050" value={year} data-y aria-label="Year" /><output class="num" data-o style="font-size:1.7rem;font-weight:420;letter-spacing:-.02em;min-width:4.2ch;text-align:right">{year}</output></div>
+<figure class="chart" data-c style="border:0;padding:0;background:none"></figure><p class="small muted" data-n style="margin-top:12px" aria-live="polite"></p></div>}
+<script>import '@/scripts/pyramid';</script>

@@ -1,0 +1,196 @@
+{
+ "study": "VP-2026-005",
+ "countries": 194,
+ "by_income": {
+  "LIC": 25,
+  "LMC": 47,
+  "UMC": 58,
+  "HIC": 64
+ },
+ "window": [
+  2021,
+  2025
+ ],
+ "indicators": [
+  {
+   "id": "life-expectancy",
+   "kind": "modelled",
+   "ever": 194,
+   "recent": 194,
+   "median_year": 2024.0,
+   "recent_LIC": 100.0,
+   "recent_LMC": 100.0,
+   "recent_UMC": 100.0,
+   "recent_HIC": 100.0
+  },
+  {
+   "id": "maternal-mortality",
+   "kind": "modelled",
+   "ever": 193,
+   "recent": 193,
+   "median_year": 2023.0,
+   "recent_LIC": 100.0,
+   "recent_LMC": 100.0,
+   "recent_UMC": 100.0,
+   "recent_HIC": 98.4375
+  },
+  {
+   "id": "health-spending-pc-ppp",
+   "kind": "modelled",
+   "ever": 193,
+   "recent": 193,
+   "median_year": 2023.0,
+   "recent_LIC": 96.0,
+   "recent_LMC": 100.0,
+   "recent_UMC": 100.0,
+   "recent_HIC": 100.0
+  },
+  {
+   "id": "maternal-mortality-national",
+   "kind": "measured",
+   "ever": 84,
+   "recent": 49,
+   "median_year": 2021.0,
+   "recent_LIC": 8.0,
+   "recent_LMC": 17.02127659574468,
+   "recent_UMC": 37.93103448275862,
+   "recent_HIC": 26.5625
+  },
+  {
+   "id": "death-registration",
+   "kind": "measured",
+   "ever": 116,
+   "recent": 0,
+   "median_year": 2016.0,
+   "recent_LIC": 0.0,
+   "recent_LMC": 0.0,
+   "recent_UMC": 0.0,
+   "recent_HIC": 0.0
+  },
+  {
+   "id": "physicians",
+   "kind": "measured",
+   "ever": 193,
+   "recent": 154,
+   "median_year": 2022.0,
+   "recent_LIC": 88.0,
+   "recent_LMC": 74.46808510638297,
+   "recent_UMC": 74.13793103448276,
+   "recent_HIC": 84.375
+  },
+  {
+   "id": "hospital-beds",
+   "kind": "measured",
+   "ever": 177,
+   "recent": 127,
+   "median_year": 2022.0,
+   "recent_LIC": 36.0,
+   "recent_LMC": 46.808510638297875,
+   "recent_UMC": 70.6896551724138,
+   "recent_HIC": 85.9375
+  },
+  {
+   "id": "wasting",
+   "kind": "measured",
+   "ever": 149,
+   "recent": 64,
+   "median_year": 2019.0,
+   "recent_LIC": 52.0,
+   "recent_LMC": 53.191489361702125,
+   "recent_UMC": 29.310344827586206,
+   "recent_HIC": 14.0625
+  },
+  {
+   "id": "skilled-birth",
+   "kind": "measured",
+   "ever": 180,
+   "recent": 29,
+   "median_year": 2019.0,
+   "recent_LIC": 12.0,
+   "recent_LMC": 17.02127659574468,
+   "recent_UMC": 13.793103448275861,
+   "recent_HIC": 15.625
+  },
+  {
+   "id": "financial-hardship",
+   "kind": "measured",
+   "ever": 148,
+   "recent": 58,
+   "median_year": 2019.0,
+   "recent_LIC": 28.0,
+   "recent_LMC": 31.914893617021278,
+   "recent_UMC": 32.758620689655174,
+   "recent_HIC": 26.5625
+  },
+  {
+   "id": "food-insecurity",
+   "kind": "measured",
+   "ever": 157,
+   "recent": 151,
+   "median_year": 2024.0,
+   "recent_LIC": 72.0,
+   "recent_LMC": 76.59574468085107,
+   "recent_UMC": 77.58620689655173,
+   "recent_HIC": 81.25
+  },
+  {
+   "id": "psychiatrists",
+   "kind": "measured",
+   "ever": 145,
+   "recent": 0,
+   "median_year": 2016.0,
+   "recent_LIC": 0.0,
+   "recent_LMC": 0.0,
+   "recent_UMC": 0.0,
+   "recent_HIC": 0.0
+  },
+  {
+   "id": "handwashing",
+   "kind": "measured",
+   "ever": 118,
+   "recent": 104,
+   "median_year": 2024.0,
+   "recent_LIC": 92.0,
+   "recent_LMC": 82.97872340425532,
+   "recent_UMC": 58.62068965517241,
+   "recent_HIC": 12.5
+  },
+  {
+   "id": "stunting",
+   "kind": "modelled",
+   "ever": 161,
+   "recent": 161,
+   "median_year": 2024.0,
+   "recent_LIC": 100.0,
+   "recent_LMC": 97.87234042553192,
+   "recent_UMC": 93.10344827586206,
+   "recent_HIC": 56.25
+  }
+ ],
+ "mean_recent": {
+  "measured": {
+   "LIC": 38.8,
+   "LMC": 40.0,
+   "UMC": 39.48275862068965,
+   "HIC": 34.6875
+  },
+  "modelled": {
+   "LIC": 99.0,
+   "LMC": 99.46808510638297,
+   "UMC": 98.27586206896552,
+   "HIC": 88.671875
+  }
+ },
+ "maternal": {
+  "with_registration": {
+   "n": 60,
+   "median": 13.0
+  },
+  "without_registration": {
+   "n": 133,
+   "median": 99.0
+  },
+  "all_median": 47.0,
+  "bias_if_dropped": -34.0
+ }
+}

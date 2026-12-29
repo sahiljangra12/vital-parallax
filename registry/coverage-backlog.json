@@ -1,0 +1,11 @@
+[
+ {"id":"stillbirths","code":"SH.DYN.STLB","topic":"maternal","title":"Stillbirth rate","reason":"The source does not state a licence for this series, so it is not republished.","url":"https://data.unicef.org/topic/child-survival/stillbirths/"},
+ {"id":"insurance-world","code":"","topic":"performance","title":"Health insurance coverage by country","reason":"No worldwide source with one definition and an open licence was found. OECD publishes it for its members.","url":"https://www.oecd.org/en/data/datasets/oecd-health-statistics.html"},
+ {"id":"wait","code":"","topic":"performance","title":"Waiting times and open appointments","reason":"No verified public source covers this across providers.","url":""},
+ {"id":"avoid-hosp","code":"","topic":"performance","title":"Avoidable hospital admissions","reason":"OECD holds comparable values. Its API is not connected yet.","url":"https://www.oecd.org/en/data/datasets/oecd-health-statistics.html"},
+ {"id":"ihme","code":"","topic":"chronic","title":"Global Burden of Disease estimates","reason":"IHME's licence limits republication, so the results are cited but not copied.","url":"https://www.healthdata.org/Data-tools-practices/data-practices/terms-and-conditions"},
+ {"id":"age-deaths","code":"","topic":"mortality","title":"Death rates by age group","reason":"Needed for direct standardization across countries. The UN files are not connected yet.","url":"https://population.un.org/wpp/"},
+ {"id":"india-state","code":"","topic":"equity","title":"Indian state health indicators","reason":"The National Family Health Survey publishes PDF fact sheets. No official machine-readable file was confirmed.","url":"https://www.nfhsiips.in/nfhsuser/index.php"},
+ {"id":"heat","code":"","topic":"environment","title":"Heat exposure and tree cover by neighborhood","reason":"To come from StrataDynamo, once it publishes data.","url":""},
+ {"id":"wellbeing","code":"","topic":"mental","title":"Worldwide survey of wellbeing","reason":"The main global survey is commercial and does not allow republication.","url":""}
+]

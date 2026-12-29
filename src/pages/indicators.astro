@@ -1,0 +1,8 @@
+---
+import Base from '@/layouts/Base.astro'; import { TOPICS, url } from '@/server/site'; import { lights, backlog } from '@/server/db'; const L = lights();
+---
+<Base title="Health indicators" path="indicators/" description={`${L.length} checked health indicators on survival, disease, care, spending and more, grouped by topic.`} crumbs={[['Indicators', 'indicators/']]}>
+<div class="title"><h1>Health indicators</h1><p class="lead">{L.length} indicators that passed every check in the current release. The number beside each is how many countries and economies it covers.</p></div>
+{TOPICS.map(t => <section style="margin-bottom:48px"><h2 style="font-size:1.45rem;margin-bottom:12px"><a href={url(`${t.slug}/`)} style="color:var(--text)">{t.name}</a></h2><ul class="idx">{L.filter(l => l.topics.includes(t.id)).map(l => <li><a href={url(`indicator/${l.id}/`)}><span>{l.title}</span><span>{l.n_countries}</span></a></li>)}</ul></section>)}
+<section id="missing" style="margin-top:64px"><h2 style="font-size:1.45rem">Not available yet</h2><p class="muted" style="margin:10px 0 16px;max-width:66ch">These measures were considered and left out for the reason given. No placeholder values are used.</p><div class="tbl"><table><thead><tr><th scope="col">Measure</th><th scope="col">Reason</th></tr></thead><tbody>{backlog().map(b => <tr><th scope="row" style="color:var(--text);font-weight:480">{b.url ? <a href={b.url}>{b.title}</a> : b.title}</th><td class="muted">{b.reason}</td></tr>)}</tbody></table></div></section>
+</Base>

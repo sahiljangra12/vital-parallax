@@ -1,0 +1,8 @@
+---
+import Base from '@/layouts/Base.astro'; import { REPO, url } from '@/server/site'; import list from '@/content/corrections.json'; const L = list as { date: string; what: string; was: string; now: string; url?: string }[];
+---
+<Base title="Corrections" path="corrections/" description="A permanent record of corrected errors in VitalParallax data handling and research." crumbs={[['Corrections', 'corrections/']]}>
+<div class="title"><h1>Corrections</h1><p class="lead">Errors made by this project are listed here for good. Entries are never deleted.</p></div>
+{L.length ? <ul class="opts">{L.map(c => <li style="padding:16px 0;border-bottom:1px solid var(--line)"><b>{c.date}. {c.what}</b><p class="muted">Before: {c.was}</p><p>Now: {c.now}</p></li>)}</ul> : <p style="font-size:1.1rem">No correction has been needed since the launch on December 29, 2026.</p>}
+<div class="doc" style="margin-top:44px"><h2>Report an error</h2><p>Please open an issue on GitHub. Name the page, the value and where you found a different one. If the error is in the source itself, it helps to tell the publisher too.</p><p style="margin-top:18px"><a class="btn" href={`${REPO}/issues/new?template=data-error.yml`}>Report an error on GitHub</a></p><h2>What counts as a correction</h2><p>A wrong unit, a faulty calculation, a misleading chart or an unsupported statement made by VitalParallax is a correction. Revisions by the publishers are normal and are listed under <a href={url('updates/')}>Updates</a>. Values that the project does not trust are listed under <a href={url('methods/#withheld')}>Withheld values</a>. A mistake that could affect health decisions is handled first, and the page is taken down until it is fixed.</p></div>
+</Base>

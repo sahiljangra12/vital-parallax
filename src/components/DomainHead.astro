@@ -1,0 +1,5 @@
+---
+import { topic, url } from '@/server/site'; import { lights } from '@/server/db';
+const { id, title, lead } = Astro.props, t = topic(id), L = lights().filter(l => l.topics.includes(id));
+---
+<div class="title" data-page={`${t.slug}/`} data-name={t.name}><h1>{title ?? t.name}</h1><p class="lead">{lead ?? t.q}</p><div class="row" style="margin-top:22px"><a class="btn primary" href={url(`observatory/?i=${t.map}`)}>Open the map</a><a class="btn" href={url(`compare/?i=${L.slice(0, 3).map(l => l.id).join(',')}`)}>Compare countries</a><button class="btn" data-mark aria-pressed="false">Save</button></div></div>

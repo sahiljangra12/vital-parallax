@@ -1,0 +1,8 @@
+---
+import Base from '@/layouts/Base.astro'; import { url } from '@/server/site'; import { economies, groups } from '@/server/db'; const G = groups(), n = (c: string) => economies().filter(e => e.region === c || e.income === c).length;
+const sets = [['World regions', G.filter(g => g.group === 'region')], ['Income groups', G.filter(g => g.group === 'income')], ['World and other groups', G.filter(g => g.group === 'world' || g.group === 'other')]] as const;
+---
+<Base title="Regions and income groups" path="regions/" description="World Bank regions, income groups and other groups of countries, with published values for each indicator." crumbs={[['Regions', 'regions/']]}>
+<div class="title"><h1>Regions</h1><p class="lead">Groups follow the World Bank’s current classification. Their values come straight from the source and are never mixed with country values in rankings or totals.</p></div>
+{sets.map(([t, l]) => <section style="margin-bottom:44px"><h2 style="font-size:1.45rem;margin-bottom:10px">{t}</h2><ul class="idx">{l.map(g => <li><a href={url(`region/${g.code}/`)}><span>{g.name}</span><span>{n(g.code) ? `${n(g.code)} economies` : ''}</span></a></li>)}</ul></section>)}
+</Base>
