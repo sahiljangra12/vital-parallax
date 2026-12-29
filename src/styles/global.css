@@ -103,3 +103,5 @@ details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer
 @media(max-width:900px){.foot .g{grid-template-columns:1fr 1fr}}
 @media print{.chart{break-inside:avoid}}
 .lk1{display:inline-flex;align-items:center;gap:7px;margin-right:12px;white-space:nowrap}
+.tmap .lg.steps{flex-wrap:nowrap}.tmap .lg .st{width:auto;flex:1 1 0;min-width:0}.tmap .lg .nd2{flex:none}
+section>p+.chart,section>div+.chart{margin-top:22px}

@@ -27,6 +27,7 @@ export function clash(a: Meta, b: Meta): string | null {
   if (a.unit !== b.unit) return `${a.title} is in ${a.unit}, and ${b.title} is in ${b.unit}. They cannot share one axis.`;
   return null;
 }
+const INC = ['High income', 'Upper middle income', 'Lower middle income', 'Low income', 'Not classified'];
 export function build(s: Spec, docs: Record<string, IndicatorDoc>, ents: Map<string, Entity>, src: Record<string, string>): { model: ChartModel | null; warnings: string[]; error?: string } {
   const warnings: string[] = [], D = s.ind.map(i => docs[i]).filter(Boolean), T = TYPES[s.type], fail = (error: string) => ({ model: null, warnings, error });
   if (!T) return fail('Unknown chart type.'); if (!D.length) return fail('Choose an indicator.');
@@ -83,7 +84,7 @@ export function build(s: Spec, docs: Record<string, IndicatorDoc>, ents: Map<str
   }
   if (s.type === 'histogram' || s.type === 'box') {
     const vals = eco.map(e => ({ e, v: val(d, e.code) })).filter((x): x is { e: Entity; v: number } => x.v !== null); if (vals.length < 5) return fail(`Only ${vals.length} countries have a value in ${year}. Choose another year.`);
-    const key = (e: Entity) => (s.by === 'income' ? e.income_name : e.region_name) ?? 'Not classified', gs = s.type === 'histogram' ? [{ name: 'All', values: vals.map(x => ({ name: x.e.name, v: x.v })) }] : [...new Set(vals.map(x => key(x.e)))].map(g => ({ name: g, values: vals.filter(x => key(x.e) === g).map(x => ({ name: x.e.name, v: x.v })) })).sort((a, b) => b.values.length - a.values.length);
+    const key = (e: Entity) => (s.by === 'income' ? e.income_name : e.region_name) ?? 'Not classified', gs = s.type === 'histogram' ? [{ name: 'All', values: vals.map(x => ({ name: x.e.name, v: x.v })) }] : [...new Set(vals.map(x => key(x.e)))].map(g => ({ name: g, values: vals.filter(x => key(x.e) === g).map(x => ({ name: x.e.name, v: x.v })) })).sort((a, b) => (s.by === 'income' ? INC.indexOf(a.name) - INC.indexOf(b.name) : 0) || b.values.length - a.values.length);
     warnings.push('Every country counts once here, whatever its population.'); return { model: { ...base, type: s.type, y: ax, groups: gs, title: s.title ?? `${ax.label}: spread across countries, ${year}`, subtitle: s.subtitle ?? `${vals.length} countries and economies` }, warnings };
   }
   if (s.type === 'interval') {
