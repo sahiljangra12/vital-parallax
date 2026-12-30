@@ -15,6 +15,9 @@ button,input,select,textarea{font-family:inherit}
 svg text{font-family:var(--L-sans)}
 h1,h2,h3,h4{font-family:var(--L-sans);color:var(--L-ink);text-transform:none;font-weight:620;text-wrap:balance}
 h1{font-size:clamp(2.2rem,1.25rem + 3.7vw,4.25rem);font-stretch:114%;line-height:1.05;letter-spacing:-.024em}
+/* The home page headline and its first sentence are the same size on every site. */
+main h1.fam-h{font-size:min(8.5vw,clamp(2.2rem,1.25rem + 3.7vw,4.25rem))!important;line-height:1.05!important;letter-spacing:-.024em!important;font-weight:620!important}
+main p.fam-l{font-size:clamp(1.0625rem,1rem + .32vw,1.25rem)!important;line-height:1.5!important;color:var(--L-text)!important}
 h2{font-size:clamp(1.65rem,1.2rem + 1.75vw,2.75rem);font-stretch:111%;line-height:1.1;letter-spacing:-.018em}
 h3{font-size:1.2rem;font-stretch:104%;line-height:1.3;letter-spacing:-.006em}
 .wrap,html body .wrap{width:min(100% - 2*var(--L-gut),var(--L-max));max-width:none;margin-inline:auto;padding-inline:0}
