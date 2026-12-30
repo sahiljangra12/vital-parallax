@@ -17,12 +17,12 @@ document.querySelectorAll<HTMLInputElement>('input[data-suggest]').forEach(inp =
   const paint = () => { [...box.children].forEach((c, i) => c.setAttribute('aria-selected', String(i === sel))); sel >= 0 ? inp.setAttribute('aria-activedescendant', box.id + '-' + sel) : inp.removeAttribute('aria-activedescendant'); box.children[sel]?.scrollIntoView({ block: 'nearest' }); };
   const run = async () => {
     const my = ++n, q = norm(inp.value); sel = -1; if (!q) { box.innerHTML = ''; inp.setAttribute('aria-expanded', 'false'); return; }
-    let h: Hit[]; try { h = await all(); } catch { return; } if (my !== n) return;
+    let h: Hit[]; try { h = await all(); } catch { hits = null; return; } if (my !== n) return;
     const r = h.map(x => ({ x, s: x.n === q ? 100 : x.n.startsWith(q) ? 50 : x.n.split(' ').some(w => w.startsWith(q)) ? 30 : q.split(' ').every(w => x.n.includes(w)) ? 15 : 0 })).filter(r => r.s).sort((a, b) => b.s + b.x.w - a.s - a.x.w || a.x.t.length - b.x.t.length).slice(0, 7);
     box.innerHTML = [...r.map(({ x }) => `<a href="${esc(link(x.u))}" tabindex="-1"><span>${esc(x.t)}</span><span>${x.k}</span></a>`), ...(q.includes(' ') || !r.length ? [`<a href="${esc(link('ask/?q=' + encodeURIComponent(inp.value)))}" tabindex="-1"><span>Ask: ${esc(inp.value)}</span><span>Question</span></a>`] : [])].map((a, i) => `<li role="option" id="${box.id}-${i}" aria-selected="false">${a}</li>`).join('');
     inp.setAttribute('aria-expanded', 'true');
   };
-  inp.addEventListener('input', run); inp.addEventListener('focus', () => { all(); if (inp.value) run(); });
+  inp.addEventListener('input', run); inp.addEventListener('focus', () => { all().catch(() => { hits = null; }); if (inp.value) run(); });
   inp.addEventListener('keydown', e => { const m = box.children.length; if (e.key === 'ArrowDown' && m) { e.preventDefault(); sel = (sel + 1) % m; paint(); } else if (e.key === 'ArrowUp' && m) { e.preventDefault(); sel = (sel - 1 + m) % m; paint(); } else if (e.key === 'Enter' && sel >= 0) { e.preventDefault(); location.href = box.children[sel].querySelector('a')!.href; } else if (e.key === 'Escape' && m) { e.preventDefault(); box.innerHTML = ''; inp.setAttribute('aria-expanded', 'false'); } });
   if (inp.id !== 'find-q') document.addEventListener('click', e => { if (!(e.target as HTMLElement).closest('.search')) { box.innerHTML = ''; inp.setAttribute('aria-expanded', 'false'); } });
 });
