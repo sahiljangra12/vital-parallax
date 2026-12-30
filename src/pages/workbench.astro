@@ -2,7 +2,7 @@
 import Base from '@/layouts/Base.astro'; import { url } from '@/server/site';
 const N = (id: string, l: string, v: number | string) => ({ id, l, v });
 ---
-<Base title="Statistics workbench" path="workbench/" description="Calculate rates, risk and odds ratios, age-standardized rates and weighted averages with intervals, and run standard methods on the platform’s data." crumbs={[['Statistics workbench', 'workbench/']]}>
+<Base title="Statistics workbench" path="workbench/" description="Calculate rates, risk and odds ratios, age-standardized rates and weighted averages with intervals, and run regression and other standard methods on the platform’s data." crumbs={[['Statistics workbench', 'workbench/']]}>
 <div class="title"><h1>Statistics workbench</h1><p class="lead">Calculate the measures used in population health, with intervals and plain explanations. Everything runs in your browser and nothing you type leaves it.</p></div>
 <section id="calc" class="panel"><div class="seg" id="ca-mode" role="group" aria-label="Measure"><button data-m="two" aria-pressed="true">Two groups</button><button data-m="rate" aria-pressed="false">Rates</button><button data-m="std" aria-pressed="false">Age standardization</button><button data-m="chg" aria-pressed="false">Change</button><button data-m="wm" aria-pressed="false">Weighted average</button></div>
 <p class="small muted" style="margin:14px 0 20px">The numbers filled in are invented examples. Use totals for groups of people. This tool cannot tell anyone their own risk.</p>

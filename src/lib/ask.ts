@@ -16,6 +16,7 @@ const UNSURE: Record<string, [string, string][]> = {
 };
 /** Phrases with exactly one sensible reading. Longest match wins. */
 const SYN: [string, string][] = [
+  ['poorest countries', 'gdp-per-capita-ppp'], ['poorest country', 'gdp-per-capita-ppp'], ['poorest nations', 'gdp-per-capita-ppp'], ['poorest economies', 'gdp-per-capita-ppp'], ['richest countries', 'gdp-per-capita-ppp'], ['richest country', 'gdp-per-capita-ppp'], ['richest nations', 'gdp-per-capita-ppp'], ['richest economies', 'gdp-per-capita-ppp'], ['wealthiest countries', 'gdp-per-capita-ppp'], ['wealthiest country', 'gdp-per-capita-ppp'], ['wealthiest nations', 'gdp-per-capita-ppp'], ['wealthiest economies', 'gdp-per-capita-ppp'],
   ['population growth', 'population-growth'], ['population density', 'population-density'], ['urban population', 'urban-population'], ['urbanization', 'urban-population'], ['urbanisation', 'urban-population'], ['population', 'population-total'],
   ['how many people live', 'population-total'], ['people live in', 'population-total'], ['fertility', 'fertility-rate'], ['births per woman', 'fertility-rate'], ['birth rate', 'birth-rate'], ['crude death rate', 'death-rate'],
   ['migration', 'net-migration'], ['elderly', 'population-65-plus'], ['old people', 'population-65-plus'], ['older people', 'population-65-plus'], ['aging', 'population-65-plus'], ['aging population', 'population-65-plus'], ['ageing population', 'population-65-plus'], ['older population', 'population-65-plus'], ['ageing', 'population-65-plus'],

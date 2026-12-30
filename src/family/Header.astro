@@ -1,21 +1,23 @@
 ---
 /** The header and the menu shared by Sahil Labs and its eight labs. */
-import Mark from './Mark.astro'; import LabsRow from './LabsRow.astro'; import { LABS, type Group, type Link } from './labs';
-interface Props { lab: string; home: string; nav: readonly Link[]; groups: readonly Group[]; over?: boolean; photo?: boolean; search?: string; searchId?: string; searchLabel?: string; labTo?: (id: string) => string }
-const { lab, home, nav, groups, over, photo, search, searchId, searchLabel = 'Search', labTo } = Astro.props; const name = LABS.find((l) => l.id === lab)?.name ?? 'Sahil Labs';
+import Mark from './Mark.astro'; import LabsRow from './LabsRow.astro'; import Find from './Find.astro'; import { LABS, type Group, type Link } from './labs';
+interface Props { lab: string; home: string; nav: readonly Link[]; groups: readonly Group[]; over?: boolean; photo?: boolean; search?: string; searchId?: string; searchLabel?: string; find?: string; themeKey?: string; labTo?: (id: string) => string }
+const { lab, home, nav, groups, over, photo, search, searchId, searchLabel = 'Search', find, themeKey, labTo } = Astro.props; const name = LABS.find((l) => l.id === lab)?.name ?? 'Sahil Labs';
 const glass = 'M10.8 17.6a6.8 6.8 0 1 0 0-13.6 6.8 6.8 0 0 0 0 13.6ZM16 16l4.6 4.6'; const cur = (l: Link) => (l[2] ? 'page' : undefined);
 ---
-<header class:list={['lh', { over, photo }]}><div class="lh-in">
+<header class:list={['lh', { over, photo }]} data-theme-key={themeKey}><div class="lh-in">
   <a class:list={['lh-brand', { labs: lab === 'sahil-labs' }]} href={home} aria-label={`${name}, home`}><Mark id={lab} /></a>
   <nav class="lh-nav" aria-label="Main">{nav.map((l) => <a href={l[1]} aria-current={cur(l)}>{l[0]}</a>)}</nav>
   <div class="lh-tools">
     {searchId ? <button class="lh-i" type="button" id={searchId} aria-label={searchLabel}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={glass} /></svg></button> : search && <a class="lh-i" href={search} data-find aria-label={searchLabel}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={glass} /></svg></a>}
+    <button class="lh-i lh-sw" type="button" data-theme-switch aria-label="Switch colors" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" /><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" style="fill:currentColor" /></svg></button>
     <button class="lh-i" type="button" id="menu-btn" aria-label="Open menu" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5h17M3.5 15.5h17" /></svg></button>
   </div></div></header>
 <dialog class="lm" id="menu" aria-label="Menu">
-  <div class="lh-in lm-top"><a class:list={['lh-brand', { labs: lab === 'sahil-labs' }]} href={home} aria-label={`${name}, home`}><Mark id={lab} /></a><button class="lh-i" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13" /></svg></button></div>
+  <div class="lh-in lm-top"><a class:list={['lh-brand', { labs: lab === 'sahil-labs' }]} href={home} aria-label={`${name}, home`}><Mark id={lab} /></a><button class="lh-i " type="button" data-theme-switch aria-label="Switch colors" title="Light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" /><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" style="fill:currentColor" /></svg></button><button class="lh-i" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13" /></svg></button></div>
   <div class="lm-body"><nav class="lm-main" aria-label="Menu">{nav.map((l) => <a href={l[1]} aria-current={cur(l)}>{l[0]}</a>)}</nav>
     <div class="lm-more">{groups.map(([t, links]) => <div><h2>{t}</h2>{links.map((l) => <a href={l[1]} aria-current={cur(l)}>{l[0]}</a>)}</div>)}</div>
     <div class="lm-labs"><h2>{lab === 'sahil-labs' ? 'Our eight labs' : 'Part of Sahil Labs'}</h2><LabsRow lab={lab} to={labTo} /></div></div>
 </dialog>
+{find && <Find home={home} label={find} />}
 <script>import './shell';</script>

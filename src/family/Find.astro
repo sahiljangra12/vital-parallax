@@ -1,0 +1,10 @@
+---
+/** Search across every page of one site. The list is written by site-index.mjs when the site is built. */
+interface Props { home: string; label: string }
+const { home, label } = Astro.props;
+---
+<dialog class="lq" id="site-find" aria-label={label} data-home={home}>
+  <form class="lq-f" role="search"><label class="lq-sr" for="site-q">{label}</label><input id="site-q" type="search" autocomplete="off" spellcheck="false" placeholder={label} role="combobox" aria-expanded="false" aria-controls="site-hits" aria-autocomplete="list" /><button class="lh-i" type="button" id="site-x" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13" /></svg></button></form>
+  <div class="lq-h" id="site-hits" role="listbox" aria-label="Results"></div><p class="lq-sr" role="status" id="site-n"></p>
+</dialog>
+<script>import './find';</script>
