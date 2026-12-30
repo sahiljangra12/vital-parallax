@@ -1,11 +1,11 @@
 import { $, economies, groups, json, lights, link, theme } from './util';
 import { norm } from '@/lib/ask';
 import { esc } from '@/lib/format';
-$('#theme-btn').onclick = () => { const t = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('vp-theme', t); } catch {} $('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#050D11' : '#F6F9FA'); dispatchEvent(new CustomEvent('vp-theme')); };
-$('meta[name=theme-color]').setAttribute('content', theme() === 'dark' ? '#050D11' : '#F6F9FA');
-const menu = $<HTMLDialogElement>('#menu'), find = $<HTMLDialogElement>('#find');
-$('#menu-btn').onclick = () => menu.showModal(); $('#find-btn').onclick = () => { find.showModal(); $('#find-q').focus(); };
-for (const d of [menu, find]) d.addEventListener('click', e => { if (e.target === d || (e.target as HTMLElement).closest('[data-close]')) d.close(); });
+$('#theme-btn').onclick = () => { const t = theme() === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = t; try { localStorage.setItem('vp-theme', t); } catch {} $('meta[name=theme-color]').setAttribute('content', t === 'dark' ? '#000000' : '#FFFFFF'); dispatchEvent(new CustomEvent('vp-theme')); };
+$('meta[name=theme-color]').setAttribute('content', theme() === 'dark' ? '#000000' : '#FFFFFF');
+const find = $<HTMLDialogElement>('#find');
+$('#find-btn').onclick = () => { find.showModal(); $('#find-q').focus(); };
+for (const d of [find]) d.addEventListener('click', e => { if (e.target === d || (e.target as HTMLElement).closest('[data-close]')) d.close(); });
 addEventListener('keydown', e => { if (e.key === '/' && !(e.target as HTMLElement).closest('input,textarea,select,[contenteditable]')) { e.preventDefault(); find.showModal(); $('#find-q').focus(); } });
 interface Hit { t: string; k: string; u: string; n: string; w: number }
 let hits: Promise<Hit[]> | null = null;

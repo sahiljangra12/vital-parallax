@@ -40,7 +40,7 @@ export function save(name: string, data: string | Uint8Array | Blob, type = 'tex
 let fontCss: Promise<string> | null = null;
 /** Embeds the typeface, so the picture looks the same on a machine that does not have it. */
 export function standalone(svg: string, theme: Theme, fontUrl: string): Promise<string> {
-  fontCss ??= fetch(fontUrl).then(r => r.arrayBuffer()).then(b => { let s = ''; const u = new Uint8Array(b); for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode(...u.subarray(i, i + 8192)); return `<style>@font-face{font-family:'IBM Plex Sans Variable';font-weight:100 900;src:url(data:font/woff2;base64,${btoa(s)}) format('woff2')}</style>`; }).catch(() => '');
+  fontCss ??= fetch(fontUrl).then(r => r.arrayBuffer()).then(b => { let s = ''; const u = new Uint8Array(b); for (let i = 0; i < u.length; i += 8192) s += String.fromCharCode(...u.subarray(i, i + 8192)); return `<style>@font-face{font-family:'Mona Sans';font-weight:100 900;src:url(data:font/woff2;base64,${btoa(s)}) format('woff2')}</style>`; }).catch(() => '');
   return fontCss.then(css => resolveVars(svg, theme).replace(/ data-tip="[^"]*"/g, '').replace(/(<svg[^>]*>)/, `$1${css}`));
 }
 export async function raster(svg: string, w: number, h: number, scale: number, type: 'image/png' | 'image/jpeg'): Promise<Blob> {

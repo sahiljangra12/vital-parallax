@@ -3,7 +3,7 @@ import { renderChart, idealHeight, chartTable, type ChartModel, type Hover } fro
 import { esc, num, slugDate, withUnit } from '@/lib/format';
 import { raster, save, standalone, toCSV, toPDF, toXLSX } from '@/lib/files';
 import { $$, say, theme } from './util';
-import fontUrl from '@fontsource-variable/ibm-plex-sans/files/ibm-plex-sans-latin-wght-normal.woff2?url';
+import fontUrl from '@/family/fonts/mona-latin.woff2?url';
 export const FONT = fontUrl;
 export const safeName = (s: string) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70) || 'chart';
 const PREFIX = 'vitalparallax-';

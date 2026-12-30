@@ -198,7 +198,7 @@ export function renderChart(m: ChartModel, o: Opts): { svg: string; hover: Hover
     }
   }
   const label = `${m.title ?? m.y.label}. ${m.subtitle ?? ''}`.trim();
-  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W0} ${H0}" width="${W0}" height="${H0}" role="img" aria-label="${esc(label)}" font-family="'IBM Plex Sans Variable','Helvetica Neue',Arial,sans-serif">${o.frame ? `<rect width="${W0}" height="${H0}" fill="var(--surface)"/>` : ''}${out}</svg>`, hover, colors };
+  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W0} ${H0}" width="${W0}" height="${H0}" role="img" aria-label="${esc(label)}" font-family="'Mona Sans','Helvetica Neue',Arial,sans-serif">${o.frame ? `<rect width="${W0}" height="${H0}" fill="var(--surface)"/>` : ''}${out}</svg>`, hover, colors };
 }
 /** Height that keeps marks readable for a given width and amount of data. */
 export function idealHeight(m: ChartModel, w: number): number {

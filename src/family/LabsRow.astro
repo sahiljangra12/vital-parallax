@@ -1,0 +1,5 @@
+---
+import Mark from './Mark.astro'; import { LABS, SITE } from './labs';
+interface Props { lab: string; to?: (id: string) => string; detail?: boolean } const { lab, to = (id: string) => `${SITE}${id}/`, detail = true } = Astro.props;
+---
+<ul class="labs-row">{LABS.map((l) => <li><a class="fam" href={to(l.id)} aria-current={l.id === lab ? 'true' : undefined}><Mark id={l.id} kind="symbol" /><div><b>{l.name}</b>{detail && <span>{l.what}</span>}</div></a></li>)}</ul>

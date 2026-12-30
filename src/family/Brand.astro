@@ -1,0 +1,17 @@
+---
+/** The brand page every lab shows: its own logo, the files, and the rules shared by the family. */
+import Mark from './Mark.astro'; import LabsRow from './LabsRow.astro';
+interface Props { lab: string; name: string; dir: string; idea: string; accent?: [string, string][] }
+const { lab, name, dir, idea, accent = [] } = Astro.props;
+const files = [['logo-white.svg', 'Logo, white (SVG)'], ['logo-black.svg', 'Logo, black (SVG)'], ['logo-white.png', 'Logo, white (PNG)'], ['logo-black.png', 'Logo, black (PNG)'], ['symbol-white.svg', 'Symbol, white (SVG)'], ['symbol-black.svg', 'Symbol, black (SVG)'], ['logo-stacked-white.svg', 'Stacked, white (SVG)'], ['logo-stacked-black.svg', 'Stacked, black (SVG)'], ['icon-1080.png', 'Profile picture (PNG)']];
+---
+<div class="lbp">
+  <div class="pl"><div class="d"><Mark id={lab} title={`${name} logo, white`} /></div><div class="w"><Mark id={lab} title={`${name} logo, black`} /></div></div>
+  <div class="cols"><section><h2>The idea</h2><p>{idea}</p><p>The star is the one in the Sahil Labs logo. Every lab carries it once, at the same angle.</p></section>
+  <section><h2>Rules</h2><ul><li>Use it in one colour only: white on dark, black on light.</li><li>Leave clear space of half the symbol’s height on every side.</li><li>Use the symbol alone below 110 pixels in width.</li><li>Do not redraw, tilt, outline or add effects to it.</li><li>Write {name} as one word, with two capitals.</li></ul></section></div>
+  <h2>Files</h2><p class="fs">{files.map(([f, t]) => <a class="btn sm" href={`${dir}${f}`} download>{t}</a>)}</p>
+  <h2>Type and colour</h2><p>Mona Sans is used for everything, under the SIL Open Font License, and is served from this site. Black, white and one set of greys are shared by all labs. Colour is kept for data.</p>
+  {accent.length > 0 && <div class="sw">{accent.map(([n, c]) => <div><i style={`background:${c}`}></i><b>{n}</b><code>{c}</code></div>)}</div>}
+  <h2>The family</h2><LabsRow lab={lab} />
+</div>
+<style>.lbp{display:grid;gap:18px}.lbp h2{margin-top:38px;font-size:1.6rem}.pl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.pl>div{display:grid;place-items:center;min-height:clamp(180px,24vw,320px);padding:32px;border-radius:16px;border:1px solid var(--L-line)}.pl svg{width:min(100%,420px);height:auto}.pl .d{background:#000;color:#fff}.pl .w{background:#fff;color:#000}.lbp .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 56px}.lbp p,.lbp li{max-width:62ch;margin:0 0 .6em}.lbp section h2{margin-bottom:.5em}.lbp ul:not(:global(.labs-row)){padding-left:1.2em}.fs{display:flex;flex-wrap:wrap;gap:10px;max-width:none!important;margin:0}.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px}.sw i{display:block;height:72px;border-radius:12px;border:1px solid var(--L-line);margin-bottom:8px}.sw b,.sw code{display:block;font-size:.92rem}@media(max-width:760px){.pl,.lbp .cols{grid-template-columns:minmax(0,1fr)}}</style>

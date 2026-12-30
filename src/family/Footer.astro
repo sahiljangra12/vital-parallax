@@ -1,0 +1,12 @@
+---
+/** The footer shared by Sahil Labs and its eight labs. */
+import Mark from './Mark.astro'; import LabsRow from './LabsRow.astro'; import { HOME, LABS, type Group } from './labs';
+interface Props { lab: string; about: string; groups: readonly Group[]; themeId?: string; labTo?: (id: string) => string; labsHome?: string }
+const { lab, about, groups, themeId, labTo, labsHome = HOME } = Astro.props; const own = lab === 'sahil-labs', name = LABS.find((l) => l.id === lab)?.name ?? 'Sahil Labs';
+---
+<footer class="lf"><div class="lf-in">
+  <div class="lf-cols" style={`--n:${groups.length}`}><div class:list={['lf-who', { labs: own }]}><Mark id={lab} title={name} /><p>{about}</p><slot name="who" /></div>
+    {groups.map(([t, links]) => <div><h2>{t}</h2><ul>{links.map((l) => <li><a href={l[1]}>{l[0]}</a></li>)}</ul></div>)}</div>
+  <div class="lf-fam">{own ? <h2>Our eight labs</h2> : <a href={labsHome} aria-label={`Sahil Labs, home of ${name}`}><Mark id="sahil-labs" /></a>}<LabsRow lab={lab} to={labTo} detail={false} /></div>
+  <div class="lf-end"><p><slot /></p>{themeId && <button class="lf-theme" type="button" id={themeId}><span class="l">Light mode</span><span class="d">Dark mode</span></button>}</div>
+</div></footer>

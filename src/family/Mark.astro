@@ -1,0 +1,10 @@
+---
+/** A logo or symbol of the family, drawn inline so it takes the text colour. */
+import fam from './family.json';
+interface Props { id: string; kind?: 'logo' | 'symbol'; title?: string; class?: string }
+const { id, kind = 'logo', title, class: cls } = Astro.props; const f = (fam as unknown as Record<string, { name: string; logo: string; box: number[]; symbol: string }>)[id]!;
+const [x = 0, y = 0, w = 1, h = 1] = kind === 'logo' ? f.box : [0, 0, 200, 200];
+const wide = Math.round((40 * w) / h);
+const a11y = title ? { role: 'img' as const, 'aria-label': title } : { 'aria-hidden': 'true' as const };
+---
+<svg class={cls} viewBox={`${x} ${y} ${w} ${h}`} width={wide} height="40" {...a11y}><path fill="currentColor" d={kind === 'logo' ? f.logo : f.symbol} /></svg>
