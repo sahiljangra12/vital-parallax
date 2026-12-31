@@ -2,8 +2,8 @@
 import '@/styles/global.css'; import '@/family/labs.css'; import mona from '@/family/fonts/mona-latin.woff2?url'; import Header from '@/family/Header.astro'; import Footer from '@/family/Footer.astro';
 import { cssVars } from '@/lib/tokens';
 import { NAV, MORE, DATA, DOMAINS, HELP, REPO, url } from '@/server/site';
-interface Props { title: string; description: string; path: string; crumbs?: [string, string][]; ld?: object | object[]; noindex?: boolean; type?: 'website' | 'article' }
-const { title, description, path, crumbs, ld, noindex, type = 'website' } = Astro.props;
+interface Props { title: string; description: string; path: string; crumbs?: [string, string][]; ld?: object | object[]; noindex?: boolean; type?: 'website' | 'article'; photo?: boolean }
+const { title, description, path, crumbs, ld, noindex, type = 'website', photo } = Astro.props;
 const abs = (p: string) => new URL(url(p), Astro.site).href;
 const full = path === '' ? 'VitalParallax: a new perspective on human health' : `${title} | VitalParallax`;
 const lds = [...(ld ? (Array.isArray(ld) ? ld : [ld]) : []), ...(crumbs ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [['Home', ''], ...crumbs].map(([n, p], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: abs(p) })) }] : [])];
@@ -27,7 +27,7 @@ const csp = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 's
 </head>
 <body data-base={url()}>
 <a class="skip" href="#main">Skip to content</a>
-<Header lab="vital-parallax" home={url()} nav={L(NAV)} groups={[['Tools', L(MORE)], ['Topics', L(DOMAINS)], ['Data', L(DATA)], ['Help', L(HELP)]]} searchId="find-btn" searchLabel="Search countries and data" />
+<Header lab="vital-parallax" home={url()} nav={L(NAV)} groups={[['Tools', L(MORE)], ['Topics', L(DOMAINS)], ['Data', L(DATA)], ['Help', L(HELP)]]} searchId="find-btn" searchLabel="Search countries and data" over={photo} photo={photo} />
 <dialog id="find" aria-label="Search VitalParallax"><div style="padding:16px"><form class="search" action={url('ask/')} role="search" style="position:static"><label class="sr" for="find-q">Search countries, indicators and topics, or ask a question</label><input id="find-q" name="q" type="search" autocomplete="off" placeholder="Country, indicator or question" data-suggest="#find-hits" /></form><ul class="hits" id="find-hits" role="listbox" aria-label="Suggestions"></ul></div></dialog>
 <main id="main" tabindex="-1" style="outline:none">
 {crumbs ? <div class="wrap page"><nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav><slot /></div> : <slot />}

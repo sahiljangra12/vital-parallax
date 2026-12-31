@@ -1,0 +1,82 @@
+{
+ "observatory": {
+  "caption": "The Very Large Telescope in Chile, with a laser guide star and the Milky Way",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Guide_star_in_the_Milky_Way_(_D5D0687-CC).jpg",
+  "alt": "Telescope domes under the Milky Way, with an orange laser beam rising into the sky"
+ },
+ "library": {
+  "caption": "The reading room of the John Rylands Library, Manchester",
+  "credit": "Michael D Beckwith",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:The_John_Rylands_Library_Reading_Room_Enclosure.jpg",
+  "alt": "A tall Gothic reading room lined with books and lit by lamps"
+ },
+ "kilogram": {
+  "caption": "A historical standard weight",
+  "credit": "National Institute of Standards and Technology",
+  "license": "public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:MassStandards_010.jpg",
+  "alt": "A polished metal cylinder on a cloth"
+ },
+ "balance": {
+  "caption": "Analytical and tare balances, Sugar Museum, Berlin",
+  "credit": "FA2010",
+  "license": "public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Analysenwaage_Tarierwaage_Zucker-Museum.jpg",
+  "alt": "Old brass laboratory balances in glass cases"
+ },
+ "chip": {
+  "caption": "The bare silicon of an Nvidia GM200 graphics processor",
+  "credit": "Fritzchens Fritz",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Nvidia_GM200_GeForce_GTX_980_Ti_die_shot.jpg",
+  "alt": "The colored grid of circuits on a computer chip, seen from above"
+ },
+ "discover": {
+  "caption": "The Discover supercomputer at NASA’s Goddard Space Flight Center, 2015",
+  "credit": "NASA/Goddard/Bill Hrybyk",
+  "license": "public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:NCCS_Discover_Supercomputer_(GSFC_20151001_2015-17981_264-268).jpg",
+  "alt": "An aisle between tall supercomputer cabinets lit in blue"
+ },
+ "nautilus": {
+  "caption": "A nautilus shell cut in half, Fernbank Museum of Natural History, Atlanta",
+  "credit": "Daderot",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Nautilus_pompilius_-_Fernbank_Museum_of_Natural_History_-_DSC00294.JPG",
+  "alt": "The spiral chambers of a nautilus shell"
+ },
+ "bubble": {
+  "caption": "Colored films on the surface of a soap bubble",
+  "credit": "KarlGaff",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lipid_Islands_on_Soap_Bubble_(horizontal).jpg",
+  "alt": "Round patches of bright color on a dark soap film"
+ },
+ "blood": {
+  "caption": "The bacterium that causes relapsing fever among red blood cells, scanning electron micrograph",
+  "credit": "NIAID",
+  "license": "public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Borrelia_hermsii_Bacteria_(13758011613).jpg",
+  "alt": "A green bacterium on dark red cells, greatly enlarged and colored"
+ },
+ "corridor": {
+  "caption": "A corridor of the NÄL hospital, Trollhättan, Sweden",
+  "credit": "W.carter",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Corridor_at_point_A_-_NÄL_hospital.jpg",
+  "alt": "A long hospital corridor with people at the far end"
+ }
+}

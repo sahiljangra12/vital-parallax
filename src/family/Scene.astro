@@ -1,0 +1,11 @@
+---
+/** One full-screen photograph with words on it. The picture, its author and its licence come from photos.json. */
+import P from './photos.json';
+interface Props { photo: keyof typeof P; first?: boolean; label?: string; pos?: string; id?: string }
+const { photo, first, label, pos, id } = Astro.props, p = P[photo], b = `${import.meta.env.BASE_URL.replace(/\/?$/, '/')}images/scenes/${photo}`;
+---
+<section class:list={['fam-sc', 'keep-dark', { first }]} id={id} aria-label={label}>
+  <picture><source media="(max-aspect-ratio: 4/5)" srcset={`${b}-p.webp`} /><source media="(max-width: 1200px)" srcset={`${b}-m.webp`} /><img src={`${b}.webp`} width="2400" height="1350" alt={p.alt} style={pos && `object-position:${pos}`} loading={first ? 'eager' : 'lazy'} fetchpriority={first ? 'high' : 'auto'} decoding="async" /></picture>
+  <div class="fam-sc-in"><slot /></div>
+  <p class="fam-sc-c">{p.caption}. <a href={p.source}>{p.credit}</a>, {p.license_url ? <a href={p.license_url}>{p.license}</a> : p.license}</p>
+</section>
