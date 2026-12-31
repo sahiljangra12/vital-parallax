@@ -97,3 +97,5 @@ details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer
 .lk1{display:inline-flex;align-items:center;gap:7px;margin-right:12px;white-space:nowrap}
 .tmap .lg.steps{flex-wrap:nowrap}.tmap .lg .st{width:auto;flex:1 1 0;min-width:0}.tmap .lg .nd2{flex:none}
 section>p+.chart,section>div+.chart{margin-top:22px}
+th button{white-space:nowrap}
+@media(max-width:480px){.act .btn{flex:1 1 auto;white-space:nowrap}}
