@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "version": "2026.12.29.1928",
+ "created": "2026-12-29T19:28:39Z",
+ "registry_hash": "6e9c687f466079ee",
+ "source_versions": {
+  "wdi": "2026-12-16",
+  "hnp": "2026-07-01",
+  "who": "2026-12-29",
+  "eurostat": "2026-12-29"
+ },
+ "n_indicators": 165,
+ "n_observations": 990895,
+ "files": {
+  "observations.csv.gz": "56cfb402112316a3c17a7b34e57b75846aa5cc399cbee665bf7206d85f6ebf6d",
+  "intervals.csv.gz": "246bdd18d8fc3e02327b4f9a95b8bafb3adec3eaef16aad2acffc64d612708b1",
+  "entities.json": "e866b055d4912704cf0c8e8c1c5068da002f5f21f2fbf1ed91bf6303fbc57c13",
+  "catalog.json": "1f1da68ea593972d8821a21234706fee515362bd6c0d1f329f66b2357ac97383",
+  "validation.json": "27b39768069784d2681ca0289dafa052c17332f420651df3f250433114b75c47",
+  "quarantine.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ "history": [
+  {
+   "version": "2026.12.29.1920",
+   "at": "2026-12-29T19:20:53Z",
+   "changed": 164,
+   "added": 990700,
+   "revised": 0,
+   "removed": 0,
+   "quarantined": 1,
+   "sources": [
+    "eurostat",
+    "hnp",
+    "wdi",
+    "who"
+   ]
+  },
+  {
+   "version": "2026.12.29.1925",
+   "at": "2026-12-29T19:25:40Z",
+   "changed": 0,
+   "added": 0,
+   "revised": 0,
+   "removed": 0,
+   "quarantined": 1,
+   "sources": []
+  },
+  {
+   "version": "2026.12.29.1928",
+   "at": "2026-12-29T19:28:39Z",
+   "changed": 1,
+   "added": 195,
+   "revised": 0,
+   "removed": 0,
+   "quarantined": 0,
+   "sources": [
+    "eurostat"
+   ]
+  }
+ ]
+}

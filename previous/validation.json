@@ -1,0 +1,3332 @@
+{
+ "life-expectancy": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 41 entities, e.g. AFG, AND, ARM, ASM, BDI, BGD"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 10.989,
+   "median": 67.251,
+   "max": 86.497
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 35 entities, e.g. ARM, ASM, BDI, BGD, BIH, BOL"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 11.274,
+   "median": 70.052,
+   "max": 88.626
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 53 entities, e.g. AND, ARM, ASM, BDI, BGD, BIH"
+  ],
+  "stats": {
+   "n": 17191,
+   "entities": 265,
+   "min": 10.128,
+   "median": 64.463,
+   "max": 84.56
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "survival-65-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 25 entities, e.g. ABW, ARM, ASM, BDI, BGD, BIH"
+  ],
+  "stats": {
+   "n": 17225,
+   "entities": 265,
+   "min": 0.004444,
+   "median": 74.144158,
+   "max": 96.556375
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "survival-65-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 44 entities, e.g. AFG, AND, ARM, ASM, BGD, BIH"
+  ],
+  "stats": {
+   "n": 17225,
+   "entities": 265,
+   "min": 9e-06,
+   "median": 61.7222814382349,
+   "max": 94.277157
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "healthy-life-expectancy": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. ARM, BOL, FSM, HND, HTI, MLT"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 22.0,
+   "median": 62.6,
+   "max": 73.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "healthy-life-expectancy-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. HND, HTI, LBY, LKA, LUX, MLT"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 22.8,
+   "median": 64.2,
+   "max": 74.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "healthy-life-expectancy-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. ARM, BOL, FSM, GMB, HND, HTI"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 21.3,
+   "median": 61.0,
+   "max": 72.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-60": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 15 entities, e.g. BFA, BGD, BOL, CMR, COD, ECU"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 10.2,
+   "median": 19.1,
+   "max": 26.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-expectancy-who": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 15 entities, e.g. ARM, BOL, FJI, HND, HTI, IDN"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 25.5,
+   "median": 72.4,
+   "max": 84.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "death-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 36 entities, e.g. ARM, ASM, BDI, BGD, BIH, CAF"
+  ],
+  "stats": {
+   "n": 17195,
+   "entities": 265,
+   "min": 0.841,
+   "median": 9.1,
+   "max": 153.963
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "adult-mortality-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 33 entities, e.g. ABW, AFG, ARM, ASM, BDI, BGD"
+  ],
+  "stats": {
+   "n": 17080,
+   "entities": 265,
+   "min": 18.473,
+   "median": 153.166712352396,
+   "max": 999.653
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "adult-mortality-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 58 entities, e.g. AFG, AGO, AND, ARM, BDI, BGD"
+  ],
+  "stats": {
+   "n": 17080,
+   "entities": 265,
+   "min": 31.218,
+   "median": 246.3585,
+   "max": 999.999
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "premature-ncd-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5126,
+   "entities": 233,
+   "min": 6.9,
+   "median": 21.4788537266221,
+   "max": 45.3
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "premature-ncd-mortality-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. SYC"
+  ],
+  "stats": {
+   "n": 5126,
+   "entities": 233,
+   "min": 4.3,
+   "median": 18.0,
+   "max": 40.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "premature-ncd-mortality-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. BOL"
+  ],
+  "stats": {
+   "n": 5126,
+   "entities": 233,
+   "min": 7.9,
+   "median": 24.4,
+   "max": 52.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ncd-mortality-std": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. DZA, KIR, TON, WSM"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 253.0,
+   "median": 1068.5,
+   "max": 2619.9
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "deaths-ncd-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1864,
+   "entities": 233,
+   "min": 7.97356264396172,
+   "median": 71.50572586930616,
+   "max": 96.0218711246936
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "deaths-communicable-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1864,
+   "entities": 233,
+   "min": 1.08095156551343,
+   "median": 19.242147581748398,
+   "max": 88.3475409927266
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "deaths-injury-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1864,
+   "entities": 233,
+   "min": 1.77577917713937,
+   "median": 7.562726598144344,
+   "max": 69.6862640050336
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "road-traffic-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. WSM"
+  ],
+  "stats": {
+   "n": 4629,
+   "entities": 238,
+   "min": 0.0,
+   "median": 17.6,
+   "max": 64.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poisoning-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. HND, SYR, TKM"
+  ],
+  "stats": {
+   "n": 5126,
+   "entities": 233,
+   "min": 0.0,
+   "median": 0.69,
+   "max": 10.63
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tuberculosis-incidence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. ERI, IDN, MCO"
+  ],
+  "stats": {
+   "n": 5632,
+   "entities": 227,
+   "min": 0.0,
+   "median": 63.0,
+   "max": 2700.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hiv-incidence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. ATG, BDI, MEA, MNA, SLV, TMN"
+  ],
+  "stats": {
+   "n": 5911,
+   "entities": 175,
+   "min": 0.01,
+   "median": 0.2,
+   "max": 33.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hiv-prevalence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 9 entities, e.g. BFA, EMU, EUU, GAB, MEA, MNA"
+  ],
+  "stats": {
+   "n": 6051,
+   "entities": 178,
+   "min": 0.1,
+   "median": 0.4,
+   "max": 30.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "malaria-incidence": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. AZE, BLZ, BTN, COM, ECU, LKA"
+  ],
+  "stats": {
+   "n": 3477,
+   "entities": 142,
+   "min": 0.0,
+   "median": 14.3054753880467,
+   "max": 718.98
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "preventable-mortality-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. ESP"
+  ],
+  "stats": {
+   "n": 440,
+   "entities": 36,
+   "min": 78.92,
+   "median": 156.38,
+   "max": 466.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "treatable-mortality-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 440,
+   "entities": 36,
+   "min": 30.7,
+   "median": 83.77000000000001,
+   "max": 300.56
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hospital-beds": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. BIH, ISR, KNA, PRY, RWA, SWE"
+  ],
+  "stats": {
+   "n": 5862,
+   "entities": 249,
+   "min": 0.115763798356056,
+   "median": 3.0999999046,
+   "max": 40.3154563903809
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "physicians": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. BRA, CAN, FIN, GEO, ITA, PHL"
+  ],
+  "stats": {
+   "n": 5533,
+   "entities": 256,
+   "min": 0.004,
+   "median": 1.411,
+   "max": 9.542
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "nurses": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. ATG, AUT, BRA, DNK, FIN, MOZ"
+  ],
+  "stats": {
+   "n": 3548,
+   "entities": 246,
+   "min": 0.047,
+   "median": 4.153,
+   "max": 20.83
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "community-health-workers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. CHN, KNA, MMR"
+  ],
+  "stats": {
+   "n": 214,
+   "entities": 75,
+   "min": 0.0,
+   "median": 0.382,
+   "max": 3.654
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "surgical-workforce": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 343,
+   "entities": 224,
+   "min": 0.03,
+   "median": 31.93,
+   "max": 195.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dentists": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. BRA, COL, CPV, DNK, ESP, MAR"
+  ],
+  "stats": {
+   "n": 3326,
+   "entities": 192,
+   "min": 0.0,
+   "median": 3.58,
+   "max": 18.79
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pharmacists": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 12 entities, e.g. CIV, CYP, DNK, DZA, FIN, GHA"
+  ],
+  "stats": {
+   "n": 3064,
+   "entities": 190,
+   "min": 0.0,
+   "median": 3.795,
+   "max": 27.67
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hospital-density": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 137,
+   "entities": 137,
+   "min": 0.0,
+   "median": 1.1113,
+   "max": 56.44695
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-spending-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5716,
+   "entities": 241,
+   "min": 1.22260201,
+   "median": 5.45901799,
+   "max": 27.08968544
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-spending-pc": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5713,
+   "entities": 241,
+   "min": 4.17578602,
+   "median": 253.63349915,
+   "max": 13473.19335938
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-spending-pc-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5715,
+   "entities": 241,
+   "min": 6.10639341351946,
+   "median": 553.070828712859,
+   "max": 13473.1932166645
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-health-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5699,
+   "entities": 241,
+   "min": 0.78598934,
+   "median": 51.2352965581009,
+   "max": 99.87667084
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-health-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5699,
+   "entities": 241,
+   "min": 0.06221032,
+   "median": 2.67641234,
+   "max": 22.25426292
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-health-budget": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. COD, TKM"
+  ],
+  "stats": {
+   "n": 4984,
+   "entities": 221,
+   "min": 0.73440903,
+   "median": 9.551224126817955,
+   "max": 37.61906815
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "government-health-pc-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5698,
+   "entities": 241,
+   "min": 0.259136637916028,
+   "median": 274.174328055148,
+   "max": 8393.72749463871
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "private-health-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5699,
+   "entities": 241,
+   "min": 0.06144708,
+   "median": 41.90866089,
+   "max": 89.16981506
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "private-health-pc-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. KIR"
+  ],
+  "stats": {
+   "n": 5698,
+   "entities": 241,
+   "min": 0.604155693151146,
+   "median": 222.784797086892,
+   "max": 7094.54104639209
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "out-of-pocket-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5716,
+   "entities": 241,
+   "min": 0.04458594,
+   "median": 32.265535355,
+   "max": 87.90393829
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "out-of-pocket-pc-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. KIR"
+  ],
+  "stats": {
+   "n": 5715,
+   "entities": 241,
+   "min": 0.115815416742637,
+   "median": 183.332401806025,
+   "max": 2335.3275237552
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "external-health-share": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. GRC, LBY, LUX, MDV, MYS, ROU"
+  ],
+  "stats": {
+   "n": 4984,
+   "entities": 226,
+   "min": 0.0,
+   "median": 2.04142034,
+   "max": 81.58046722
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "health-capital-gdp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 5 entities, e.g. ARG, DMA, MRT, TON, UZB"
+  ],
+  "stats": {
+   "n": 2200,
+   "entities": 145,
+   "min": 0.0,
+   "median": 0.233552237758694,
+   "max": 26.8864959666667
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita-ppp": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. GUY"
+  ],
+  "stats": {
+   "n": 8714,
+   "entities": 247,
+   "min": 510.82282292831,
+   "median": 12057.90451196855,
+   "max": 174569.611322003
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gdp-per-capita": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 6 entities, e.g. CHN, GIN, GNQ, GUY, IRQ, ZWE"
+  ],
+  "stats": {
+   "n": 14816,
+   "entities": 262,
+   "min": 11.8013216738981,
+   "median": 1986.693984433535,
+   "max": 312316.953230325
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-total": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. LBN, SYC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 2715.0,
+   "median": 6835222.0,
+   "max": 8216360214.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-growth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 33 entities, e.g. BEN, BIH, BTN, ERI, ETH, GNB"
+  ],
+  "stats": {
+   "n": 17193,
+   "entities": 265,
+   "min": -27.4707864795381,
+   "median": 1.68866980012568,
+   "max": 21.4259113885264
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-0-14": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 10.2044670479846,
+   "median": 35.55393305417145,
+   "max": 54.6980585850296
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-15-64": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 36.4287424284172,
+   "median": 59.64362569513325,
+   "max": 85.249493997149
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-65-plus": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAF"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 0.862464636843677,
+   "median": 4.516199362270585,
+   "max": 37.3192825810471
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 17.3027784465212,
+   "median": 67.79626408636045,
+   "max": 174.508438987093
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio-old": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 1.01168720316911,
+   "median": 7.833473448719225,
+   "max": 74.7919267582189
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "dependency-ratio-young": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MAC"
+  ],
+  "stats": {
+   "n": 17460,
+   "entities": 265,
+   "min": 14.6900594581344,
+   "median": 59.38290284367725,
+   "max": 144.877837245661
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "fertility-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. IRQ"
+  ],
+  "stats": {
+   "n": 17193,
+   "entities": 265,
+   "min": 0.582,
+   "median": 3.315,
+   "max": 8.864
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "adolescent-fertility": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 17225,
+   "entities": 265,
+   "min": 0.465,
+   "median": 60.93,
+   "max": 229.604
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "birth-rate": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. KHM, KWT"
+  ],
+  "stats": {
+   "n": 17195,
+   "entities": 265,
+   "min": 3.519,
+   "median": 26.448,
+   "max": 57.613
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "urban-population": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. CZE, KHM, LBR, MNP, SUR, SYR"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": 1.83856656446502,
+   "median": 49.50506792498165,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "population-density": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 22 entities, e.g. ARB, CEB, CSS, ECA, ECS, ECU"
+  ],
+  "stats": {
+   "n": 15558,
+   "entities": 264,
+   "min": 0.0986245244366403,
+   "median": 57.556873476936644,
+   "max": 21530.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "net-migration": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 100 entities, e.g. ARE, ARM, AZE, BEN, BGR, BHR"
+  ],
+  "stats": {
+   "n": 17490,
+   "entities": 265,
+   "min": -10308971.0,
+   "median": -1128.0,
+   "max": 10261166.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "migrant-stock": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2112,
+   "entities": 264,
+   "min": 0.0,
+   "median": 3.8,
+   "max": 86.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sex-ratio-birth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. HKG, VNM"
+  ],
+  "stats": {
+   "n": 17225,
+   "entities": 265,
+   "min": 0.967,
+   "median": 1.051,
+   "max": 1.282
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "maternal-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 14 entities, e.g. BRN, COL, CSS, CUB, GUY, JOR"
+  ],
+  "stats": {
+   "n": 9438,
+   "entities": 242,
+   "min": 1.0,
+   "median": 86.0,
+   "max": 8045.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "maternal-mortality-national": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1196,
+   "entities": 111,
+   "min": 0.0,
+   "median": 44.53536408713575,
+   "max": 2037.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "maternal-mortality-who": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 25 entities, e.g. AND, ARM, BRN, COL, CUB, CYP"
+  ],
+  "stats": {
+   "n": 7605,
+   "entities": 195,
+   "min": 1.091314101,
+   "median": 71.31226187,
+   "max": 8044.862936
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "maternal-lifetime-risk": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 12 entities, e.g. BDI, CUB, CYP, KEN, KWT, MCO"
+  ],
+  "stats": {
+   "n": 9438,
+   "entities": 242,
+   "min": 0.00103935611839151,
+   "median": 0.2398522180991655,
+   "max": 35.8898928593161
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "skilled-birth": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. BRA, BRB, ECU, MKD"
+  ],
+  "stats": {
+   "n": 3149,
+   "entities": 254,
+   "min": 5.0,
+   "median": 98.6,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "prenatal-care": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1065,
+   "entities": 207,
+   "min": 15.4,
+   "median": 90.38,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "prenatal-care-four": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 731,
+   "entities": 181,
+   "min": 6.0,
+   "median": 64.9,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "modern-contraception-demand": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 309,
+   "entities": 89,
+   "min": 5.4,
+   "median": 47.0,
+   "max": 86.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "neonatal-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. MCO, PRY, SLB"
+  ],
+  "stats": {
+   "n": 11750,
+   "entities": 244,
+   "min": 0.5,
+   "median": 18.4,
+   "max": 104.2
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "infant-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 16 entities, e.g. AFG, BGD, BIH, CAF, COD, ERI"
+  ],
+  "stats": {
+   "n": 13510,
+   "entities": 244,
+   "min": 1.2,
+   "median": 33.7,
+   "max": 484.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "under5-mortality": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 21 entities, e.g. AFG, ARM, BGD, BHS, BIH, CAF"
+  ],
+  "stats": {
+   "n": 13541,
+   "entities": 244,
+   "min": 1.3,
+   "median": 41.7939032990082,
+   "max": 780.9
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "under5-mortality-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 24 entities, e.g. AFG, ARM, BGD, BHS, BIH, CAF"
+  ],
+  "stats": {
+   "n": 13510,
+   "entities": 244,
+   "min": 1.1,
+   "median": 37.7,
+   "max": 775.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "under5-mortality-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 19 entities, e.g. AFG, ARM, BGD, BHS, BIH, CAF"
+  ],
+  "stats": {
+   "n": 13510,
+   "entities": 244,
+   "min": 1.4,
+   "median": 45.0550559925181,
+   "max": 786.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "under5-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 20 entities, e.g. ARM, BGD, BIH, CAF, ERI, GTM"
+  ],
+  "stats": {
+   "n": 13104,
+   "entities": 244,
+   "min": 0.0,
+   "median": 7558.0,
+   "max": 12970030.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "child-mortality-5-14": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 45 entities, e.g. BGD, BHS, CAF, CIV, COD, CPV"
+  ],
+  "stats": {
+   "n": 8540,
+   "entities": 244,
+   "min": 0.2,
+   "median": 2.3,
+   "max": 178.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "low-birthweight": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. UZB"
+  ],
+  "stats": {
+   "n": 3953,
+   "entities": 190,
+   "min": 3.581594293,
+   "median": 10.2450311761039,
+   "max": 32.47047565
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-dpt": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 10 entities, e.g. BLR, CEB, CYP, GNQ, IRL, KWT"
+  ],
+  "stats": {
+   "n": 10169,
+   "entities": 241,
+   "min": 1.0,
+   "median": 86.5064754023475,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-measles": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 13 entities, e.g. CEB, EAP, EAS, GNQ, GRC, IRL"
+  ],
+  "stats": {
+   "n": 10046,
+   "entities": 241,
+   "min": 0.0130536349015572,
+   "median": 85.0,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-measles-2": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 22 entities, e.g. ALB, AUS, BTN, DNK, ESP, FJI"
+  ],
+  "stats": {
+   "n": 5025,
+   "entities": 194,
+   "min": 0.0,
+   "median": 79.0,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "immunization-hepb": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 15 entities, e.g. AFE, BGD, BLR, CEB, HPC, KWT"
+  ],
+  "stats": {
+   "n": 6578,
+   "entities": 237,
+   "min": 0.0,
+   "median": 86.6936523507236,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "breastfeeding": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 784,
+   "entities": 182,
+   "min": 0.1060219,
+   "median": 34.0,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "birth-registration": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 655,
+   "entities": 215,
+   "min": 2.7,
+   "median": 94.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "diabetes": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 525,
+   "entities": 257,
+   "min": 0.0,
+   "median": 8.1,
+   "max": 31.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "diabetes-who": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 6501,
+   "entities": 197,
+   "min": 2.3251198,
+   "median": 8.7017678,
+   "max": 34.821999
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hypertension": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 21 entities, e.g. AFG, ARE, ARG, BLR, BOL, BTN"
+  ],
+  "stats": {
+   "n": 5790,
+   "entities": 193,
+   "min": 19.8,
+   "median": 37.6,
+   "max": 56.6
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hypertension-treated": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. VUT"
+  ],
+  "stats": {
+   "n": 5790,
+   "entities": 193,
+   "min": 3.5,
+   "median": 30.5,
+   "max": 73.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hypertension-controlled": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. MDA, PRY, UKR, WSM"
+  ],
+  "stats": {
+   "n": 5790,
+   "entities": 193,
+   "min": 0.8,
+   "median": 8.4,
+   "max": 60.9
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "obesity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 8865,
+   "entities": 197,
+   "min": 0.14413897,
+   "median": 13.383298,
+   "max": 75.865024
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "obesity-crude": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 8865,
+   "entities": 197,
+   "min": 0.12478805,
+   "median": 13.161531,
+   "max": 75.812286
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tobacco": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1917,
+   "entities": 213,
+   "min": 3.1,
+   "median": 23.3144399758685,
+   "max": 68.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tobacco-female": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1917,
+   "entities": 213,
+   "min": 0.0,
+   "median": 8.55372872047081,
+   "max": 68.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tobacco-male": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1917,
+   "entities": 213,
+   "min": 5.8,
+   "median": 34.7,
+   "max": 82.2
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "alcohol": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. MLI, PAN, RWA"
+  ],
+  "stats": {
+   "n": 4899,
+   "entities": 235,
+   "min": 0.0,
+   "median": 4.82436034886417,
+   "max": 19.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "inactivity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4462,
+   "entities": 194,
+   "min": 2.6952345,
+   "median": 24.490508,
+   "max": 66.137848
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "blood-glucose-raised": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 103 entities, e.g. AFG, ALB, ARM, BEN, BFA, BGD"
+  ],
+  "stats": {
+   "n": 6615,
+   "entities": 189,
+   "min": 1.3,
+   "median": 6.4,
+   "max": 29.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "suicide-rate-std": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. LAO"
+  ],
+  "stats": {
+   "n": 4464,
+   "entities": 186,
+   "min": 0.0,
+   "median": 11.25,
+   "max": 55.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "psychiatrists": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 145,
+   "entities": 145,
+   "min": 0.0,
+   "median": 1.39203,
+   "max": 48.03998
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "psychologists": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 119,
+   "entities": 119,
+   "min": 0.0,
+   "median": 1.2392,
+   "max": 222.57249
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mental-health-nurses": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 126,
+   "entities": 126,
+   "min": 0.0,
+   "median": 4.4523150000000005,
+   "max": 150.25142
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mental-health-social-workers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 99,
+   "entities": 99,
+   "min": 0.0,
+   "median": 0.45266,
+   "max": 145.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mental-health-outpatient": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 137,
+   "entities": 137,
+   "min": 0.00593,
+   "median": 0.70068,
+   "max": 20.47511
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mental-hospital-beds": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 131,
+   "entities": 131,
+   "min": 0.0,
+   "median": 11.20889,
+   "max": 196.62519
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mental-health-budget": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 78,
+   "entities": 78,
+   "min": 0.01,
+   "median": 2.79,
+   "max": 12.91
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "depressive-symptoms-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 60,
+   "entities": 32,
+   "min": 2.2,
+   "median": 6.0,
+   "max": 10.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "life-satisfaction-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 195,
+   "entities": 35,
+   "min": 4.8,
+   "median": 7.3,
+   "max": 8.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 195,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "undernourishment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5142,
+   "entities": 216,
+   "min": 2.5,
+   "median": 7.26884787968818,
+   "max": 72.5
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "food-insecurity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1533,
+   "entities": 180,
+   "min": 1.0,
+   "median": 23.6,
+   "max": 89.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "food-insecurity-severe": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. MLI"
+  ],
+  "stats": {
+   "n": 1513,
+   "entities": 178,
+   "min": 0.0,
+   "median": 4.9,
+   "max": 65.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "stunting": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 7 entities, e.g. IRL, LTU, LVA, POL, PRT, SGP"
+  ],
+  "stats": {
+   "n": 5186,
+   "entities": 208,
+   "min": 0.9,
+   "median": 19.5,
+   "max": 63.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "wasting": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. LCN, NAC"
+  ],
+  "stats": {
+   "n": 1479,
+   "entities": 178,
+   "min": 0.0,
+   "median": 5.5,
+   "max": 25.3
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "child-overweight": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 18 entities, e.g. BGD, BWA, CUB, FJI, GHA, GIN"
+  ],
+  "stats": {
+   "n": 5225,
+   "entities": 209,
+   "min": 0.6,
+   "median": 5.8,
+   "max": 28.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "child-underweight": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. HIC"
+  ],
+  "stats": {
+   "n": 1477,
+   "entities": 176,
+   "min": 0.0,
+   "median": 12.5,
+   "max": 66.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "anemia-women": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. QAT"
+  ],
+  "stats": {
+   "n": 5760,
+   "entities": 240,
+   "min": 6.9,
+   "median": 25.2,
+   "max": 63.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "anemia-children": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4736,
+   "entities": 237,
+   "min": 5.8,
+   "median": 31.7,
+   "max": 88.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "vitamin-a": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. PRK, TZA"
+  ],
+  "stats": {
+   "n": 1615,
+   "entities": 81,
+   "min": 0.0,
+   "median": 65.6770307669974,
+   "max": 99.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "iodized-salt": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 430,
+   "entities": 140,
+   "min": 2.0,
+   "median": 79.8,
+   "max": 99.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pm25-exposure": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. BRA, ECU"
+  ],
+  "stats": {
+   "n": 8432,
+   "entities": 248,
+   "min": 1.38685225018092,
+   "median": 22.67993549232265,
+   "max": 124.657449236908
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "pm25-above-guideline": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 29 entities, e.g. BGR, BHS, CHN, CRI, CSS, DOM"
+  ],
+  "stats": {
+   "n": 2904,
+   "entities": 242,
+   "min": 0.0,
+   "median": 100.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "air-pollution-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 231,
+   "entities": 231,
+   "min": 7.4,
+   "median": 91.6,
+   "max": 305.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unsafe-water-deaths": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 231,
+   "entities": 231,
+   "min": 0.4,
+   "median": 7.1,
+   "max": 108.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "drinking-water-basic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 51 entities, e.g. ASM, BFA, BHS, BLR, BLZ, BRN"
+  ],
+  "stats": {
+   "n": 6398,
+   "entities": 262,
+   "min": 18.7590608817132,
+   "median": 93.63396255918715,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "drinking-water-safe": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 35 entities, e.g. AFG, AUT, BEL, BGR, BHR, BIH"
+  ],
+  "stats": {
+   "n": 4411,
+   "entities": 179,
+   "min": 1.28395845752752,
+   "median": 71.3119157299908,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-basic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 57 entities, e.g. AFG, AGO, ATG, AUS, BGR, BHR"
+  ],
+  "stats": {
+   "n": 6363,
+   "entities": 262,
+   "min": 2.9657663244498,
+   "median": 85.5096832210543,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-safe": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 24 entities, e.g. AND, ARG, ASM, AUT, DJI, DOM"
+  ],
+  "stats": {
+   "n": 4319,
+   "entities": 176,
+   "min": 0.0,
+   "median": 45.4978643473646,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "handwashing": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 36 entities, e.g. AZE, BEN, BFA, BGD, COG, COM"
+  ],
+  "stats": {
+   "n": 2190,
+   "entities": 153,
+   "min": 0.0,
+   "median": 57.8747261658094,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "clean-cooking": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 6000,
+   "entities": 240,
+   "min": 0.0,
+   "median": 79.05423414883255,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "slum-population": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2435,
+   "entities": 244,
+   "min": 0.0,
+   "median": 22.0180522420134,
+   "max": 99.80584
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "low-elevation": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 789,
+   "entities": 263,
+   "min": 0.0,
+   "median": 3.14638041302903,
+   "max": 79.8380918386046
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "gini": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 2434,
+   "entities": 171,
+   "min": 20.2,
+   "median": 35.3,
+   "max": 71.1
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "poverty-extreme": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 3 entities, e.g. BLR, KAZ, MDA"
+  ],
+  "stats": {
+   "n": 3013,
+   "entities": 186,
+   "min": 0.0,
+   "median": 3.2,
+   "max": 97.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "literacy": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. SAS, TSA"
+  ],
+  "stats": {
+   "n": 3018,
+   "entities": 216,
+   "min": 8.82999992370605,
+   "median": 78.43000030517581,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unemployment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 8 entities, e.g. AFG, BRN, IND, KGZ, MMR, NPL"
+  ],
+  "stats": {
+   "n": 8211,
+   "entities": 235,
+   "min": 0.1,
+   "median": 6.278,
+   "max": 38.8
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-rural": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 61 entities, e.g. ALB, ARE, ARG, ARM, ATG, AUS"
+  ],
+  "stats": {
+   "n": 5437,
+   "entities": 222,
+   "min": 7.51270895894699,
+   "median": 84.1693686897037,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "water-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 85 entities, e.g. AFG, ARE, ARG, ARM, ATG, AUS"
+  ],
+  "stats": {
+   "n": 5728,
+   "entities": 232,
+   "min": 48.0642368390066,
+   "median": 96.67224774724684,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-rural": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 68 entities, e.g. AGO, ALB, ARG, ATG, BDI, BIH"
+  ],
+  "stats": {
+   "n": 5361,
+   "entities": 219,
+   "min": 0.0,
+   "median": 69.7946421966589,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "sanitation-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 71 entities, e.g. AGO, ALB, ARG, ARM, ATG, AUT"
+  ],
+  "stats": {
+   "n": 5656,
+   "entities": 230,
+   "min": 8.99640314075445,
+   "median": 87.8557920115522,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "birth-registration-rural": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 362,
+   "entities": 120,
+   "min": 1.5,
+   "median": 75.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "birth-registration-urban": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 362,
+   "entities": 120,
+   "min": 5.3,
+   "median": 87.6,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "unmet-need-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 611,
+   "entities": 37,
+   "min": 0.0,
+   "median": 2.1,
+   "max": 16.4
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "good-health-eu": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 700,
+   "entities": 37,
+   "min": 35.0,
+   "median": 69.0,
+   "max": 84.7
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "uhc-index": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 5784,
+   "entities": 241,
+   "min": 13.0,
+   "median": 67.67419342909275,
+   "max": 92.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "uhc-maternal-child": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4920,
+   "entities": 205,
+   "min": 11.0,
+   "median": 69.0,
+   "max": 92.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "uhc-infectious": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4920,
+   "entities": 205,
+   "min": 2.0,
+   "median": 85.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "uhc-chronic": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4920,
+   "entities": 205,
+   "min": 4.0,
+   "median": 59.0,
+   "max": 82.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "uhc-capacity": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4920,
+   "entities": 205,
+   "min": 9.0,
+   "median": 72.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "financial-hardship": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 1360,
+   "entities": 176,
+   "min": 0.46,
+   "median": 17.95,
+   "max": 77.45
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "catastrophic-10": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 977,
+   "entities": 163,
+   "min": 0.0,
+   "median": 7.41,
+   "max": 44.82
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "surgery-cost-risk": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 2 entities, e.g. BIH, POL"
+  ],
+  "stats": {
+   "n": 3078,
+   "entities": 181,
+   "min": 0.0,
+   "median": 19.3736707743513,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "tb-treatment-success": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4918,
+   "entities": 228,
+   "min": 0.0,
+   "median": 82.0,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "hiv-treatment": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 4259,
+   "entities": 175,
+   "min": 0.0,
+   "median": 34.0,
+   "max": 98.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "surgical-procedures": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 181,
+   "entities": 138,
+   "min": 43.0,
+   "median": 3746.0,
+   "max": 28907.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "death-registration": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 669,
+   "entities": 149,
+   "min": 0.0,
+   "median": 96.1,
+   "max": 100.0
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "rd-spending": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 195,
+   "entities": 195,
+   "min": 0.0061,
+   "median": 0.56755,
+   "max": 6.33094
+  },
+  "withheld": [
+   {
+    "entity": "VEN",
+    "year": 2016,
+    "source_value": 7851616267.40946,
+    "reason": "No country spends more than about 7% of its output on research. The source value is in the wrong unit."
+   }
+  ],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "researchers": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 1 entities, e.g. KWT"
+  ],
+  "stats": {
+   "n": 2489,
+   "entities": 177,
+   "min": 1.44569,
+   "median": 1465.27746,
+   "max": 20047.04652
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "journal-articles": {
+  "status": "passed",
+  "errors": [],
+  "flags": [
+   "L4 large year-to-year jumps in 4 entities, e.g. IDN, IRQ, SOM, UZB"
+  ],
+  "stats": {
+   "n": 6860,
+   "entities": 245,
+   "min": 0.0,
+   "median": 484.03499999999997,
+   "max": 3271296.24439727
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "mri-units": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 315,
+   "entities": 143,
+   "min": 0.0,
+   "median": 1.40634,
+   "max": 141.22
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "ct-units": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 322,
+   "entities": 146,
+   "min": 0.0,
+   "median": 4.92504,
+   "max": 141.22
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ },
+ "radiotherapy-units": {
+  "status": "passed",
+  "errors": [],
+  "flags": [],
+  "stats": {
+   "n": 481,
+   "entities": 179,
+   "min": 0.0,
+   "median": 1.10496,
+   "max": 51.28205
+  },
+  "withheld": [],
+  "checked": "2026-12-29T19:28:39Z",
+  "change": {
+   "added": 0,
+   "removed": 0,
+   "revised": 0
+  }
+ }
+}

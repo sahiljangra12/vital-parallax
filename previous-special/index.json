@@ -1,0 +1,128 @@
+{
+ "quintiles": {
+  "title": "Health services by household wealth",
+  "publisher": "World Bank, from Demographic and Health Surveys and MICS",
+  "license": "CC BY 4.0",
+  "release": "2022-12-13",
+  "retrieved": "2026-12-29T19:21:48Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "fb0803c59ebae530c1cd05cf060dafab9c2c25169e07d58b0eab069f364af0f4",
+  "bytes": 46820,
+  "checks": [
+   {
+    "name": "All five wealth groups present for every survey shown",
+    "n": 3930,
+    "detail": "surveys with a missing group are left out",
+    "passed": true
+   }
+  ]
+ },
+ "europe": {
+  "title": "Unmet need for care by income, Europe",
+  "publisher": "Eurostat, EU-SILC",
+  "license": "CC BY 4.0",
+  "release": "2026-12-16",
+  "retrieved": "2026-12-29T19:21:48Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "ea0ca5e65ddf9f3568bd0968472bdd0d566f8b93a3fecac4ac4acdcce339e9ae",
+  "bytes": 8090,
+  "checks": [
+   {
+    "name": "Values flagged by Eurostat as unreliable stay hidden",
+    "n": 0,
+    "detail": "0 values left out",
+    "passed": true
+   }
+  ]
+ },
+ "baltimore": {
+  "title": "Baltimore and Maryland health access",
+  "publisher": "US Census Bureau, CDC, HRSA and CMS",
+  "license": "US public domain",
+  "release": "ACS 2020–2024, PLACES 2025-12-04, CMS 2026-11-12",
+  "retrieved": "2026-12-29T19:21:48Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "846d7cd8278b8622887c8994fbc650d280eda2c2a068b3e434b22161a4108b2a",
+  "bytes": 150069,
+  "checks": [
+   {
+    "name": "Tracts with no published health estimate stay blank",
+    "n": 1,
+    "detail": "1 of 199 tracts have no CDC estimate, because too few people live there",
+    "passed": true
+   },
+   {
+    "name": "Tract populations add up to the city total",
+    "n": 199,
+    "detail": "573,243 against 573,243",
+    "passed": true
+   },
+   {
+    "name": "Hospitals placed on the map",
+    "n": 56,
+    "detail": "52 of 56 addresses matched by the Census geocoder",
+    "passed": true
+   }
+  ]
+ },
+ "us_history": {
+  "title": "United States mortality since 1900",
+  "publisher": "CDC National Center for Health Statistics",
+  "license": "US public domain",
+  "release": "2020-09-08",
+  "retrieved": "2026-12-29T19:21:48Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "1640fe9496dc018082b501d398593d31749677299bedf903f9dfbc80184c2f86",
+  "bytes": 7398,
+  "checks": [
+   {
+    "name": "The 1918 influenza pandemic is visible in the series",
+    "n": 1,
+    "detail": "50.9 years in 1917, 39.1 in 1918, 54.7 in 1919",
+    "passed": true
+   }
+  ]
+ },
+ "forecasts": {
+  "title": "FluSight forecasts and outcomes",
+  "publisher": "CDC FluSight Forecast Hub",
+  "license": "MIT licence (hub); forecasts CC BY 4.0 unless a team says otherwise",
+  "release": "2026-12-30",
+  "retrieved": "2026-12-31T16:22:45Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "adc4e632d2d041733b199470eeaa392801710ccf70852605a66a29f1db543d2e",
+  "bytes": 75842,
+  "checks": [
+   {
+    "name": "Forecast weeks line up with the weeks they predict",
+    "n": 49555,
+    "detail": "0 of 49,555 forecasts misaligned",
+    "passed": true
+   },
+   {
+    "name": "No outcome was public before its forecast was due",
+    "n": 382,
+    "detail": "0 of 382 forecast weeks, tested against 382 archived pairs from 2023-09-23",
+    "passed": true
+   }
+  ]
+ },
+ "pyramids": {
+  "title": "Population by age and sex",
+  "publisher": "World Bank, from UN World Population Prospects",
+  "license": "CC BY 4.0",
+  "release": "2026-07-01",
+  "retrieved": "2026-12-29T19:29:30Z",
+  "checked": "2026-12-31T16:22:45Z",
+  "sha256": "0c4690019ae67677dd8344e38234e1c7a6310b432b6a252975e5e1d74852b2c5",
+  "bytes": 2476905,
+  "checks": [
+   {
+    "name": "Age groups add up to the published total population",
+    "n": 1280,
+    "detail": "largest gap 5.32%. Gaps above 1%: GEO, MDA, PRT. Held back because the gap is above 10%: QAT",
+    "passed": true
+   }
+  ]
+ }
+}

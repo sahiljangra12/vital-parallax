@@ -1,0 +1,275 @@
+{
+ "version": "2026.12.29.1928",
+ "tests": [
+  {
+   "name": "Health spending share equals spending per person divided by GDP per person",
+   "kind": "recalculation",
+   "n": 4534,
+   "passed": false,
+   "tolerance": "10% per value, 98% of values",
+   "detail": "4014 of 4534 values agree. WHO divides by the GDP it held at the time, and the World Bank has revised GDP since, so some gaps are expected.",
+   "blocking": false
+  },
+  {
+   "name": "Out-of-pocket share equals out-of-pocket spending divided by total spending",
+   "kind": "recalculation",
+   "n": 4561,
+   "passed": true,
+   "tolerance": "5% per value, 98% of values",
+   "detail": "4561 of 4561 values agree.",
+   "blocking": true
+  },
+  {
+   "name": "Government share of GDP equals its share of health spending times the health share of GDP",
+   "kind": "recalculation",
+   "n": 4546,
+   "passed": true,
+   "tolerance": "5% per value, 98% of values",
+   "detail": "4546 of 4546 values agree.",
+   "blocking": true
+  },
+  {
+   "name": "Old-age dependency ratio equals ages 65 and over divided by ages 15 to 64",
+   "kind": "recalculation",
+   "n": 14292,
+   "passed": true,
+   "tolerance": "1% per value, 98% of values",
+   "detail": "14292 of 14292 values agree.",
+   "blocking": true
+  },
+  {
+   "name": "Child dependency ratio equals ages 0 to 14 divided by ages 15 to 64",
+   "kind": "recalculation",
+   "n": 14292,
+   "passed": true,
+   "tolerance": "1% per value, 98% of values",
+   "detail": "14292 of 14292 values agree.",
+   "blocking": true
+  },
+  {
+   "name": "The three age groups add up to 100%",
+   "kind": "recalculation",
+   "n": 17490,
+   "passed": true,
+   "tolerance": "0.01 points",
+   "detail": "largest gap 0.0005 points",
+   "blocking": true
+  },
+  {
+   "name": "Government, private and external health spending add up to 100%",
+   "kind": "recalculation",
+   "n": 4547,
+   "passed": true,
+   "tolerance": "2 points, 95% of values",
+   "detail": "4547 of 4547 country-years add up",
+   "blocking": false
+  },
+  {
+   "name": "Newborn mortality is never above infant mortality",
+   "kind": "logic",
+   "n": 11743,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 11743 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Infant mortality is never above under-five mortality",
+   "kind": "logic",
+   "n": 13510,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 13510 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Healthy life expectancy is never above life expectancy (WHO)",
+   "kind": "logic",
+   "n": 4464,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 4464 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Safely managed water never exceeds basic water",
+   "kind": "logic",
+   "n": 4411,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 4411 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Safely managed sanitation never exceeds basic sanitation",
+   "kind": "logic",
+   "n": 4317,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 4317 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Controlled high blood pressure never exceeds treated",
+   "kind": "logic",
+   "n": 5790,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 5790 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Severe food insecurity never exceeds moderate or severe",
+   "kind": "logic",
+   "n": 1513,
+   "passed": true,
+   "tolerance": "99.5% of values",
+   "detail": "0 exceptions in 1513 pairs",
+   "blocking": false
+  },
+  {
+   "name": "Population growth equals the log change of population",
+   "kind": "recalculation",
+   "n": 14073,
+   "passed": true,
+   "tolerance": "0.05 percentage points, 97% of values",
+   "detail": "14071 of 14073 values agree",
+   "blocking": true
+  },
+  {
+   "name": "Countries add up to the published world population",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "0.5% (Taiwan, China is in the World Bank world total but not listed separately)",
+   "detail": "largest gap in any year is 0.40%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: East Asia & Pacific",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 1.14%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: Europe & Central Asia",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: Latin America & Caribbean",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: Middle East, North Africa, Afghanistan & Pakistan",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: North America",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: South Asia",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Member countries add up to the published population: Sub-Saharan Africa",
+   "kind": "aggregate",
+   "n": 66,
+   "passed": true,
+   "tolerance": "2%",
+   "detail": "largest gap in any year is 0.00%",
+   "blocking": true
+  },
+  {
+   "name": "Population-weighted world average rebuilt: Urban population",
+   "kind": "aggregate",
+   "n": 16,
+   "passed": true,
+   "tolerance": "3 percentage points (coverage differs by year)",
+   "detail": "largest gap since 2010 is 0.09 points",
+   "blocking": false
+  },
+  {
+   "name": "Population-weighted world average rebuilt: Basic drinking water",
+   "kind": "aggregate",
+   "n": 15,
+   "passed": true,
+   "tolerance": "3 percentage points (coverage differs by year)",
+   "detail": "largest gap since 2010 is 0.00 points",
+   "blocking": false
+  },
+  {
+   "name": "Population-weighted world average rebuilt: Tuberculosis incidence",
+   "kind": "aggregate",
+   "n": 15,
+   "passed": true,
+   "tolerance": "3 percentage points (coverage differs by year)",
+   "detail": "largest gap since 2010 is 1.52 points",
+   "blocking": false
+  },
+  {
+   "name": "Life expectancy: World Bank (UN Population Division) against WHO",
+   "kind": "cross-source",
+   "n": 4440,
+   "passed": true,
+   "tolerance": "rank correlation above 0.95",
+   "detail": "rank correlation 0.983, correlation 0.980, median absolute difference 0.754 years. Largest typical gaps: Nigeria, Chad, Bolivia. WHO builds its own life tables, so small gaps are expected, above all during 2020 and 2021.",
+   "blocking": false
+  },
+  {
+   "name": "Maternal mortality: World Bank against WHO",
+   "kind": "cross-source",
+   "n": 4656,
+   "passed": true,
+   "tolerance": "rank correlation above 0.98",
+   "detail": "rank correlation 0.999, correlation 0.997, median absolute difference 0.257 deaths per 100,000 live births. Largest typical gaps: Kenya, Mozambique, Monaco. Both carry the same UN inter-agency estimate, so gaps point to different releases.",
+   "blocking": false
+  },
+  {
+   "name": "Diabetes: International Diabetes Federation against WHO",
+   "kind": "cross-source",
+   "n": 207,
+   "passed": true,
+   "tolerance": "rank correlation above 0.5",
+   "detail": "rank correlation 0.654, correlation 0.723, median absolute difference 3.16 % of adults ages 20–79. Largest typical gaps: Micronesia, Fed. Sts., Turkmenistan, Central African Republic. The two differ in age range, method and standard population, so only the ranking is compared.",
+   "blocking": false
+  },
+  {
+   "name": "Random values fetched again from the official API",
+   "kind": "source",
+   "n": 25,
+   "passed": true,
+   "tolerance": "exact match",
+   "detail": "25 of 25 match",
+   "blocking": true
+  }
+ ]
+}

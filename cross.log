@@ -1,0 +1,30 @@
+NOTE Health spending share equals spending per person divided by GDP per person | 4014 of 4534 values agree. WHO divides by the GDP it held at the time, and the World Bank has revised GDP since, so some gaps are expected.
+PASS Out-of-pocket share equals out-of-pocket spending divided by total spending | 4561 of 4561 values agree.
+PASS Government share of GDP equals its share of health spending times the health share of GDP | 4546 of 4546 values agree.
+PASS Old-age dependency ratio equals ages 65 and over divided by ages 15 to 64 | 14292 of 14292 values agree.
+PASS Child dependency ratio equals ages 0 to 14 divided by ages 15 to 64 | 14292 of 14292 values agree.
+PASS The three age groups add up to 100% | largest gap 0.0005 points
+PASS Government, private and external health spending add up to 100% | 4547 of 4547 country-years add up
+PASS Newborn mortality is never above infant mortality | 0 exceptions in 11743 pairs
+PASS Infant mortality is never above under-five mortality | 0 exceptions in 13510 pairs
+PASS Healthy life expectancy is never above life expectancy (WHO) | 0 exceptions in 4464 pairs
+PASS Safely managed water never exceeds basic water | 0 exceptions in 4411 pairs
+PASS Safely managed sanitation never exceeds basic sanitation | 0 exceptions in 4317 pairs
+PASS Controlled high blood pressure never exceeds treated | 0 exceptions in 5790 pairs
+PASS Severe food insecurity never exceeds moderate or severe | 0 exceptions in 1513 pairs
+PASS Population growth equals the log change of population | 14071 of 14073 values agree
+PASS Countries add up to the published world population | largest gap in any year is 0.40%
+PASS Member countries add up to the published population: East Asia & Pacific | largest gap in any year is 1.14%
+PASS Member countries add up to the published population: Europe & Central Asia | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Latin America & Caribbean | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Middle East, North Africa, Afghanistan & Pakistan | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: North America | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: South Asia | largest gap in any year is 0.00%
+PASS Member countries add up to the published population: Sub-Saharan Africa | largest gap in any year is 0.00%
+PASS Population-weighted world average rebuilt: Urban population | largest gap since 2010 is 0.09 points
+PASS Population-weighted world average rebuilt: Basic drinking water | largest gap since 2010 is 0.00 points
+PASS Population-weighted world average rebuilt: Tuberculosis incidence | largest gap since 2010 is 1.52 points
+PASS Life expectancy: World Bank (UN Population Division) against WHO | rank correlation 0.983, correlation 0.980, median absolute difference 0.754 years. Largest typical gaps: Nigeria, Chad, Bolivia. WHO builds its own life tables, so small gaps are expected, above all during 2020 and 2021.
+PASS Maternal mortality: World Bank against WHO | rank correlation 0.999, correlation 0.997, median absolute difference 0.257 deaths per 100,000 live births. Largest typical gaps: Kenya, Mozambique, Monaco. Both carry the same UN inter-agency estimate, so gaps point to different releases.
+PASS Diabetes: International Diabetes Federation against WHO | rank correlation 0.654, correlation 0.723, median absolute difference 3.16 % of adults ages 20–79. Largest typical gaps: Micronesia, Fed. Sts., Turkmenistan, Central African Republic. The two differ in age range, method and standard population, so only the ranking is compared.
+PASS Random values fetched again from the official API | 25 of 25 match

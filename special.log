@@ -1,0 +1,8 @@
+pyramids updated 2026-12-16 2484982 ['largest gap 0.16%. Gaps above 1%: none. Held back because the gap is above 10%: none']
+quintiles unchanged
+europe unchanged
+baltimore unchanged
+us_history unchanged
+flu: {'rows': 49555, 'misaligned': 0, 'leak_pairs_checked': 382, 'leak_pairs': 382, 'leaks': 0, 'oldest_version': '2023-09-23', 'truth_version': '2026-12-30'} {'2023-24': np.float64(0.739), '2024-25': np.float64(0.688), '2025-26': np.float64(0.675), '2026-27': np.float64(0.554)}
+forecasts unchanged
+special datasets: 1 changed, 6 available
